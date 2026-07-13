@@ -1,0 +1,11 @@
+node_modules/
+.env
+npm-debug.log*
+data/*.bak
+data/*.json
+data/*.tmp
+data/secrets/
+logs/
+tmp/
+tools/cloudflared.exe
+web-*.log

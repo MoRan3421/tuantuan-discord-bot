@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+.env.*
+.git
+.gitignore
+data
+logs
+tmp
+*.log
+web-*.out.log
+web-*.err.log

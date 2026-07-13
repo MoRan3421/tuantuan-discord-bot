@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fffdfb" />
+    <link rel="icon" href="/assets/favicon.png" type="image/png" />
+    <title>团团熊猫 | Discord 多语言机器人</title>
+    <meta
+      name="description"
+      content="团团熊猫是一个温柔、可爱、功能丰富的 Discord 多语言机器人，提供 11 个方案、会员成长和服务器控制中心。"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="团团熊猫首页">
+        <span class="brand-mark">团</span>
+        <span data-i18n="brand">团团熊猫</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="/pricing" data-i18n="navPlans">版本</a>
+        <a href="/features" data-i18n="navFeatures">功能</a>
+        <a href="#leveling" data-i18n="navLevels">等级</a>
+        <a href="/commands" data-i18n="navCommands">指令</a>
+        <a href="/dashboard" data-i18n="navDeploy">控制台</a>
+      </nav>
+      <div class="header-actions">
+        <label class="language-switcher">
+          <span class="sr-only" data-i18n="languageLabel">网页语言</span>
+          <select id="site-language" aria-label="网页语言">
+            <option value="zh">华语</option>
+            <option value="en">English</option>
+            <option value="ms">Bahasa Melayu</option>
+          </select>
+        </label>
+        <a class="icon-button" href="/invite" aria-label="邀请团团熊猫" title="邀请团团熊猫">↗</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-stars" aria-hidden="true">
+          <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Discord.js 多语言机器人</p>
+          <h1 id="hero-title" data-i18n="brand">团团熊猫</h1>
+          <p class="hero-text" data-i18n="heroText">
+            温柔、可爱、功能丰富。等级图片、管理、游戏、音乐、工单与多语言服务，都在同一只熊猫里。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="/invite"><span>↗</span><span data-i18n="invite">邀请机器人</span></a>
+            <a class="button secondary" href="/dashboard"><span>⌘</span><span data-i18n="viewCommands">打开控制台</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="团团熊猫状态">
+        <div class="stat">
+          <strong>12</strong>
+          <span data-i18n="languagesStat">机器人语言</span>
+        </div>
+        <div class="stat">
+          <strong id="command-count">36</strong>
+          <span data-i18n="commandsStat">指令组</span>
+        </div>
+        <div class="stat">
+          <strong>11</strong>
+          <span data-i18n="plansStat">服务版本</span>
+        </div>
+        <div class="stat">
+          <strong id="status-value" class="status-loading" data-i18n="checking">检测中</strong>
+          <span data-i18n="statusStat">运行状态</span>
+        </div>
+      </section>
+
+      <section id="leveling" class="section level-showcase" data-reveal>
+        <div class="rank-preview">
+          <img
+            src="/assets/rank-card-sample-v1.png"
+            alt="Tuantuan Panda generated Discord level card"
+            width="1200"
+            height="400"
+          />
+        </div>
+        <div class="level-copy">
+          <p class="eyebrow">Generated rank cards</p>
+          <h2 data-i18n="levelHeading">每一次升级，都有一张专属熊猫图片</h2>
+          <p data-i18n="levelText">
+            聊天获得经验，升级自动生成图片。付费版本拥有更高倍率、排行榜、颜色、简介与主题定制。
+          </p>
+          <div class="level-metrics">
+            <div><strong id="demo-level">5</strong><span data-i18n="levelLabel">等级</span></div>
+            <div><strong id="demo-xp">2,480</strong><span>XP</span></div>
+            <div><strong id="demo-multiplier">1.35x</strong><span data-i18n="multiplierLabel">倍率</span></div>
+          </div>
+          <div class="segmented multiplier-tabs" aria-label="XP multiplier preview">
+            <button class="segment" data-multiplier="1" type="button">Free</button>
+            <button class="segment" data-multiplier="1.05" type="button">Starter</button>
+            <button class="segment" data-multiplier="1.1" type="button">Basic</button>
+            <button class="segment" data-multiplier="1.2" type="button">Plus</button>
+            <button class="segment active" data-multiplier="1.35" type="button">Premium</button>
+            <button class="segment" data-multiplier="1.45" type="button">Creator</button>
+            <button class="segment" data-multiplier="1.55" type="button">Pro</button>
+            <button class="segment" data-multiplier="1.65" type="button">Community</button>
+            <button class="segment" data-multiplier="1.3" type="button">Student</button>
+            <button class="segment" data-multiplier="1.8" type="button">Business</button>
+            <button class="segment" data-multiplier="2" type="button">Enterprise</button>
+          </div>
+          <div class="xp-track" aria-hidden="true"><span id="demo-progress"></span></div>
+        </div>
+      </section>
+
+      <section id="plans" class="section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Access tiers</p>
+          <h2 data-i18n="plansHeading">十一个方案，各有清楚的成长路径</h2>
+          <p data-i18n="plansIntro">学生版和企业版需要验证，付费功能也会按照服务器订阅自动解锁。</p>
+        </div>
+        <div class="plan-grid" id="plan-grid"></div>
+      </section>
+
+      <section id="features" class="section contrast" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Feature matrix</p>
+          <h2 data-i18n="featuresHeading">按版本查看已解锁功能</h2>
+        </div>
+        <div class="segmented" role="tablist" aria-label="版本筛选">
+          <button class="segment active" data-plan="free" type="button">Free</button>
+          <button class="segment" data-plan="starter" type="button">Starter</button>
+          <button class="segment" data-plan="basic" type="button">Basic</button>
+          <button class="segment" data-plan="plus" type="button">Plus</button>
+          <button class="segment" data-plan="premium" type="button">Premium</button>
+          <button class="segment" data-plan="creator" type="button">Creator</button>
+          <button class="segment" data-plan="pro" type="button">Pro</button>
+          <button class="segment" data-plan="community" type="button">Community</button>
+          <button class="segment" data-plan="student" type="button">Student</button>
+          <button class="segment" data-plan="business" type="button">Business</button>
+          <button class="segment" data-plan="enterprise" type="button">Enterprise</button>
+        </div>
+        <div class="feature-panel" id="feature-panel"></div>
+      </section>
+
+      <section class="section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Commercial foundation</p>
+          <h2 data-i18n="businessHeading">为持续运营准备的基础能力</h2>
+        </div>
+        <div class="business-grid" id="business-grid"></div>
+      </section>
+
+      <section id="commands" class="section" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Command browser</p>
+          <h2 data-i18n="commandsHeading">所有指令一眼就能找到</h2>
+        </div>
+        <div class="toolbar" role="search">
+          <input id="command-search" type="search" placeholder="搜索指令，例如 music、game、ticket" />
+          <select id="command-tier" aria-label="按版本筛选">
+            <option value="all" data-i18n="allPlans">全部版本</option>
+            <option value="free">Free</option>
+            <option value="starter">Starter+</option>
+            <option value="basic">Basic+</option>
+            <option value="plus">Plus+</option>
+            <option value="premium">Premium+</option>
+            <option value="creator">Creator+</option>
+            <option value="pro">Pro+</option>
+            <option value="community">Community+</option>
+            <option value="student">Student</option>
+            <option value="business">Business+</option>
+            <option value="enterprise">Enterprise</option>
+          </select>
+        </div>
+        <div class="command-grid" id="command-grid"></div>
+        <p id="command-empty" class="empty-state" hidden data-i18n="noCommands">没有找到符合条件的指令。</p>
+      </section>
+
+      <section id="languages" class="section contrast" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Languages</p>
+          <h2 data-i18n="languagesHeading">网站三语，机器人支持十二种语言</h2>
+        </div>
+        <div class="language-list" id="language-list"></div>
+      </section>
+
+      <section id="deploy" class="section deploy" data-reveal>
+        <div>
+          <p class="eyebrow">24/7 deployment</p>
+          <h2 data-i18n="deployHeading">为持续在线与自动部署做好准备</h2>
+          <p data-i18n="deployText">
+            Docker 健康检查、自动重启、日志轮替和 GitHub Actions 部署流程都已经配置完成。
+          </p>
+        </div>
+        <div class="deploy-actions">
+          <span class="service-chip">Docker</span>
+          <span class="service-chip">PM2</span>
+          <span class="service-chip">Health check</span>
+          <span class="service-chip">CI/CD</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span data-i18n="footer">团团熊猫，温柔陪伴每一个服务器。</span>
+      <span>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+      </span>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
