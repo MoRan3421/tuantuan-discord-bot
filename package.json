@@ -1,0 +1,42 @@
+{
+  "name": "tuantuan-panda-discord-bot",
+  "version": "1.0.0",
+  "description": "Tuantuan Panda, a multilingual Discord.js community platform with eleven plans and membership progression.",
+  "main": "src/index.js",
+  "scripts": {
+    "doctor": "node scripts/doctor.js",
+    "rank:sample": "node scripts/render-rank-sample.js",
+    "billing:sign": "node scripts/sign-billing-event.js",
+    "start": "node src/index.js",
+    "managed:start": "node scripts/manage.js start",
+    "managed:stop": "node scripts/manage.js stop",
+    "managed:restart": "node scripts/manage.js restart",
+    "managed:status": "node scripts/manage.js status",
+    "managed:install": "node scripts/manage.js install-startup",
+    "test": "node --test",
+    "web": "node src/web.js",
+    "deploy": "node src/deploy-commands.js",
+    "check": "node --check src/index.js && node --check src/web.js && node --check src/site-server.js && node --check src/dashboard-auth.js && node --check src/dashboard-settings.js && node --check src/automations.js && node --check src/moderation.js && node --check src/process-manager.js && node --check src/deploy-commands.js && node --check src/commands.js && node --check src/config.js && node --check src/billing.js && node --check src/stripe-billing.js && node --check src/i18n.js && node --check src/leveling.js && node --check src/rank-card.js && node --check src/plans.js && node --check src/store.js && node --check public/app.js && node --check public/portal.js && node --check scripts/doctor.js && node --check scripts/supervisor.js && node --check scripts/manage.js && node --check scripts/render-rank-sample.js && node --check scripts/sign-billing-event.js"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "multilingual",
+    "premium"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "@napi-rs/canvas": "^1.0.2",
+    "discord.js": "^14.15.3",
+    "dotenv": "^16.4.5",
+    "libsodium-wrappers": "^0.8.4",
+    "play-dl": "^1.9.7"
+  },
+  "overrides": {
+    "undici": "6.27.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.61.1"
+  }
+}

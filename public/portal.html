@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#172323" />
+    <meta
+      name="description"
+      content="Tuantuan Panda multilingual Discord server control center"
+    />
+    <link rel="icon" href="/assets/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="/portal.css" />
+    <title>Control Center | Tuantuan Panda</title>
+  </head>
+  <body>
+    <header class="portal-topbar">
+      <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <a class="portal-brand" href="/">
+        <img src="/assets/favicon.png" alt="" width="34" height="34" />
+        <span><strong>Tuantuan Panda</strong><small>Control Center</small></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="service-state" id="service-state"><i></i><span>Checking</span></span>
+        <label class="guild-control" id="guild-control" hidden>
+          <span class="sr-only">Discord server</span>
+          <select id="guild-select" aria-label="Discord server"></select>
+        </label>
+        <label class="language-control">
+          <span class="sr-only">Language</span>
+          <select id="portal-language" aria-label="Language">
+            <option value="zh">华语</option>
+            <option value="en">English</option>
+            <option value="ms">Bahasa Melayu</option>
+          </select>
+        </label>
+        <a class="button primary compact" href="/auth/discord" id="connect-button">连接服务器</a>
+        <button class="logout-button" id="logout-button" type="button" aria-label="Sign out" title="Sign out" hidden>↪</button>
+      </div>
+    </header>
+
+    <div class="portal-layout">
+      <aside class="portal-sidebar" id="portal-sidebar">
+        <nav aria-label="Control center">
+          <p class="nav-label" data-copy="workspace">工作区</p>
+          <a href="/dashboard" data-route="/dashboard"><span>⌂</span><b data-copy="overview">总览</b></a>
+          <a href="/dashboard/modules" data-route="/dashboard/modules"><span>▦</span><b data-copy="modules">功能模块</b></a>
+          <a href="/dashboard/levels" data-route="/dashboard/levels"><span>★</span><b data-copy="levels">等级成长</b></a>
+          <a href="/dashboard/automations" data-route="/dashboard/automations"><span>↻</span><b data-copy="automations">自动化</b></a>
+          <a href="/dashboard/moderation" data-route="/dashboard/moderation"><span>◆</span><b data-copy="moderation">安全管理</b></a>
+          <a href="/dashboard/welcome" data-route="/dashboard/welcome"><span>✦</span><b data-copy="welcome">欢迎设置</b></a>
+
+          <p class="nav-label" data-copy="explore">产品</p>
+          <a href="/features" data-route="/features"><span>＋</span><b data-copy="features">全部功能</b></a>
+          <a href="/commands" data-route="/commands"><span>/</span><b data-copy="commands">指令目录</b></a>
+          <a href="/pricing" data-route="/pricing"><span>◇</span><b data-copy="pricing">11 个方案</b></a>
+        </nav>
+        <div class="sidebar-account">
+          <img id="workspace-icon" src="/assets/favicon.png" alt="" width="38" height="38" />
+          <span><strong id="workspace-name">团团测试社区</strong><small id="workspace-mode">预览工作区</small></span>
+        </div>
+      </aside>
+
+      <main class="portal-main" id="portal-main" tabindex="-1">
+        <div class="portal-loading" id="portal-loading">
+          <span></span>
+          <p data-copy="loading">正在准备控制中心</p>
+        </div>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/portal.js"></script>
+  </body>
+</html>
