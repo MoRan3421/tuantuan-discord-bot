@@ -534,4 +534,2930 @@ async function runGuildAutomations(guild, triggerType, context) {
       return true;
     }
     return context.previousLevel < automation.trigger.level &&
-      context.level >= automation.trigger.levÛ]·îÚ$z{-®éÜj×&W'6†—ö–çG4f÷$ÆWfVÂ†ÖVÖ&W'6†—ÆWfVÂ¢¢W†—7F–æuW6W"æÖVÖ&W'6†—ö–çG2À¢Æã¢F–W$æÖRÀ¢&WVW7FVEÆã¢çVÆÂÀ¢fW&–f–6F–öå7FGW0¢Ò“° ¢FDVF—DWfVçB‡°¢7F÷$–C¢–çFW&7F–öâçW6W"æ–BÀ¢wV–ÆD–C¢–çFW&7F–öâæwV–ÆCòæ–BÇÂ&vÆö&Â"À¢7VÖÖ'“¢6WBW6W"G·F&vWEW6W"æ–GÒFòG·F–W$æÖWÒ‚G·fW&–f–6F–öå7FGW7Ò–À¢G—S¢'W6W%÷Æå÷WFFVB ¢Ò“° ¢v—B&WÇ’€¢–çFW&7F–öâÀ¢6ögDÖW76vR€¢ÆæwVvRÀ¢'7V66W75F—FÆR"À¢B†ÆæwVvRÂ&FÖ–åÆåWFFVB"Â°¢W6W#¢F&vWEW6W"çFõ7G&–ær‚’À¢Æã¢ÆäæÖR†ÆæwVvRÂF–W$æÖR’À¢7FGW3¢7FGW4æÖR†ÆæwVvRÂfW&–f–6F–öå7FGW2¢Ò’À¢4ôÄõ%2æÖ–ç@¢¢“°§Ð ¦7–æ2gVæ7F–öâ†æFÆTFÖ–å6WE6W'fW%Æâ†–çFW&7F–öâÂÆæwVvR’°¢–b‚–çFW&7F–öâæwV–ÆB’°¢v—B&WÇ’€¢–çFW&7F–öâÀ¢6ögDÖW76vR†ÆæwVvRÂ&æ÷F–6UF—FÆR"ÂB†ÆæwVvRÂ&æôwV–ÆB"’Â4ôÄõ%2æ†öæW’¢“°¢&WGW&ã°¢Ð ¢–b‚—46öÖÖW&6–ÄFÖ–â†–çFW&7F–öâ’’°¢v—B&WÇ’€¢–çFW&7F–öâÀ¢6ögDÖW76vR€¢ÆæwVvRÀ¢&Æö6¶VEF—FÆR"À¢B†ÆæwVvRÂ&6öÖÖW&6–ÄFÖ–äöæÇ’"’À¢4ôÄõ%2ç6ögE&V@¢¢“°¢&WGW&ã°¢Ð ¢6öç7BF–W$æÖRÒæ÷&ÖÆ—¦UF–W"†–çFW&7F–öâæ÷F–öç2ævWE7G&–ær‚'F–W""’“°¢6öç7B7FGW2Ò–çFW&7F–öâæ÷F–öç2ævWE7G&–ær‚'7FGW2"’ÇÂ&7F—fR#°¢6öç7BF—2Ò–çFW&7F–öâæ÷F–öç2ævWD–çFVvW"‚&F—2"“°¢6öç7BÖVÖ&W'6†—ÆWfVÂÒ–çFW&7F–öâæ÷F–öç2ævWD–çFVvW"‚&ÖVÖ&W'6†—öÆWfVÂ"“°¢6öç7BÆäW‡—&W4BÒF—0¢òæWrFFR„FFRææ÷r‚’²F—2¢#B¢c¢c¢’çFô•4õ7G&–ær‚¢¢çVÆÃ° ¢6WDwV–ÆEÆâ†–çFW&7F–öâæwV–ÆBæ–BÂ°¢ÖVÖ&W'6†—ö–çG3¢ÖVÖ&W'6†—ÆWfVÀ¢òÖVÖ&W'6†—ö–çG4f÷$ÆWfVÂ†ÖVÖ&W'6†—ÆWfVÂ¢¢VæFVf–æVBÀ¢Æã¢F–W$æÖRÀ¢ÆäW‡—&W4BÀ¢Æå6÷W&6S¢&ÖçVÂ"À¢Æå7FGW3¢7FGW0¢Ò“° ¢FDVF—DWfVçB‡°¢7F÷$–C¢–çFW&7F–öâçW6W"æ–BÀ¢wV–ÆD–C¢–çFW&7F–öâæwV–ÆBæ–BÀ¢7VÖÖ'“¢6WB6W'fW"ÆâFòG·F–W$æÖWÒ‚G·7FGW7Ò’G¶F—2òf÷"G¶F—7ÒF’‡2–¢"'ÖÀ¢G—S¢'6W'fW%÷Æå÷WFFVB ¢Ò“° ¢v—B&WÇ’€¢–çFW&7F–öâÀ¢6ögDÖW76vR€¢ÆæwVvRÀ¢'7V'67&—F–öåF—FÆR"À¢B†ÆæwVvRÂ'6W'fW%ÆåWFFVB"Â°¢Æã¢ÆäæÖR†ÆæwVvRÂF–W$æÖR’À¢7FGW0¢Ò’À¢4ôÄõ%2æÖ–ç@¢¢“°§Ð ¦6Æ–VçBæöæ6R„WfVçG2ä6Æ–VçE&VG’Â7–æ2‚’Óâ°¢–b‡6‡WGF–ætF÷vâ’°¢6Æ–VçBæFW7G&÷’‚“°¢&WGW&ã°¢Ð ¢v—B6Æ–VçBæÆ–6F–öâæfWF6‚‚’æ6F6‚‚†W'&÷"’Óâ°¢ÆövvW"çv&â‚&Æ–6F–öåö÷væW%öfWF6…öf–ÆVB"Â²W'&÷#¢W'&÷"æÖW76vRÒ“°¢Ò“° ¢–b‡6‡WGF–ætF÷vâÇÂ6Æ–VçBæ—5&VG’‚’’°¢6Æ–VçBæFW7G&÷’‚“°¢&WGW&ã°¢Ð ¢–b†Æöv–å&WG'•F–ÖW"’°¢6ÆV%F–ÖV÷WB†Æöv–å&WG'•F–ÖW"“°¢Æöv–å&WG'•F–ÖW"ÒçVÆÃ°¢Ð ¢6Æ–VçBçW6W"ç6WE&W6Væ6R‡°¢7FGW3¢&öæÆ–æR"À¢7F—f—F–W3¢°¢°¢æÖS¢.Yº.Yº.xh®xÊ¾kŠžiùN™š®KËNZJ~ZëbÂö†VÇ"À¢G—S¢7F—f—G•G—RäÆ—7FVæ–æp¢Ð¢Ð¢Ò“°¢f÷"†6öç7B&VÖ–æFW"öbÆ—7DÆÅ&VÖ–æFW'2‚’’°¢66†VGVÆU&VÖ–æFW"‡&VÖ–æFW"“°¢Ð¢ÆövvW"æ–æfò‚&&÷E÷&VG’"Â°¢6öÖÖæG3¢6öÖÖæDFVf–æ—F–öç2æÆVæwF‚À¢Fs¢6Æ–VçBçW6W"çFp¢Ò“°§Ò“° ¦6Æ–VçBæöâ„WfVçG2äwV–ÆDÖVÖ&W$FBÂ7–æ2†ÖVÖ&W"’Óâ°¢G'’°¢6öç7BwV–ÆE6WGF–æw2ÒvWDwV–ÆB†ÖVÖ&W"æwV–ÆBæ–B“° ¢–b†v—B†æFÆTçF•&–DÖVÖ&W"†ÖVÖ&W"ÂwV–ÆE6WGF–æw2’’°¢&WGW&ã°¢Ð ¢v—B'VäwV–ÆDWFöÖF–öç2†ÖVÖ&W"æwV–ÆBÂ&ÖVÖ&W%ö¦ö–â"Â²ÖVÖ&W"Ò“° ¢–b†wV–ÆE6WGF–æw2æÖöGVÆW2çvVÆ6öÖRÓÓÒfÇ6R’°¢&WGW&ã°¢Ð ¢–b†wV–ÆE6WGF–æw2çvVÆ6öÖU&öÆT–B’°¢v—BÖVÖ&W"ç&öÆW2æFB†wV–ÆE6WGF–æw2çvVÆ6öÖU&öÆT–BÂ%GVçGVâæFvVÆ6öÖR&öÆR"¢æ6F6‚‚†W'&÷"’Óâ°¢ÆövvW"çv&â‚'vVÆ6öÖU÷&öÆUöf–ÆVB"Â°¢W'&÷#¢W'&÷"æÖW76vRÀ¢wV–ÆD–C¢ÖVÖ&W"æwV–ÆBæ–BÀ¢&öÆT–C¢wV–ÆE6WGF–æw2çvVÆ6öÖU&öÆT–@¢Ò“°¢Ò“°¢Ð ¢–b‚wV–ÆE6WGF–æw2çvVÆ6öÖT6†ææVÄ–B’°¢&WGW&ã°¢Ð ¢6öç7B6†ææVÂÒv—BÖVÖ&W"æwV–ÆBæ6†ææVÇ0¢æfWF6‚†wV–ÆE6WGF–æw2çvVÆ6öÖT6†ææVÄ–B¢æ6F6‚‚‚’ÓâçVÆÂ“° ¢–b‚6†ææVÃòæ—5FW‡D&6VB‚’’°¢&WGW&ã°¢Ð ¢6öç7BÆæwVvRÒæ÷&ÖÆ—¦TÆæwVvR†wV–ÆE6WGF–æw2æÆæwVvRÇÂFVfVÇDÆæwVvR“°¢6öç7BÖW76vRÒ&WÆ6UFV×ÆFR†wV–ÆE6WGF–æw2çvVÆ6öÖTÖW76vRÂÖVÖ&W"ÂÖVÖ&W"æwV–ÆB“° ¢v—B6†ææVÂç6VæB‡°¢VÖ&VG3¢·6ögDVÖ&VB†ÆæwVvRÂ'vVÆ6öÖUF—FÆR"ÂÖW76vRÂ4ôÄõ%2æ&ÇW6‚•Ð¢Ò“°¢Ò6F6‚†W'&÷"’°¢ÆövvW"çv&â‚'vVÆ6öÖUöÖW76vUöf–ÆVB"Â°¢W'&÷#¢W'&÷"æÖW76vRÀ¢wV–ÆD–C¢ÖVÖ&W"æwV–ÆBæ–@¢Ò“°¢Ð§Ò“° ¦6Æ–VçBæöâ‚&–çFW&7F–öä7&VFR"Â7–æ2†–çFW&7F–öâ’Óâ°¢–b†–çFW&7F–öâæ—4WFö6ö×ÆWFR‚’’°¢–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&fVGW&R"’°¢6öç7Bfö7W6VBÒ–çFW&7F–öâæ÷F–öç2ævWDfö7W6VB‚’çFôÆ÷vW$66R‚“°¢6öç7B6†ö–6W2Òö&¦V7Bæ¶W—2„dTEU$U2¢æf–ÇFW"‚†fVGW&R’ÓâfVGW&RçFôÆ÷vW$66R‚’æ–æ6ÇVFW2†fö7W6VB’¢ç6Æ–6RƒÂ#R¢æÖ‚†fVGW&R’Óâ‡²æÖS¢fVGW&RÂfÇVS¢fVGW&RÒ’“°¢v—B–çFW&7F–öâç&W7öæB†6†ö–6W2’æ6F6‚‚‚’ÓâçVÆÂ“°¢Ð¢&WGW&ã°¢Ð ¢–b‚–çFW&7F–öâæ—46†D–çWD6öÖÖæB‚’’°¢&WGW&ã°¢Ð ¢6öç7BW6W"ÒvWEW6W"†–çFW&7F–öâçW6W"æ–B“°¢6öç7BÆæwVvRÒ&W6öÇfTÆæwVvR†–çFW&7F–öâÂW6W"“° ¢G'’°¢–b†v—B—5&FTÆ–Ö—FVB†–çFW&7F–öâÂÆæwVvR’’°¢&WGW&ã°¢Ð ¢FEW6vTWfVçB‡°¢6öÖÖæDæÖS¢–çFW&7F–öâæ6öÖÖæDæÖRÀ¢wV–ÆD–C¢–çFW&7F–öâæwV–ÆCòæ–BÇÂçVÆÂÀ¢W6W$–C¢–çFW&7F–öâçW6W"æ–@¢Ò“° ¢ÆövvW"æ–æfò‚&6öÖÖæE÷W6VB"Â°¢6öÖÖæDæÖS¢–çFW&7F–öâæ6öÖÖæDæÖRÀ¢wV–ÆD–C¢–çFW&7F–öâæwV–ÆCòæ–BÇÂçVÆÂÀ¢W6W$–C¢–çFW&7F–öâçW6W"æ–@¢Ò“° ¢–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&†VÇ"’°¢v—B†æFÆT†VÇ†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&ÆæwVvR"’°¢v—B†æFÆTÆæwVvR†–çFW&7F–öâ“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'Æç2"’°¢v—B†æFÆUÆç2†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&×—Æâ"’°¢v—B†æFÆT×•Æâ†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'Ww&FR"’°¢v—B†æFÆUWw&FR†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'fW&–g’"’°¢v—B†æFÆUfW&–g’†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'fW&–f–6F–öâ"’°¢v—B†æFÆUfW&–f–6F–öâ†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&FF"’°¢v—B†æFÆTFF†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&fVGW&R"’°¢v—B†æFÆTfVGW&R†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'7V'67&—F–öâ"’°¢v—B†æFÆU7V'67&—F–öâ†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&ÖVÖ&W'6†—"’°¢v—B†æFÆTÖVÖ&W'6†—†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&F6†&ö&B"’°¢v—B†æFÆTF6†&ö&B†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'–ær"’°¢v—B†æFÆU–ær†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&&÷F–æfò"’°¢v—B†æFÆT&÷D–æfò†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'6W'fW&–æfò"’°¢v—B†æFÆU6W'fW$–æfò†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'W6W&–æfò"’°¢v—B†æFÆUW6W$–æfò†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&fF""’°¢v—B†æFÆTfF"†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&6†ö÷6R"’°¢v—B†æFÆT6†ö÷6R†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'öÆÂ"’°¢v—B†æFÆUöÆÂ†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&ææ÷Væ6R"’°¢v—B†æFÆTææ÷Væ6R†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&gVâ"’°¢v—B†æFÆTgVâ†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&vÖR"’°¢v—B†æFÆTvÖR†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'&æ²"’°¢v—B†æFÆU&æ²†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&ÆVFW&&ö&B"’°¢v—B†æFÆTÆVFW&&ö&B†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&F–Ç’"’°¢v—B†æFÆTF–Ç’†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'&öf–ÆR"’°¢v—B†æFÆU&öf–ÆR†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&×W6–2"’°¢v—B†æFÆT×W6–2†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&æ÷FR"’°¢v—B†æFÆTæ÷FR†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'&VÖ–æB"’°¢v—B†æFÆU&VÖ–æB†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&ÖöB"’°¢v—B†æFÆTÖöB†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'F–6¶WB"’°¢v—B†æFÆUF–6¶WB†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ'vVÆ6öÖR"’°¢v—B†æFÆUvVÆ6öÖR†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&v—fVv’"’°¢v—B†æFÆTv—fVv’†–çFW&7F–öâÂÆæwVvRÂW6W"“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&VF—B"’°¢v—B†æFÆTVF—B†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&FÖ–â×6WB×Æâ"’°¢v—B†æFÆTFÖ–å6WEÆâ†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R–b†–çFW&7F–öâæ6öÖÖæDæÖRÓÓÒ&FÖ–â×6WB×6W'fW"×Æâ"’°¢v—B†æFÆTFÖ–å6WE6W'fW%Æâ†–çFW&7F–öâÂÆæwVvR“°¢ÒVÇ6R°¢v—B&WÇ’€¢–çFW&7F–öâÀ¢6ögDÖW76vR†ÆæwVvRÂ&æ÷F–6UF—FÆR"ÂB†ÆæwVvRÂ'Væ¶æ÷vä6öÖÖæB"’Â4ôÄõ%2æ†öæW’¢“°¢Ð¢Ò6F6‚†W'&÷"’°¢6öç6öÆRæW'&÷"†W'&÷"“°¢v—B&WÇ’€¢–çFW&7F–öâÀ¢6ögDÖW76vR€¢ÆæwVvRÀ¢&æ÷F–6UF—FÆR"À¢%6öÖWF†–ærvVçBw&öærv†–ÆR†æFÆ–ærF†B6öÖÖæBâ"À¢4ôÄõ%2ç6ögE&V@¢¢“°¢Ð§Ò“° ¦6Æ–VçBæöâ‚&ÖW76vT7&VFR"Â7–æ2†ÖW76vR’Óâ°¢G'’°¢–b†ÖW76vRæWF†÷"æ&÷BÇÂ6Æ–VçBçW6W"’°¢&WGW&ã°¢Ð ¢6öç7BW6W"ÒvWEW6W"†ÖW76vRæWF†÷"æ–B“°¢6öç7BÆæwVvRÒæ÷&ÖÆ—¦TÆæwVvR‡W6W"æÆæwVvRÇÂFWFV7DÆæwVvR†ÖW76vRæ6öçFVçB’“°¢6öç7BwV–ÆE6WGF–æw2ÒÖW76vRæwV–ÆBòvWDwV–ÆB†ÖW76vRæwV–ÆBæ–B’¢çVÆÃ° ¢–b†wV–ÆE6WGF–æw2bbv—BÖöFW&FTÖW76vR†ÖW76vRÂwV–ÆE6WGF–æw2ÂÆæwVvR’’°¢&WGW&ã°¢Ð ¢–b€¢ÖW76vRæwV–ÆBb`¢†ÖW76vRæ6öçFVçBçG&–Ò‚’æÆVæwF‚ãÒ2ÇÂÖW76vRæGF6†ÖVçG2ç6—¦Râ¢’°¢–b†wV–ÆE6WGF–æw2æÖöGVÆW2æÆWfVÆ–ærÓÒfÇ6R’°¢6öç7B66W72ÒVffV7F—fT66W74f÷%W6W"‡W6W"ÂwV–ÆE6WGF–æw2“°¢6öç7BÆâÒ66W72çÆã°¢6öç7B&6U‡Ò‚²ÖF‚æfÆö÷"„ÖF‚ç&æFöÒ‚’¢‚“°¢6öç7B&W7VÇBÒFDW‡W&–Væ6R€¢ÖW76vRæwV–ÆBæ–BÀ¢ÖW76vRæWF†÷"æ–BÀ¢ÖF‚ç&÷VæB†&6U‡¢×VÇF—Æ–W$f÷%Æâ‡ÆâÂ66W72æÖVÖ&W'6†—ö–çG2’’À¢°¢6ööÆF÷vä×3¢wV–ÆE6WGF–æw2æÆWfVÆ–ærç‡6ööÆF÷vå6V6öæG2¢À¢ÖW76vS¢G'VP¢Ð¢“° ¢–b‡&W7VÇBæÆWfVÆVEW’°¢–b†wV–ÆE6WGF–æw2æÆWfVÆ–æræææ÷Væ6TÆWfVÅW2’°¢6öç7B6&BÒv—B&VæFW%&æ´6&B‡°¢fF%W&Ã¢ÖW76vRæWF†÷"æF—7Æ”fF%U$Â‡²W‡FVç6–öã¢'ær"Â6—¦S¢#SbÒ’À¢F—7Æ”æÖS ¢ÖW76vRæÖVÖ&W#òæF—7Æ”æÖRÇÀ¢ÖW76vRæWF†÷"ævÆö&ÄæÖRÇÀ¢ÖW76vRæWF†÷"çW6W&æÖRÀ¢ÖVÖ&W'6†—ÆWfVÃ¢ÖVÖ&W'6†—ÆWfVÄg&öÕö–çG2†66W72æÖVÖ&W'6†—ö–çG2’æÆWfVÂÀ¢ÆâÀ¢&öf–ÆS¢&W7VÇBç&öf–ÆRÀ¢&æ³¢vWEW6W%&æ²†ÖW76vRæwV–ÆBæ–BÂÖW76vRæWF†÷"æ–B¢Ò“°¢v—BÖW76vRæ6†ææVÂç6VæB‡°¢6öçFVçC¢B†ÆæwVvRÂ&ÆWfVÅWÖW76vR"Â°¢ÆWfVÃ¢&W7VÇBæÆWfVÂÀ¢W6W#¢ÖW76vRæWF†÷"çFõ7G&–ær‚¢Ò’À¢f–ÆW3¢°¢æWrGF6†ÖVçD'V–ÆFW"†6&BÂ°¢æÖS¢GVçGVâÖÆWfVÂÒG¶ÖW76vRæWF†÷"æ–GÒçæv ¢Ò¢ÒÀ¢ÆÆ÷vVDÖVçF–öç3¢²W6W'3¢¶ÖW76vRæWF†÷"æ–EÒÐ¢Ò“°¢Ð¢v—B'VäwV–ÆDWFöÖF–öç2†ÖW76vRæwV–ÆBÂ&ÆWfVÅ÷&V6†VB"Â°¢ÆWfVÃ¢&W7VÇBæÆWfVÂÀ¢ÖVÖ&W#¢ÖW76vRæÖVÖ&W"À¢&Wf–÷W4ÆWfVÃ¢&W7VÇBç&Wf–÷W4ÆWfVÀ¢Ò“°¢Ð¢Ð¢Ð ¢6öç7BÖVçF–öæVBÒÖW76vRæÖVçF–öç2çW6W'2æ†2†6Æ–VçBçW6W"æ–B“° ¢–b‚ÖVçF–öæVB’°¢&WGW&ã°¢Ð ¢v—BÖW76vRç&WÇ’‡°¢VÖ&VG3¢°¢6ögDVÖ&VB†ÆæwVvRÂ&†VÇF—FÆR"ÂB†ÆæwVvRÂ&ÖVçF–öå&WÇ’"’Â4ôÄõ%2æ&ÇW6‚¢Ð¢Ò“°¢Ò6F6‚†W'&÷"’°¢ÆövvW"çv&â‚&ÖW76vUöWfVçEöf–ÆVB"Â°¢6†ææVÄ–C¢ÖW76vRæ6†ææVÄ–BÀ¢W'&÷#¢W'&÷"æÖW76vRÀ¢wV–ÆD–C¢ÖW76vRæwV–ÆCòæ–BÇÂçVÆÀ¢Ò“°¢Ð§Ò“° ¦gVæ7F–öâ6Æ÷6U6W'fW"‡6W'fW"’°¢–b‚6W'fW#òæÆ—7FVæ–ær’°¢&WGW&â&öÖ—6Rç&W6öÇfR‚“°¢Ð ¢&WGW&âæWr&öÖ—6R‚‡&W6öÇfR’Óâ°¢6öç7BF–ÖV÷WBÒ6WEF–ÖV÷WB‚‚’Óâ°¢6W'fW"æ6Æ÷6TÆÄ6öææV7F–öç3òâ‚“°¢&W6öÇfR‚“°¢ÒÂS“° ¢6W'fW"æ6Æ÷6R‚‚’Óâ°¢6ÆV%F–ÖV÷WB‡F–ÖV÷WB“°¢&W6öÇfR‚“°¢Ò“°¢6W'fW"æ6Æ÷6T–FÆT6öææV7F–öç3òâ‚“°¢Ò“°§Ð ¦7–æ2gVæ7F–öâ6‡WFF÷vâ‡&V6öâÂW†—D6öFRÒ’°¢–b‡6‡WGF–ætF÷vâ’°¢&WGW&ã°¢Ð ¢6‡WGF–ætF÷vâÒG'VS°¢ÆövvW"æ–æfò‚'6‡WFF÷vå÷7F'FVB"Â²&V6öâÒ“° ¢f÷"†6öç7BF–ÖW"öb66†VGVÆVEF–ÖW'2’°¢6ÆV%F–ÖV÷WB‡F–ÖW"“°¢Ð¢66†VGVÆVEF–ÖW'2æ6ÆV"‚“°¢&VÖ–æFW%F–ÖW'2æ6ÆV"‚“° ¢–b†Æöv–å&WG'•F–ÖW"’°¢6ÆV%F–ÖV÷WB†Æöv–å&WG'•F–ÖW"“°¢Æöv–å&WG'•F–ÖW"ÒçVÆÃ°¢Ð ¢f÷"†6öç7BwV–ÆD–Böb²ââæ×W6–57FFW2æ¶W—2‚•Ò’°¢FW7G&÷”×W6–57FFR†wV–ÆD–B“°¢Ð ¢6Æ–VçBæFW7G&÷’‚“°¢v—B6Æ÷6U6W'fW"††VÇF…6W'fW"“°¢ÆövvW"æ–æfò‚'6‡WFF÷våö6ö×ÆWFR"Â²&V6öâÒ“°¢&ö6W72æW†—B†W†—D6öFR“°§Ð §&ö6W72æöæ6R‚%4”uDU$Ò"Â‚’Óâ°¢fö–B6‡WFF÷vâ‚%4”uDU$Ò"“°§Ò“° §&ö6W72æöæ6R‚%4”t”åB"Â‚’Óâ°¢fö–B6‡WFF÷vâ‚%4”t”åB"“°§Ò“° §&ö6W72æöâ‚'Væ†æFÆVE&V¦V7F–öâ"Â†W'&÷"’Óâ°¢ÆövvW"æW'&÷"‚'Væ†æFÆVE÷&V¦V7F–öâ"Â°¢W'&÷#¢W'&÷"–ç7Fæ6VöbW'&÷"òW'&÷"ç7F6²¢7G&–ær†W'&÷"¢Ò“°¢fö–B6‡WFF÷vâ‚'Væ†æFÆVE&V¦V7F–öâ"Â“°§Ò“° §&ö6W72æöâ‚'Væ6Vv‡DW†6WF–öâ"Â†W'&÷"’Óâ°¢ÆövvW"æW'&÷"‚'Væ6Vv‡EöW†6WF–öâ"Â²W'&÷#¢W'&÷"ç7F6²ÇÂW'&÷"æÖW76vRÒ“°¢fö–B6‡WFF÷vâ‚'Væ6Vv‡DW†6WF–öâ"Â“°§Ò“° ¦†VÇF…6W'fW"Ò7F'D†VÇF…6W'fW"‚“° ¦7–æ2gVæ7F–öâÆöv–åv—F…&WG'’†GFV×BÒ’°¢–b‡6‡WGF–ætF÷vâÇÂ6Æ–VçBæ—5&VG’‚’’°¢&WGW&ã°¢Ð ¢G'’°¢v—B6Æ–VçBæÆöv–â‡Fö¶Vâ“°¢Ò6F6‚†W'&÷"’°¢–b‡6‡WGF–ætF÷vâÇÂ6Æ–VçBæ—5&VG’‚’’°¢&WGW&ã°¢Ð ¢6öç7B–çfÆ–EFö¶VâÐ¢W'&÷"æ6öFRÓÓÒ%Fö¶Vä–çfÆ–B"ÇÂö–çfÆ–BFö¶VçÇFö¶Væ–çfÆ–Bö’çFW7B†W'&÷"æÖW76vR“° ¢–b†–çfÆ–EFö¶Vâ’°¢ÆövvW"æW'&÷"‚&F—66÷&EöÆöv–åöf–ÆVB"Â²W'&÷#¢W'&÷"æÖW76vRÂfFÃ¢G'VRÒ“°¢v—B6‡WFF÷vâ‚&F—66÷&EFö¶Vä–çfÆ–B"Â“°¢&WGW&ã°¢Ð ¢6Æ–VçBæFW7G&÷’‚“°¢6öç7B&WG'”–ä×2ÒÖF‚æÖ–âƒcÂS¢"¢¢ÖF‚æÖ–âƒBÂGFV×BÒ’“°¢ÆövvW"çv&â‚&F—66÷&EöÆöv–å÷&WG'•÷66†VGVÆVB"Â°¢GFV×BÀ¢W'&÷#¢W'&÷"æÖW76vRÀ¢&WG'”–ä×0¢Ò“°¢Æöv–å&WG'•F–ÖW"Ò6WEF–ÖV÷WB‚‚’Óâ°¢Æöv–å&WG'•F–ÖW"ÒçVÆÃ°¢fö–BÆöv–åv—F…&WG'’†GFV×B²“°¢ÒÂ&WG'”–ä×2“°¢Ð§Ð §fö–BÆöv–åv—F…&WG'’‚“°
+      context.level >= automation.trigger.level;
+  });
+
+  for (const automation of automations) {
+    try {
+      if (automation.action.type === "add_role") {
+        if (!context.member) {
+          throw new Error("Automation member is unavailable.");
+        }
+        await context.member.roles.add(
+          automation.action.roleId,
+          `Tuantuan Panda automation: ${automation.name}`
+        );
+      } else {
+        const channel = await guild.channels.fetch(automation.action.channelId);
+        if (!channel?.isTextBased()) {
+          throw new Error("Automation channel is not text based.");
+        }
+        const content = replaceTemplate(
+          automation.action.message,
+          context.member,
+          guild
+        ).replaceAll("{level}", String(context.level || ""));
+        await channel.send({
+          allowedMentions: context.member ? { users: [context.member.id] } : { parse: [] },
+          content
+        });
+      }
+
+      recordAutomationRun(guild.id, automation.id);
+      if (guildSettings.moderation.auditTrail) {
+        addAuditEvent({
+          actorId: client.user?.id || "automation",
+          guildId: guild.id,
+          summary: `Ran automation ${automation.name}`,
+          type: "automation_run"
+        });
+      }
+    } catch (error) {
+      recordAutomationRun(guild.id, automation.id, error.message);
+      logger.warn("automation_run_failed", {
+        automationId: automation.id,
+        error: error.message,
+        guildId: guild.id
+      });
+    }
+  }
+}
+
+async function moderateMessage(message, guildSettings, language) {
+  if (
+    guildSettings.modules.moderation === false ||
+    !guildHasFeature(guildSettings, "moderation") ||
+    message.member?.permissions.has(PermissionFlagsBits.ManageMessages)
+  ) {
+    return false;
+  }
+
+  const violation = moderationEngine.inspectMessage(
+    {
+      content: message.content,
+      guildId: message.guild.id,
+      mentionCount:
+        message.mentions.users.size +
+        message.mentions.roles.size +
+        (message.mentions.everyone ? 5 : 0),
+      userId: message.author.id
+    },
+    guildSettings.moderation
+  );
+  if (!violation) {
+    return false;
+  }
+
+  if (message.deletable) {
+    await message.delete().catch((error) => {
+      logger.warn("auto_moderation_delete_failed", {
+        error: error.message,
+        guildId: message.guild.id
+      });
+    });
+  }
+  addWarning(message.guild.id, message.author.id, {
+    actorId: client.user?.id || "auto-moderation",
+    reason: violation.reason,
+    source: "auto"
+  });
+  if (guildSettings.moderation.auditTrail) {
+    addAuditEvent({
+      actorId: client.user?.id || "auto-moderation",
+      guildId: message.guild.id,
+      summary: `Auto moderation removed a message (${violation.reason})`,
+      type: "auto_moderation_action"
+    });
+  }
+  if (guildSettings.moderation.gentleWarnings) {
+    const notice = await message.channel.send({
+      allowedMentions: { users: [message.author.id] },
+      content: t(language, "autoModerationNotice", {
+        reason: violation.reason,
+        user: message.author.toString()
+      })
+    }).catch(() => null);
+    if (notice) {
+      scheduleTask(() => notice.delete().catch(() => null), 8000);
+    }
+  }
+  return true;
+}
+
+async function handleAntiRaidMember(member, guildSettings) {
+  if (
+    member.user.bot ||
+    guildSettings.modules.antiRaid === false ||
+    !guildSettings.moderation.antiRaid ||
+    !guildHasFeature(guildSettings, "antiRaid")
+  ) {
+    return false;
+  }
+
+  const status = moderationEngine.inspectJoin(member.guild.id);
+  if (!status.active) {
+    return false;
+  }
+
+  if (member.moderatable) {
+    await member.timeout(10 * 60 * 1000, "Tuantuan Panda anti-raid protection")
+      .catch((error) => logger.warn("anti_raid_timeout_failed", {
+        error: error.message,
+        guildId: member.guild.id,
+        userId: member.id
+      }));
+  }
+  if (guildSettings.moderation.auditTrail) {
+    addAuditEvent({
+      actorId: client.user?.id || "anti-raid",
+      guildId: member.guild.id,
+      summary: `Anti-raid protected against ${status.count} joins in 20 seconds`,
+      type: "anti_raid_activated"
+    });
+  }
+  const language = normalizeLanguage(guildSettings.language || defaultLanguage);
+  const alertChannel = member.guild.systemChannel;
+  if (alertChannel?.isTextBased()) {
+    await alertChannel.send({
+      allowedMentions: { parse: [] },
+      content: t(language, "antiRaidActivated", { count: status.count })
+    }).catch(() => null);
+  }
+  return true;
+}
+
+function scheduleTask(task, delay) {
+  const timer = setTimeout(() => {
+    scheduledTimers.delete(timer);
+    Promise.resolve(task()).catch((error) => {
+      logger.error("scheduled_task_failed", { error: error.message });
+    });
+  }, delay);
+
+  scheduledTimers.add(timer);
+  return timer;
+}
+
+function scheduleReminder(reminder) {
+  const dueAt = new Date(reminder.dueAt).getTime();
+  const delay = Math.max(0, dueAt - Date.now());
+
+  const timer = scheduleTask(async () => {
+    reminderTimers.delete(reminder.id);
+    const channel = await client.channels.fetch(reminder.channelId).catch(() => null);
+
+    if (channel?.isTextBased()) {
+      const language = normalizeLanguage(reminder.language || defaultLanguage);
+      await channel.send(
+        t(language, "reminderDue", {
+          user: `<@${reminder.userId}>`,
+          message: reminder.message
+        })
+      );
+    }
+
+    completeReminder(reminder.userId, reminder.id);
+  }, delay);
+
+  reminderTimers.set(reminder.id, timer);
+}
+
+function sampleItems(items, count) {
+  const copy = [...items];
+  const selected = [];
+
+  while (copy.length && selected.length < count) {
+    const index = Math.floor(Math.random() * copy.length);
+    selected.push(copy.splice(index, 1)[0]);
+  }
+
+  return selected;
+}
+
+function formatSeconds(seconds) {
+  if (!Number.isFinite(seconds) || seconds <= 0) {
+    return "live";
+  }
+
+  const minutes = Math.floor(seconds / 60);
+  const remainingSeconds = Math.floor(seconds % 60);
+  return `${minutes}:${String(remainingSeconds).padStart(2, "0")}`;
+}
+
+function getMusicState(guildId) {
+  const existing = musicStates.get(guildId);
+
+  if (existing) {
+    return existing;
+  }
+
+  const player = createAudioPlayer({
+    behaviors: {
+      noSubscriber: NoSubscriberBehavior.Pause
+    }
+  });
+  const state = {
+    connection: null,
+    current: null,
+    guildId,
+    language: defaultLanguage,
+    player,
+    queue: [],
+    textChannelId: null
+  };
+
+  player.on(AudioPlayerStatus.Idle, () => {
+    state.current = null;
+    playNextTrack(state).catch((error) => {
+      logger.error("music_next_failed", {
+        error: error.message,
+        guildId: state.guildId
+      });
+    });
+  });
+
+  player.on("error", (error) => {
+    logger.error("music_player_error", {
+      error: error.message,
+      guildId: state.guildId,
+      track: state.current?.title || null
+    });
+    state.current = null;
+    playNextTrack(state).catch((nextError) => {
+      logger.error("music_recovery_failed", {
+        error: nextError.message,
+        guildId: state.guildId
+      });
+    });
+  });
+
+  musicStates.set(guildId, state);
+  return state;
+}
+
+async function connectMusic(state, voiceChannel) {
+  if (state.connection && state.connection.joinConfig.channelId !== voiceChannel.id) {
+    state.connection.destroy();
+    state.connection = null;
+  }
+
+  if (!state.connection) {
+    state.connection = joinVoiceChannel({
+      adapterCreator: voiceChannel.guild.voiceAdapterCreator,
+      channelId: voiceChannel.id,
+      guildId: voiceChannel.guild.id,
+      selfDeaf: true
+    });
+
+    state.connection.on(VoiceConnectionStatus.Disconnected, async () => {
+      try {
+        await Promise.race([
+          entersState(state.connection, VoiceConnectionStatus.Signalling, 5000),
+          entersState(state.connection, VoiceConnectionStatus.Connecting, 5000)
+        ]);
+      } catch (error) {
+        state.connection?.destroy();
+        musicStates.delete(state.guildId);
+      }
+    });
+  }
+
+  state.connection.subscribe(state.player);
+  await entersState(state.connection, VoiceConnectionStatus.Ready, 30000);
+}
+
+async function resolveMusicTrack(query, requester) {
+  const validation = await play.validate(query).catch(() => false);
+
+  if (validation === "yt_video") {
+    const info = await play.video_basic_info(query).catch(() => null);
+    const details = info?.video_details;
+
+    return {
+      duration: details?.durationRaw || "",
+      requestedBy: requester.id,
+      title: details?.title || query,
+      url: details?.url || query
+    };
+  }
+
+  if (validation === "so_track") {
+    const track = await play.soundcloud(query).catch(() => null);
+
+    return {
+      duration: formatSeconds(track?.durationInSec),
+      requestedBy: requester.id,
+      title: track?.name || query,
+      url: track?.url || track?.permalink || query
+    };
+  }
+
+  if (validation && validation !== "search") {
+    throw new Error("Only individual YouTube or SoundCloud tracks are supported.");
+  }
+
+  const results = await play.search(query, {
+    limit: 1,
+    source: { youtube: "video" }
+  });
+  const video = results[0];
+
+  if (!video) {
+    return null;
+  }
+
+  return {
+    duration: video.durationRaw || "",
+    requestedBy: requester.id,
+    title: video.title || query,
+    url: video.url
+  };
+}
+
+async function playNextTrack(state) {
+  if (!state.connection || state.current) {
+    return;
+  }
+
+  const next = state.queue.shift();
+
+  if (!next) {
+    return;
+  }
+
+  state.current = next;
+
+  try {
+    const stream = await play.stream(next.url);
+    const resource = createAudioResource(stream.stream, {
+      inputType: stream.type
+    });
+
+    state.player.play(resource);
+    state.connection.subscribe(state.player);
+
+    const channel = state.textChannelId
+      ? await client.channels.fetch(state.textChannelId).catch(() => null)
+      : null;
+
+    if (channel?.isTextBased()) {
+      await channel.send({
+        embeds: [
+          softEmbed(
+            state.language,
+            "musicTitle",
+            `Now playing: **${next.title}**${next.duration ? ` (${next.duration})` : ""}`,
+            COLORS.lavender
+          )
+        ],
+        allowedMentions: { parse: [] }
+      });
+    }
+  } catch (error) {
+    logger.error("music_stream_failed", {
+      error: error.message,
+      guildId: state.guildId,
+      track: next.title
+    });
+    state.current = null;
+    await playNextTrack(state);
+  }
+}
+
+function destroyMusicState(guildId) {
+  const state = musicStates.get(guildId);
+
+  if (!state) {
+    const connection = getVoiceConnection(guildId);
+    connection?.destroy();
+    return;
+  }
+
+  state.queue = [];
+  state.current = null;
+  state.player.stop(true);
+  state.connection?.destroy();
+  musicStates.delete(guildId);
+}
+
+async function isRateLimited(interaction, language) {
+  const key = `${interaction.user.id}:${interaction.commandName}`;
+  const now = Date.now();
+  const lastUsedAt = commandCooldowns.get(key) || 0;
+
+  if (now - lastUsedAt < 2000) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "rateLimited"), COLORS.honey)
+    );
+    return true;
+  }
+
+  commandCooldowns.set(key, now);
+  return false;
+}
+
+function formatDate(date) {
+  if (!date) {
+    return "N/A";
+  }
+
+  return `<t:${Math.floor(date.getTime() / 1000)}:F>`;
+}
+
+function formatUptime(seconds) {
+  const days = Math.floor(seconds / 86400);
+  const hours = Math.floor((seconds % 86400) / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  const parts = [];
+
+  if (days) {
+    parts.push(`${days}d`);
+  }
+
+  if (hours) {
+    parts.push(`${hours}h`);
+  }
+
+  parts.push(`${minutes}m`);
+
+  return parts.join(" ");
+}
+
+function buildPlansEmbed(language) {
+  return softEmbed(
+    language,
+    "plansTitle",
+    t(language, "brandTagline"),
+    COLORS.sky
+  )
+    .addFields(
+      listTiers().map((tier) => ({
+        name: `${planName(language, tier.name)} - ${tier.monthlyPrice}`,
+        value: `${t(language, `plans.${tier.name}`)}\n${limitsText(language, tier)}`
+      }))
+    );
+}
+
+function buildMyPlanEmbed(language, user, guildSettings = null) {
+  const plan = normalizeTier(user.plan);
+  const tier = getTier(plan);
+  const rows = [
+    t(language, "currentPlan", { plan: planName(language, plan) }),
+    t(language, "verificationStatus", {
+      status: statusName(language, user.verificationStatus)
+    }),
+    limitsText(language, tier)
+  ];
+
+  if (guildSettings) {
+    rows.splice(
+      1,
+      0,
+      t(language, "currentServerPlan", {
+        plan: planName(language, guildSettings.plan)
+      })
+    );
+  }
+
+  return softEmbed(
+    language,
+    "myPlanTitle",
+    rows.join("\n"),
+    COLORS.mint
+  );
+}
+
+async function reply(interaction, payload) {
+  const normalizedPayload = { ...payload };
+
+  if (normalizedPayload.ephemeral) {
+    delete normalizedPayload.ephemeral;
+    normalizedPayload.flags = MessageFlags.Ephemeral;
+  }
+
+  if (interaction.replied || interaction.deferred) {
+    return interaction.followUp(normalizedPayload);
+  }
+
+  return interaction.reply(normalizedPayload);
+}
+
+async function handleHelp(interaction, language) {
+  const embed = softEmbed(
+    language,
+    "helpTitle",
+    t(language, "helpIntro"),
+    COLORS.blush
+  ).addFields(
+    {
+      name: t(language, "helpPlansField"),
+      value: "`/plans` `/myplan` `/membership` `/subscription` `/upgrade` `/verify` `/verification` `/feature` `/dashboard`",
+      inline: false
+    },
+    {
+      name: t(language, "helpToolsField"),
+      value:
+        "`/ping` `/botinfo` `/serverinfo` `/userinfo` `/avatar` `/choose` `/poll` `/fun` `/game` `/rank` `/leaderboard` `/daily` `/profile` `/music` `/note` `/remind` `/data`",
+      inline: false
+    },
+    {
+      name: t(language, "helpAdminField"),
+      value: "`/announce` `/mod` `/ticket` `/welcome` `/giveaway` `/audit` `/admin-set-plan` `/admin-set-server-plan`",
+      inline: false
+    }
+  );
+
+  await reply(interaction, { embeds: [embed], ephemeral: true });
+}
+
+async function handleLanguage(interaction) {
+  const language = normalizeLanguage(interaction.options.getString("language"));
+
+  updateUser(interaction.user.id, { language });
+
+  await reply(
+    interaction,
+    softMessage(language, "languageTitle", t(language, "languageUpdated"), COLORS.mint)
+  );
+}
+
+async function handlePlans(interaction, language) {
+  await reply(interaction, {
+    embeds: [buildPlansEmbed(language)],
+    ephemeral: true
+  });
+}
+
+async function handleMyPlan(interaction, language, user) {
+  const guildSettings = interaction.guild ? getGuild(interaction.guild.id) : null;
+
+  await reply(interaction, {
+    embeds: [buildMyPlanEmbed(language, user, guildSettings)],
+    ephemeral: true
+  });
+}
+
+async function handleMembership(interaction, language, user) {
+  const guildSettings = interaction.guild ? getGuild(interaction.guild.id) : null;
+  const access = effectiveAccessForUser(user, guildSettings);
+  const progress = membershipProgress(access.membershipPoints);
+  const multiplier = multiplierForPlan(access.plan, access.membershipPoints);
+  const summary = t(language, "membershipSummary", {
+    level: progress.current.level,
+    multiplier: multiplier.toFixed(3).replace(/0+$/, "").replace(/\.$/, ""),
+    name: progress.current.name,
+    plan: planName(language, access.plan),
+    points: progress.points
+  });
+  const next = progress.next
+    ? t(language, "membershipNext", {
+        level: progress.next.level,
+        name: progress.next.name,
+        remaining: progress.next.minPoints - progress.points,
+        reward: progress.next.reward,
+        target: progress.next.minPoints
+      })
+    : t(language, "membershipMax", { reward: progress.current.reward });
+
+  await reply(interaction, {
+    embeds: [softEmbed(language, "membershipTitle", `${summary}\n\n${next}`, COLORS.honey)],
+    ephemeral: true
+  });
+}
+
+async function handleDashboard(interaction, language) {
+  const dashboardUrl = new URL("/dashboard", config.publicBaseUrl).toString();
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "dashboardTitle",
+      t(language, "dashboardLink", { url: dashboardUrl }),
+      COLORS.sky
+    )
+  );
+}
+
+async function handleUpgrade(interaction, language) {
+  const tierName = normalizeTier(interaction.options.getString("tier"));
+  const tier = getTier(tierName);
+
+  if (tier.requiresVerification) {
+    const currentUser = getUser(interaction.user.id);
+    const keepsExistingVerification =
+      getTier(currentUser.plan).requiresVerification &&
+      currentUser.verificationStatus === "verified";
+
+    updateUser(interaction.user.id, {
+      requestedPlan: tierName,
+      verificationStatus: keepsExistingVerification ? "verified" : "pending"
+    });
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "verifyTitle",
+        t(language, "verificationQueued", {
+          plan: planName(language, tierName)
+        }),
+        COLORS.honey
+      )
+    );
+    return;
+  }
+
+  if (tier.paid) {
+    updateUser(interaction.user.id, {
+      requestedPlan: tierName
+    });
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "upgradeTitle",
+        t(language, "paymentRequired", {
+          plan: planName(language, tierName)
+        }),
+        COLORS.honey
+      )
+    );
+    return;
+  }
+
+  updateUser(interaction.user.id, {
+    plan: tierName,
+    requestedPlan: null,
+    verificationStatus: "none"
+  });
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "upgradeTitle",
+      t(language, "upgraded", {
+        plan: planName(language, tierName)
+      }),
+      COLORS.mint
+    )
+  );
+}
+
+function expectedVerificationCode(tierName) {
+  if (tierName === "student") {
+    return config.studentVerifyCode;
+  }
+
+  if (tierName === "enterprise") {
+    return config.enterpriseVerifyCode;
+  }
+
+  return null;
+}
+
+async function handleVerify(interaction, language) {
+  const tierName = normalizeTier(interaction.options.getString("tier"));
+  const code = interaction.options.getString("code");
+  const tier = getTier(tierName);
+  const expectedCode = expectedVerificationCode(tierName);
+
+  if (!tier.requiresVerification) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "noticeTitle",
+        t(language, "noVerificationRequired", {
+          plan: planName(language, tierName)
+        }),
+        COLORS.sky
+      )
+    );
+    return;
+  }
+
+  if (!expectedCode || code !== expectedCode) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "lockedTitle",
+        t(language, "invalidVerification", {
+          plan: planName(language, tierName)
+        }),
+        COLORS.softRed
+      )
+    );
+    return;
+  }
+
+  updateUser(interaction.user.id, {
+    plan: tierName,
+    requestedPlan: null,
+    verificationStatus: "verified"
+  });
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "verifyTitle",
+      t(language, "verified", {
+        plan: planName(language, tierName)
+      }),
+      COLORS.mint
+    )
+  );
+}
+
+function isCommercialAdmin(interaction) {
+  if (config.botOwnerIds.includes(interaction.user.id)) {
+    return true;
+  }
+
+  const applicationOwner = client.application?.owner;
+  if (
+    applicationOwner?.id === interaction.user.id ||
+    applicationOwner?.members?.has?.(interaction.user.id)
+  ) {
+    return true;
+  }
+
+  return (
+    process.env.NODE_ENV !== "production" &&
+    config.botOwnerIds.length === 0 &&
+    Boolean(
+      interaction.memberPermissions?.has(PermissionFlagsBits.ManageGuild)
+    )
+  );
+}
+
+function safeDisplayText(value) {
+  return String(value || "-")
+    .replaceAll("@", "@\u200b")
+    .replaceAll("`", "'");
+}
+
+function discordTime(isoDate) {
+  const timestamp = Math.floor(Date.parse(isoDate) / 1000);
+  return Number.isFinite(timestamp) ? `<t:${timestamp}:F>` : "-";
+}
+
+function verificationStatusLabel(language, status) {
+  return t(language, `requestStatuses.${status}`);
+}
+
+async function handleVerification(interaction, language) {
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "apply") {
+    const tierName = normalizeTier(interaction.options.getString("tier"));
+    const reference = interaction.options.getString("reference").trim();
+    const request = createVerificationRequest(
+      interaction.user.id,
+      tierName,
+      reference
+    );
+
+    if (!request.alreadyPending) {
+      const currentUser = getUser(interaction.user.id);
+      const keepsExistingVerification =
+        getTier(currentUser.plan).requiresVerification &&
+        currentUser.verificationStatus === "verified";
+
+      updateUser(interaction.user.id, {
+        requestedPlan: tierName,
+        verificationStatus: keepsExistingVerification ? "verified" : "pending"
+      });
+      addAuditEvent({
+        actorId: interaction.user.id,
+        guildId: interaction.guild?.id || "global",
+        summary: `Submitted verification request ${request.id} for ${tierName}`,
+        type: "verification_submitted"
+      });
+    }
+
+    const key = request.alreadyPending
+      ? "verificationAlreadyPending"
+      : "verificationRequestCreated";
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "verificationApplicationTitle",
+        t(language, key, {
+          id: request.id,
+          plan: planName(language, request.tier)
+        }),
+        request.alreadyPending ? COLORS.honey : COLORS.mint
+      )
+    );
+    return;
+  }
+
+  if (subcommand === "status") {
+    const request = getLatestVerificationRequest(interaction.user.id);
+
+    if (!request) {
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "verificationApplicationTitle",
+          t(language, "verificationNoRequest"),
+          COLORS.honey
+        )
+      );
+      return;
+    }
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "verificationApplicationTitle",
+        t(language, "verificationStatusMessage", {
+          id: request.id,
+          note: safeDisplayText(request.reviewNote),
+          plan: planName(language, request.tier),
+          status: verificationStatusLabel(language, request.status),
+          submitted: discordTime(request.createdAt)
+        }),
+        request.status === "approved" ? COLORS.mint : COLORS.lavender
+      )
+    );
+    return;
+  }
+
+  if (!isCommercialAdmin(interaction)) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "lockedTitle",
+        t(language, "commercialAdminOnly"),
+        COLORS.softRed
+      )
+    );
+    return;
+  }
+
+  const requestId = interaction.options.getString("request_id");
+  const request = getVerificationRequest(requestId);
+
+  if (!request) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "verificationApplicationTitle",
+        t(language, "verificationRequestMissing"),
+        COLORS.honey
+      )
+    );
+    return;
+  }
+
+  if (subcommand === "inspect") {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "verificationApplicationTitle",
+        t(language, "verificationInspectMessage", {
+          id: request.id,
+          plan: planName(language, request.tier),
+          reference: safeDisplayText(request.reference),
+          status: verificationStatusLabel(language, request.status),
+          submitted: discordTime(request.createdAt),
+          userId: request.userId
+        }),
+        COLORS.lavender
+      )
+    );
+    return;
+  }
+
+  const decision = interaction.options.getString("decision");
+  const reviewNote = interaction.options.getString("note") || null;
+  const reviewed = reviewVerificationRequest(
+    requestId,
+    interaction.user.id,
+    decision,
+    reviewNote
+  );
+
+  if (!reviewed) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "verificationApplicationTitle",
+        t(language, "verificationRequestMissing"),
+        COLORS.honey
+      )
+    );
+    return;
+  }
+
+  const applicant = getUser(reviewed.userId);
+  if (decision === "approved") {
+    updateUser(reviewed.userId, {
+      plan: reviewed.tier,
+      requestedPlan: null,
+      verificationStatus: "verified"
+    });
+  } else {
+    const retainsVerifiedPlan =
+      getTier(applicant.plan).requiresVerification &&
+      applicant.verificationStatus === "verified";
+    updateUser(reviewed.userId, {
+      requestedPlan: null,
+      verificationStatus: retainsVerifiedPlan ? "verified" : "none"
+    });
+  }
+
+  addAuditEvent({
+    actorId: interaction.user.id,
+    guildId: interaction.guild?.id || "global",
+    summary: `${decision} verification request ${reviewed.id} for user ${reviewed.userId}`,
+    type: "verification_reviewed"
+  });
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "verificationApplicationTitle",
+      t(language, "verificationReviewed", {
+        id: reviewed.id,
+        status: verificationStatusLabel(language, decision)
+      }),
+      decision === "approved" ? COLORS.mint : COLORS.honey
+    )
+  );
+
+  const target = await client.users.fetch(reviewed.userId).catch(() => null);
+  if (target) {
+    await target
+      .send({
+        embeds: [
+          softEmbed(
+          language,
+          "verificationApplicationTitle",
+          t(language, "verificationReviewed", {
+            id: reviewed.id,
+            status: verificationStatusLabel(language, decision)
+          }),
+          decision === "approved" ? COLORS.mint : COLORS.honey
+          )
+        ]
+      })
+      .catch(() => null);
+  }
+}
+
+async function handleData(interaction, language) {
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "export") {
+    const exported = exportUserData(interaction.user.id);
+    const buffer = Buffer.from(`${JSON.stringify(exported, null, 2)}\n`, "utf8");
+
+    if (buffer.length > 7.5 * 1024 * 1024) {
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "dataTitle",
+          t(language, "dataExportTooLarge"),
+          COLORS.honey
+        )
+      );
+      return;
+    }
+
+    const attachment = new AttachmentBuilder(buffer, {
+      name: `tuantuan-data-${interaction.user.id}.json`
+    });
+    await reply(interaction, {
+      content: t(language, "dataExportReady"),
+      ephemeral: true,
+      files: [attachment]
+    });
+    return;
+  }
+
+  const confirmation = interaction.options.getString("confirmation");
+  if (confirmation !== "DELETE") {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "dataTitle",
+        t(language, "dataDeleteConfirmation"),
+        COLORS.honey
+      )
+    );
+    return;
+  }
+
+  const result = deleteUserData(interaction.user.id);
+  for (const reminderId of result.reminderIds) {
+    const timer = reminderTimers.get(reminderId);
+    if (timer) {
+      clearTimeout(timer);
+      scheduledTimers.delete(timer);
+      reminderTimers.delete(reminderId);
+    }
+  }
+
+  await reply(
+    interaction,
+    softMessage(language, "dataTitle", t(language, "dataDeleted"), COLORS.mint)
+  );
+}
+
+async function handleFeature(interaction, language, user) {
+  const feature = interaction.options.getString("name");
+  const guildSettings = interaction.guild ? getGuild(interaction.guild.id) : null;
+  const guildAllowsFeature =
+    isGuildSubscriptionActive(guildSettings) &&
+    getTier(guildSettings.plan).features.includes(feature);
+  const allowed =
+    Boolean(FEATURES[feature]) &&
+    (canUseFeature(user, feature) || guildAllowsFeature);
+  const key = allowed ? "featureAllowed" : "featureDenied";
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      allowed ? "featureTitle" : "lockedTitle",
+      t(language, key, {
+        plan: planName(language, user.plan),
+        feature: featureName(language, feature)
+      }),
+      allowed ? COLORS.mint : COLORS.honey
+    )
+  );
+}
+
+async function handleSubscription(interaction, language) {
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  const guildSettings = getGuild(interaction.guild.id);
+  const tier = getTier(guildSettings.plan);
+  const hasActiveAccess = isGuildSubscriptionActive(guildSettings);
+  const membership = membershipProgress(guildSettings.membershipPoints);
+  const expiration = guildSettings.planExpiresAt
+    ? Math.floor(Date.parse(guildSettings.planExpiresAt) / 1000)
+    : null;
+  const details = [
+    t(language, "currentServerPlan", {
+      plan: planName(language, guildSettings.plan)
+    }),
+    `Status: ${guildSettings.planStatus}`,
+    `Access: ${hasActiveAccess ? "active" : "inactive"}`,
+    `Membership: Level ${membership.current.level} Â· ${membership.current.name} (${membership.points} points)`,
+    limitsText(language, tier)
+  ];
+
+  if (Number.isFinite(expiration)) {
+    details.splice(4, 0, `Expires: <t:${expiration}:F>`);
+  }
+
+  const embed = softEmbed(
+    language,
+    "subscriptionTitle",
+    details.join("\n"),
+    COLORS.lavender
+  ).addFields({
+    name: hasActiveAccess ? "Unlocked" : "Plan features (inactive)",
+    value: tier.features.map((feature) => featureName(language, feature)).join(", ")
+  });
+
+  await reply(interaction, { embeds: [embed], ephemeral: true });
+}
+
+async function handleAudit(interaction, language) {
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  const canManage =
+    interaction.memberPermissions &&
+    interaction.memberPermissions.has(PermissionFlagsBits.ManageGuild);
+
+  if (!canManage) {
+    await reply(
+      interaction,
+      softMessage(language, "lockedTitle", t(language, "adminOnly"), COLORS.softRed)
+    );
+    return;
+  }
+
+  const limit = interaction.options.getInteger("limit") || 10;
+  const events = listAuditEvents(interaction.guild.id, limit);
+  const description = events.length
+    ? events
+        .map((event) => {
+          return `**${event.type}** by <@${event.actorId}> - ${event.summary}`;
+        })
+        .join("\n")
+    : t(language, "auditEmpty");
+
+  await reply(
+    interaction,
+    softMessage(language, "auditTitle", description, COLORS.lavender)
+  );
+}
+
+async function handlePing(interaction, language) {
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "botInfoTitle",
+      t(language, "pingReply", {
+        latency: client.ws.ping
+      }),
+      COLORS.mint
+    )
+  );
+}
+
+async function handleBotInfo(interaction, language) {
+  const embed = softEmbed(
+    language,
+    "botInfoTitle",
+    t(language, "brandTagline"),
+    COLORS.lavender
+  )
+    .addFields(
+      {
+        name: "Discord.js",
+        value: packageInfo.dependencies["discord.js"],
+        inline: true
+      },
+      {
+        name: t(language, "uptime"),
+        value: formatUptime(Math.floor(process.uptime())),
+        inline: true
+      },
+      {
+        name: "Commands",
+        value: String(commandDefinitions.length),
+        inline: true
+      }
+    );
+
+  await reply(interaction, { embeds: [embed], ephemeral: true });
+}
+
+async function handleServerInfo(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "serverTools"))) {
+    return;
+  }
+
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  const owner = await interaction.guild.fetchOwner().catch(() => null);
+  const embed = softEmbed(
+    language,
+    "serverInfoTitle",
+    interaction.guild.name,
+    COLORS.sky
+  )
+    .setThumbnail(interaction.guild.iconURL({ size: 256 }))
+    .addFields(
+      {
+        name: "Name",
+        value: interaction.guild.name,
+        inline: true
+      },
+      {
+        name: t(language, "owner"),
+        value: owner ? owner.user.toString() : "N/A",
+        inline: true
+      },
+      {
+        name: t(language, "members"),
+        value: String(interaction.guild.memberCount),
+        inline: true
+      },
+      {
+        name: t(language, "channels"),
+        value: String(interaction.guild.channels.cache.size),
+        inline: true
+      },
+      {
+        name: t(language, "roles"),
+        value: String(interaction.guild.roles.cache.size),
+        inline: true
+      },
+      {
+        name: t(language, "createdAt"),
+        value: formatDate(interaction.guild.createdAt),
+        inline: false
+      }
+    );
+
+  await reply(interaction, { embeds: [embed], ephemeral: true });
+}
+
+async function handleUserInfo(interaction, language) {
+  const targetUser = interaction.options.getUser("user") || interaction.user;
+  const member = interaction.guild
+    ? await interaction.guild.members.fetch(targetUser.id).catch(() => null)
+    : null;
+
+  const embed = softEmbed(
+    language,
+    "userInfoTitle",
+    targetUser.toString(),
+    COLORS.mint
+  )
+    .setThumbnail(targetUser.displayAvatarURL({ size: 256 }))
+    .addFields(
+      {
+        name: "User",
+        value: targetUser.toString(),
+        inline: true
+      },
+      {
+        name: "ID",
+        value: targetUser.id,
+        inline: true
+      },
+      {
+        name: t(language, "createdAt"),
+        value: formatDate(targetUser.createdAt),
+        inline: false
+      },
+      {
+        name: t(language, "joinedAt"),
+        value: member ? formatDate(member.joinedAt) : "N/A",
+        inline: false
+      }
+    );
+
+  await reply(interaction, { embeds: [embed], ephemeral: true });
+}
+
+async function handleAvatar(interaction, language) {
+  const targetUser = interaction.options.getUser("user") || interaction.user;
+  const avatarUrl = targetUser.displayAvatarURL({ size: 1024 });
+  const embed = softEmbed(
+    language,
+    "userInfoTitle",
+    t(language, "avatarTitle", { user: targetUser.username }),
+    COLORS.lavender
+  )
+    .setImage(avatarUrl)
+    .setURL(avatarUrl);
+
+  await reply(interaction, { embeds: [embed], ephemeral: true });
+}
+
+async function handleChoose(interaction, language) {
+  const rawOptions = interaction.options.getString("options");
+  const options = rawOptions
+    .split(",")
+    .map((option) => option.trim())
+    .filter(Boolean);
+
+  const choice = options[Math.floor(Math.random() * options.length)] || rawOptions;
+
+  await reply(interaction, {
+    embeds: [
+      softEmbed(
+        language,
+        "choiceTitle",
+        t(language, "choiceReply", { choice }),
+        COLORS.honey
+      )
+    ]
+  });
+}
+
+async function handlePoll(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "polls"))) {
+    return;
+  }
+
+  const question = interaction.options.getString("question");
+  const options = [1, 2, 3, 4, 5]
+    .map((index) => interaction.options.getString(`option${index}`))
+    .filter(Boolean);
+
+  const embed = softEmbed(
+    language,
+    "pollTitle",
+    [`**${question}**`, "", ...options.map((option, index) => `${pollEmojis[index]} ${option}`)].join(
+      "\n"
+    ),
+    COLORS.honey
+  )
+    .setFooter({ text: `${t(language, "pollFooter")} | ${t(language, "brandName")}` });
+
+  await interaction.reply({ embeds: [embed] });
+  const pollMessage = await interaction.fetchReply();
+
+  for (const emoji of pollEmojis.slice(0, options.length)) {
+    await pollMessage.react(emoji);
+  }
+}
+
+async function handleAnnounce(interaction, language) {
+  const user = getUser(interaction.user.id);
+
+  if (!(await requireFeature(interaction, language, user, "customAnnouncements"))) {
+    return;
+  }
+
+  const canManage =
+    interaction.memberPermissions &&
+    interaction.memberPermissions.has(PermissionFlagsBits.ManageMessages);
+
+  if (!canManage) {
+    await reply(
+      interaction,
+      softMessage(language, "lockedTitle", t(language, "adminOnly"), COLORS.softRed)
+    );
+    return;
+  }
+
+  const message = interaction.options.getString("message");
+  await interaction.channel.send({
+    embeds: [
+      softEmbed(language, "announceTitle", message, COLORS.blush)
+        .setFooter({ text: t(language, "brandFooter") })
+    ],
+    allowedMentions: { parse: [] }
+  });
+
+  addAuditEvent({
+    actorId: interaction.user.id,
+    guildId: interaction.guild?.id || "dm",
+    summary: "Sent announcement",
+    type: "announcement_sent"
+  });
+
+  await reply(
+    interaction,
+    softMessage(language, "announceTitle", t(language, "announceSent"), COLORS.mint)
+  );
+}
+
+async function handleFun(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "funTools"))) {
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "coinflip") {
+    const side = Math.random() > 0.5 ? "Heads" : "Tails";
+
+    await reply(interaction, {
+      embeds: [
+        softEmbed(
+          language,
+          "funTitle",
+          t(language, "coinFlipReply", { side }),
+          COLORS.honey
+        )
+      ]
+    });
+    return;
+  }
+
+  if (subcommand === "roll") {
+    const sides = interaction.options.getInteger("sides") || 6;
+    const count = interaction.options.getInteger("count") || 1;
+    const rolls = Array.from({ length: count }, () => Math.floor(Math.random() * sides) + 1);
+    const total = rolls.reduce((sum, roll) => sum + roll, 0);
+
+    await reply(interaction, {
+      embeds: [
+        softEmbed(
+          language,
+          "funTitle",
+          t(language, "diceReply", {
+            count,
+            sides,
+            rolls: rolls.join(", "),
+            total
+          }),
+          COLORS.honey
+        )
+      ]
+    });
+    return;
+  }
+
+  if (subcommand === "8ball") {
+    const answer =
+      eightBallAnswers[Math.floor(Math.random() * eightBallAnswers.length)];
+
+    await reply(interaction, {
+      embeds: [
+        softEmbed(
+          language,
+          "funTitle",
+          t(language, "eightBallReply", { answer }),
+          COLORS.lavender
+        )
+      ]
+    });
+  }
+}
+
+async function handleGame(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "miniGames"))) {
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "rps") {
+    const choices = ["rock", "paper", "scissors"];
+    const userChoice = interaction.options.getString("choice");
+    const botChoice = choices[Math.floor(Math.random() * choices.length)];
+    const wins =
+      (userChoice === "rock" && botChoice === "scissors") ||
+      (userChoice === "paper" && botChoice === "rock") ||
+      (userChoice === "scissors" && botChoice === "paper");
+    const result =
+      userChoice === botChoice ? "Draw." : wins ? "You win." : "Tuantuan Panda wins.";
+
+    await reply(interaction, {
+      embeds: [
+        softEmbed(
+          language,
+          "gameTitle",
+          `You chose **${userChoice}**. I chose **${botChoice}**. ${result}`,
+          COLORS.honey
+        )
+      ]
+    });
+    return;
+  }
+
+  if (subcommand === "number") {
+    const guess = interaction.options.getInteger("guess");
+    const answer = Math.floor(Math.random() * 10) + 1;
+    const result =
+      guess === answer
+        ? "Correct. That was a very lucky little guess."
+        : `Not this time. The number was **${answer}**.`;
+
+    await reply(interaction, {
+      embeds: [
+        softEmbed(
+          language,
+          "gameTitle",
+          `Your guess: **${guess}**. ${result}`,
+          COLORS.mint
+        )
+      ]
+    });
+    return;
+  }
+
+  if (subcommand === "card") {
+    const rank = cardRanks[Math.floor(Math.random() * cardRanks.length)];
+    const suit = cardSuits[Math.floor(Math.random() * cardSuits.length)];
+
+    await reply(interaction, {
+      embeds: [
+        softEmbed(
+          language,
+          "gameTitle",
+          `You drew **${rank} of ${suit}**.`,
+          COLORS.lavender
+        )
+      ]
+    });
+  }
+}
+
+async function renderRankForInteraction(interaction, language, caller) {
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  if (!(await requireFeature(interaction, language, caller, "leveling"))) {
+    return;
+  }
+
+  const target = interaction.options.getUser("user") || interaction.user;
+  await interaction.deferReply();
+  const targetSettings = getUser(target.id);
+  const guildSettings = getGuild(interaction.guild.id);
+  const profile = getLevelProfile(interaction.guild.id, target.id);
+  const access = effectiveAccessForUser(targetSettings, guildSettings);
+  const plan = access.plan;
+  const rank = getUserRank(interaction.guild.id, target.id);
+  const member = await interaction.guild.members.fetch(target.id).catch(() => null);
+
+  const card = await renderRankCard({
+    avatarUrl: target.displayAvatarURL({ extension: "png", size: 256 }),
+    displayName: member?.displayName || target.globalName || target.username,
+    membershipLevel: membershipLevelFromPoints(access.membershipPoints).level,
+    plan,
+    profile,
+    rank
+  });
+  const attachment = new AttachmentBuilder(card, {
+    name: `tuantuan-rank-${target.id}.png`
+  });
+
+  await interaction.editReply({
+    content: `**${t(language, "rankTitle")}**`,
+    files: [attachment],
+    allowedMentions: { parse: [] }
+  });
+}
+
+async function handleRank(interaction, language, user) {
+  await renderRankForInteraction(interaction, language, user);
+}
+
+async function handleLeaderboard(interaction, language, user) {
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  if (!(await requireFeature(interaction, language, user, "leaderboards"))) {
+    return;
+  }
+
+  const entries = getLeaderboard(
+    interaction.guild.id,
+    interaction.options.getInteger("limit") || 10
+  );
+
+  if (!entries.length) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "leaderboardTitle",
+        t(language, "leaderboardEmpty"),
+        COLORS.honey
+      )
+    );
+    return;
+  }
+
+  const rows = await Promise.all(
+    entries.map(async (entry, index) => {
+      const member = await interaction.guild.members.fetch(entry.userId).catch(() => null);
+      const name = member?.displayName || `User ${entry.userId.slice(-6)}`;
+      const marker = ["ðŸ¥‡", "ðŸ¥ˆ", "ðŸ¥‰"][index] || `**${index + 1}.**`;
+      return `${marker} ${safeDisplayText(name)}  â€¢  Level **${entry.level}**  â€¢  ${entry.xp.toLocaleString()} XP`;
+    })
+  );
+
+  await reply(interaction, {
+    embeds: [
+      softEmbed(
+        language,
+        "leaderboardTitle",
+        rows.join("\n"),
+        COLORS.honey
+      ).setThumbnail(interaction.guild.iconURL({ extension: "png", size: 256 }))
+    ]
+  });
+}
+
+async function handleDaily(interaction, language, user) {
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  if (!(await requireFeature(interaction, language, user, "leveling"))) {
+    return;
+  }
+
+  const guildSettings = getGuild(interaction.guild.id);
+  const access = effectiveAccessForUser(user, guildSettings);
+  const plan = access.plan;
+  const multiplier = dailyMultiplierForPlan(plan, access.membershipPoints);
+  const result = claimDailyExperience(
+    interaction.guild.id,
+    interaction.user.id,
+    multiplier
+  );
+  const description = result.claimed
+    ? t(language, "dailyClaimed", {
+        multiplier: multiplier.toFixed(2).replace(/0+$/, "").replace(/\.$/, ""),
+        streak: result.streak,
+        xp: result.reward
+      })
+    : t(language, "dailyAlreadyClaimed");
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "dailyTitle",
+      description,
+      result.claimed ? COLORS.mint : COLORS.honey
+    )
+  );
+}
+
+async function handleProfile(interaction, language, user) {
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "view") {
+    await renderRankForInteraction(interaction, language, user);
+    return;
+  }
+
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  if (!(await requireFeature(interaction, language, user, "profileCustomization"))) {
+    return;
+  }
+
+  const guildSettings = getGuild(interaction.guild.id);
+  const plan = effectivePlanForUser(user, guildSettings);
+  let patch;
+
+  if (subcommand === "bio") {
+    patch = { bio: interaction.options.getString("text").trim() };
+  } else if (subcommand === "color") {
+    const accent = normalizeHexColor(interaction.options.getString("hex"));
+    if (!accent) {
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "profileTitle",
+          t(language, "profileInvalidColor"),
+          COLORS.honey
+        )
+      );
+      return;
+    }
+    patch = { accent };
+  } else if (subcommand === "theme") {
+    const background = interaction.options.getString("style");
+    if (background === "gold" && plan !== "enterprise") {
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "lockedTitle",
+          t(language, "profileEnterpriseTheme"),
+          COLORS.honey
+        )
+      );
+      return;
+    }
+    patch = { background };
+  } else {
+    patch = { accent: null, background: "garden", bio: null };
+  }
+
+  updateLevelProfile(interaction.guild.id, interaction.user.id, patch);
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "profileTitle",
+      t(language, "profileUpdated"),
+      COLORS.mint
+    )
+  );
+}
+
+function buildQueueDescription(state) {
+  const rows = [];
+
+  if (state.current) {
+    rows.push(`Now: **${state.current.title}**`);
+  }
+
+  if (state.queue.length) {
+    rows.push(
+      "",
+      ...state.queue.slice(0, 10).map((track, index) => {
+        return `${index + 1}. ${track.title}${track.duration ? ` (${track.duration})` : ""}`;
+      })
+    );
+  }
+
+  if (!rows.length) {
+    return "The queue is empty.";
+  }
+
+  if (state.queue.length > 10) {
+    rows.push(`...and ${state.queue.length - 10} more.`);
+  }
+
+  return rows.join("\n");
+}
+
+async function handleMusic(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "music"))) {
+    return;
+  }
+
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+  const state = getMusicState(interaction.guild.id);
+  state.language = language;
+  state.textChannelId = interaction.channelId;
+
+  if (subcommand === "play") {
+    const voiceChannel = interaction.member?.voice?.channel;
+
+    if (!voiceChannel) {
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "musicTitle",
+          "Join a voice channel first, then ask me to play music.",
+          COLORS.honey
+        )
+      );
+      return;
+    }
+
+    await interaction.deferReply();
+
+    try {
+      await connectMusic(state, voiceChannel);
+
+      const query = interaction.options.getString("query");
+      const track = await resolveMusicTrack(query, interaction.user);
+
+      if (!track) {
+        await interaction.editReply({
+          embeds: [
+            softEmbed(
+              language,
+              "musicTitle",
+              "I could not find a playable track for that search.",
+              COLORS.honey
+            )
+          ]
+        });
+        return;
+      }
+
+      state.queue.push(track);
+      const queuePosition = state.queue.length;
+      await playNextTrack(state);
+
+      await interaction.editReply({
+        embeds: [
+          softEmbed(
+            language,
+            "musicTitle",
+            `Queued **${track.title}**${queuePosition > 1 ? ` at position ${queuePosition}.` : "."}`,
+            COLORS.mint
+          )
+        ],
+        allowedMentions: { parse: [] }
+      });
+    } catch (error) {
+      logger.error("music_play_failed", {
+        error: error.message,
+        guildId: interaction.guild.id
+      });
+      await interaction.editReply({
+        embeds: [
+          softEmbed(
+            language,
+            "musicTitle",
+            "I could not start that track. Please check my voice permissions and try another song.",
+            COLORS.softRed
+          )
+        ]
+      });
+    }
+    return;
+  }
+
+  if (subcommand === "queue") {
+    await reply(interaction, {
+      embeds: [
+        softEmbed(language, "musicTitle", buildQueueDescription(state), COLORS.lavender)
+      ],
+      ephemeral: true
+    });
+    return;
+  }
+
+  if (subcommand === "nowplaying") {
+    const description = state.current
+      ? `Now playing: **${state.current.title}**${state.current.duration ? ` (${state.current.duration})` : ""}`
+      : "Nothing is playing right now.";
+
+    await reply(interaction, {
+      embeds: [softEmbed(language, "musicTitle", description, COLORS.lavender)],
+      ephemeral: true
+    });
+    return;
+  }
+
+  if (subcommand === "skip") {
+    state.player.stop(true);
+    await reply(
+      interaction,
+      softMessage(language, "musicTitle", "Skipped the current track.", COLORS.mint)
+    );
+    return;
+  }
+
+  if (subcommand === "pause") {
+    state.player.pause();
+    await reply(
+      interaction,
+      softMessage(language, "musicTitle", "Paused the music.", COLORS.honey)
+    );
+    return;
+  }
+
+  if (subcommand === "resume") {
+    state.player.unpause();
+    await reply(
+      interaction,
+      softMessage(language, "musicTitle", "Resumed the music.", COLORS.mint)
+    );
+    return;
+  }
+
+  if (subcommand === "stop") {
+    state.queue = [];
+    state.current = null;
+    state.player.stop(true);
+    await reply(
+      interaction,
+      softMessage(language, "musicTitle", "Stopped the music and cleared the queue.", COLORS.honey)
+    );
+    return;
+  }
+
+  if (subcommand === "leave") {
+    destroyMusicState(interaction.guild.id);
+    await reply(
+      interaction,
+      softMessage(language, "musicTitle", "I left the voice channel.", COLORS.honey)
+    );
+  }
+}
+
+async function handleNote(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "notes"))) {
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "add") {
+    addNote(interaction.user.id, interaction.options.getString("text"));
+
+    await reply(
+      interaction,
+      softMessage(language, "noteTitle", t(language, "noteAdded"), COLORS.mint)
+    );
+    return;
+  }
+
+  if (subcommand === "list") {
+    const notes = listNotes(interaction.user.id);
+    const description = notes.length
+      ? notes.map((note, index) => `**${index + 1}.** ${note.text}`).join("\n")
+      : t(language, "noteListEmpty");
+
+    await reply(
+      interaction,
+      softMessage(language, "noteTitle", description, COLORS.lavender)
+    );
+    return;
+  }
+
+  if (subcommand === "delete") {
+    const number = interaction.options.getInteger("number");
+    const deleted = deleteNote(interaction.user.id, number);
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "noteTitle",
+        deleted
+          ? t(language, "noteDeleted", { number })
+          : t(language, "noteMissing", { number }),
+        deleted ? COLORS.mint : COLORS.honey
+      )
+    );
+  }
+}
+
+async function handleRemind(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "reminders"))) {
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "create") {
+    const minutes = interaction.options.getInteger("minutes");
+    const message = interaction.options.getString("message");
+    const reminder = addReminder(interaction.user.id, {
+      channelId: interaction.channelId,
+      dueAt: new Date(Date.now() + minutes * 60 * 1000).toISOString(),
+      language,
+      message
+    });
+
+    scheduleReminder({
+      userId: interaction.user.id,
+      ...reminder
+    });
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "remindTitle",
+        t(language, "reminderCreated", { minutes, message }),
+        COLORS.mint
+      )
+    );
+    return;
+  }
+
+  if (subcommand === "list") {
+    const reminders = listReminders(interaction.user.id);
+    const description = reminders.length
+      ? reminders
+          .map((reminder, index) => {
+            return `**${index + 1}.** <t:${Math.floor(
+              new Date(reminder.dueAt).getTime() / 1000
+            )}:R> - ${reminder.message}`;
+          })
+          .join("\n")
+      : t(language, "reminderListEmpty");
+
+    await reply(
+      interaction,
+      softMessage(language, "remindTitle", description, COLORS.sky)
+    );
+  }
+}
+
+async function handleMod(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "moderation"))) {
+    return;
+  }
+
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  const canManage =
+    interaction.memberPermissions &&
+    interaction.memberPermissions.has(PermissionFlagsBits.ManageMessages);
+
+  if (!canManage) {
+    await reply(
+      interaction,
+      softMessage(language, "lockedTitle", t(language, "adminOnly"), COLORS.softRed)
+    );
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  try {
+    if (subcommand === "clear") {
+      const amount = interaction.options.getInteger("amount");
+      const deleted = await interaction.channel.bulkDelete(amount, true);
+
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "modTitle",
+          t(language, "clearedMessages", { count: deleted.size }),
+          COLORS.mint
+        )
+      );
+      addAuditEvent({
+        actorId: interaction.user.id,
+        guildId: interaction.guild.id,
+        summary: `Cleared ${deleted.size} messages`,
+        type: "messages_cleared"
+      });
+      return;
+    }
+
+    if (subcommand === "warn") {
+      const targetUser = interaction.options.getUser("user");
+      const reason = interaction.options.getString("reason") || "No reason";
+
+      addWarning(interaction.guild.id, targetUser.id, {
+        moderatorId: interaction.user.id,
+        reason
+      });
+
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "modTitle",
+          t(language, "warnedUser", {
+            user: targetUser.toString(),
+            reason
+          }),
+          COLORS.honey
+        )
+      );
+      addAuditEvent({
+        actorId: interaction.user.id,
+        guildId: interaction.guild.id,
+        summary: `Warned ${targetUser.id}: ${reason}`,
+        type: "user_warned"
+      });
+      return;
+    }
+
+    if (subcommand === "warnings") {
+      const targetUser = interaction.options.getUser("user");
+      const warnings = listWarnings(interaction.guild.id, targetUser.id);
+      const description = warnings.length
+        ? warnings
+            .map((warning, index) => {
+              return `**${index + 1}.** ${warning.reason} - <@${warning.moderatorId}>`;
+            })
+            .join("\n")
+        : t(language, "warningsEmpty", { user: targetUser.toString() });
+
+      await reply(
+        interaction,
+        softMessage(language, "modTitle", description, COLORS.lavender)
+      );
+      addAuditEvent({
+        actorId: interaction.user.id,
+        guildId: interaction.guild.id,
+        summary: `Cleared warnings for ${targetUser.id}`,
+        type: "warnings_cleared"
+      });
+      return;
+    }
+
+    if (subcommand === "clearwarnings") {
+      const targetUser = interaction.options.getUser("user");
+      clearWarnings(interaction.guild.id, targetUser.id);
+
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "modTitle",
+          t(language, "warningsCleared", { user: targetUser.toString() }),
+          COLORS.mint
+        )
+      );
+      addAuditEvent({
+        actorId: interaction.user.id,
+        guildId: interaction.guild.id,
+        summary: `Timed out ${targetUser.id} for ${minutes} minutes`,
+        type: "user_timed_out"
+      });
+      return;
+    }
+
+    if (subcommand === "timeout") {
+      const targetUser = interaction.options.getUser("user");
+      const minutes = interaction.options.getInteger("minutes");
+      const reason = interaction.options.getString("reason") || "No reason";
+      const member = await interaction.guild.members.fetch(targetUser.id);
+
+      await member.timeout(minutes * 60 * 1000, reason);
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "modTitle",
+          t(language, "timeoutUser", {
+            user: targetUser.toString(),
+            minutes
+          }),
+          COLORS.mint
+        )
+      );
+      return;
+    }
+
+    if (subcommand === "slowmode") {
+      const seconds = interaction.options.getInteger("seconds");
+      await interaction.channel.setRateLimitPerUser(seconds);
+
+      await reply(
+        interaction,
+        softMessage(
+          language,
+          "modTitle",
+          t(language, "slowmodeSet", { seconds }),
+          COLORS.mint
+        )
+      );
+      addAuditEvent({
+        actorId: interaction.user.id,
+        guildId: interaction.guild.id,
+        summary: `Set slowmode to ${seconds} seconds`,
+        type: "slowmode_set"
+      });
+    }
+  } catch (error) {
+    console.error(error);
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "modTitle",
+        t(language, "missingPermission"),
+        COLORS.softRed
+      )
+    );
+  }
+}
+
+async function handleTicket(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "tickets"))) {
+    return;
+  }
+
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    addAuditEvent({
+      actorId: interaction.user.id,
+      guildId: interaction.guild.id,
+      summary: `Created ticket ${channel.id}`,
+      type: "ticket_created"
+    });
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "create") {
+    const topic = interaction.options.getString("topic") || "support";
+    const channel = await interaction.guild.channels.create({
+      name: `ticket-${interaction.user.username}`.toLowerCase().replace(/[^a-z0-9-]/g, "-"),
+      type: ChannelType.GuildText,
+      topic,
+      permissionOverwrites: [
+        {
+          id: interaction.guild.roles.everyone.id,
+          deny: ["ViewChannel"]
+        },
+        {
+          id: interaction.user.id,
+          allow: ["ViewChannel", "SendMessages", "ReadMessageHistory"]
+        },
+        {
+          id: client.user.id,
+          allow: ["ViewChannel", "SendMessages", "ManageChannels", "ReadMessageHistory"]
+        }
+      ]
+    });
+
+    await channel.send({
+      embeds: [
+        softEmbed(
+          language,
+          "ticketTitle",
+          `${interaction.user} - ${topic}`,
+          COLORS.sky
+        )
+      ]
+    });
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "ticketTitle",
+        t(language, "ticketCreated", { channel: channel.toString() }),
+        COLORS.mint
+      )
+    );
+    return;
+  }
+
+  if (subcommand === "close") {
+    await reply(
+      interaction,
+      softMessage(language, "ticketTitle", t(language, "ticketClosed"), COLORS.honey)
+    );
+
+    scheduleTask(() => {
+      interaction.channel.delete("Ticket closed").catch(() => null);
+    }, 3000);
+    addAuditEvent({
+      actorId: interaction.user.id,
+      guildId: interaction.guild.id,
+      summary: `Closed ticket ${interaction.channelId}`,
+      type: "ticket_closed"
+    });
+  }
+}
+
+async function handleWelcome(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "welcome"))) {
+    return;
+  }
+
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    addAuditEvent({
+      actorId: interaction.user.id,
+      guildId: interaction.guild.id,
+      summary: `Updated welcome channel to ${channel.id}`,
+      type: "welcome_updated"
+    });
+    return;
+  }
+
+  const subcommand = interaction.options.getSubcommand();
+
+  if (subcommand === "set") {
+    const channel = interaction.options.getChannel("channel");
+    const message = interaction.options.getString("message");
+
+    updateGuild(interaction.guild.id, {
+      language,
+      welcomeChannelId: channel.id,
+      welcomeMessage: message
+    });
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "welcomeTitle",
+        t(language, "welcomeSaved", { channel: channel.toString() }),
+        COLORS.mint
+      )
+    );
+    return;
+  }
+
+  if (subcommand === "test") {
+    const guildSettings = getGuild(interaction.guild.id);
+    const message = replaceTemplate(
+      guildSettings.welcomeMessage,
+      interaction.user,
+      interaction.guild
+    );
+
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "welcomeTitle",
+        t(language, "welcomePreview", {
+          user: interaction.user.toString(),
+          message
+        }),
+        COLORS.blush
+      )
+    );
+  }
+}
+
+async function handleGiveaway(interaction, language, user) {
+  if (!(await requireFeature(interaction, language, user, "giveaways"))) {
+    return;
+  }
+
+  const prize = interaction.options.getString("prize");
+  const minutes = interaction.options.getInteger("minutes");
+  const winnerCount = interaction.options.getInteger("winners") || 1;
+  const embed = softEmbed(
+    language,
+    "giveawayTitle",
+    t(language, "giveawayStarted", { prize, minutes }),
+    COLORS.honey
+  );
+
+  await interaction.reply({ embeds: [embed] });
+  const message = await interaction.fetchReply();
+  await message.react(giveawayEmoji);
+  addAuditEvent({
+    actorId: interaction.user.id,
+    guildId: interaction.guild?.id || "dm",
+    summary: `Started giveaway: ${prize}`,
+    type: "giveaway_started"
+  });
+
+  scheduleTask(async () => {
+    const fetched = await interaction.channel.messages.fetch(message.id).catch(() => null);
+    const reaction = fetched?.reactions.cache.get(giveawayEmoji);
+    const users = reaction
+      ? (await reaction.users.fetch()).filter((entry) => !entry.bot).map((entry) => entry)
+      : [];
+    const winners = sampleItems(users, winnerCount);
+    const description = winners.length
+      ? t(language, "giveawayEnded", {
+          winners: winners.map((winner) => winner.toString()).join(", ")
+        })
+      : t(language, "giveawayNoEntries");
+
+    await interaction.channel.send({
+      embeds: [softEmbed(language, "giveawayTitle", description, COLORS.honey)]
+    });
+  }, minutes * 60 * 1000);
+}
+
+async function handleAdminSetPlan(interaction, language) {
+  if (!isCommercialAdmin(interaction)) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "lockedTitle",
+        t(language, "commercialAdminOnly"),
+        COLORS.softRed
+      )
+    );
+    return;
+  }
+
+  const targetUser = interaction.options.getUser("user");
+  const tierName = normalizeTier(interaction.options.getString("tier"));
+  const tier = getTier(tierName);
+  const defaultStatus = tier.requiresVerification ? "verified" : "none";
+  const verificationStatus =
+    interaction.options.getString("verification") || defaultStatus;
+  const membershipLevel = interaction.options.getInteger("membership_level");
+  const existingUser = getUser(targetUser.id);
+
+  updateUser(targetUser.id, {
+    membershipPoints: membershipLevel
+      ? membershipPointsForLevel(membershipLevel)
+      : existingUser.membershipPoints,
+    plan: tierName,
+    requestedPlan: null,
+    verificationStatus
+  });
+
+  addAuditEvent({
+    actorId: interaction.user.id,
+    guildId: interaction.guild?.id || "global",
+    summary: `Set user ${targetUser.id} to ${tierName} (${verificationStatus})`,
+    type: "user_plan_updated"
+  });
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "successTitle",
+      t(language, "adminPlanUpdated", {
+        user: targetUser.toString(),
+        plan: planName(language, tierName),
+        status: statusName(language, verificationStatus)
+      }),
+      COLORS.mint
+    )
+  );
+}
+
+async function handleAdminSetServerPlan(interaction, language) {
+  if (!interaction.guild) {
+    await reply(
+      interaction,
+      softMessage(language, "noticeTitle", t(language, "noGuild"), COLORS.honey)
+    );
+    return;
+  }
+
+  if (!isCommercialAdmin(interaction)) {
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "lockedTitle",
+        t(language, "commercialAdminOnly"),
+        COLORS.softRed
+      )
+    );
+    return;
+  }
+
+  const tierName = normalizeTier(interaction.options.getString("tier"));
+  const status = interaction.options.getString("status") || "active";
+  const days = interaction.options.getInteger("days");
+  const membershipLevel = interaction.options.getInteger("membership_level");
+  const planExpiresAt = days
+    ? new Date(Date.now() + days * 24 * 60 * 60 * 1000).toISOString()
+    : null;
+
+  setGuildPlan(interaction.guild.id, {
+    membershipPoints: membershipLevel
+      ? membershipPointsForLevel(membershipLevel)
+      : undefined,
+    plan: tierName,
+    planExpiresAt,
+    planSource: "manual",
+    planStatus: status
+  });
+
+  addAuditEvent({
+    actorId: interaction.user.id,
+    guildId: interaction.guild.id,
+    summary: `Set server plan to ${tierName} (${status})${days ? ` for ${days} day(s)` : ""}`,
+    type: "server_plan_updated"
+  });
+
+  await reply(
+    interaction,
+    softMessage(
+      language,
+      "subscriptionTitle",
+      t(language, "serverPlanUpdated", {
+        plan: planName(language, tierName),
+        status
+      }),
+      COLORS.mint
+    )
+  );
+}
+
+client.once(Events.ClientReady, async () => {
+  if (shuttingDown) {
+    client.destroy();
+    return;
+  }
+
+  await client.application.fetch().catch((error) => {
+    logger.warn("application_owner_fetch_failed", { error: error.message });
+  });
+
+  if (shuttingDown || !client.isReady()) {
+    client.destroy();
+    return;
+  }
+
+  if (loginRetryTimer) {
+    clearTimeout(loginRetryTimer);
+    loginRetryTimer = null;
+  }
+
+  client.user.setPresence({
+    status: "online",
+    activities: [
+      {
+        name: "å›¢å›¢ç†ŠçŒ«æ¸©æŸ”é™ªä¼´å¤§å®¶ | /help",
+        type: ActivityType.Listening
+      }
+    ]
+  });
+  for (const reminder of listAllReminders()) {
+    scheduleReminder(reminder);
+  }
+  logger.info("bot_ready", {
+    commands: commandDefinitions.length,
+    tag: client.user.tag
+  });
+});
+
+client.on(Events.GuildMemberAdd, async (member) => {
+  try {
+    const guildSettings = getGuild(member.guild.id);
+
+    if (await handleAntiRaidMember(member, guildSettings)) {
+      return;
+    }
+
+    await runGuildAutomations(member.guild, "member_join", { member });
+
+    if (guildSettings.modules.welcome === false) {
+      return;
+    }
+
+    if (guildSettings.welcomeRoleId) {
+      await member.roles.add(guildSettings.welcomeRoleId, "Tuantuan Panda welcome role")
+        .catch((error) => {
+          logger.warn("welcome_role_failed", {
+            error: error.message,
+            guildId: member.guild.id,
+            roleId: guildSettings.welcomeRoleId
+          });
+        });
+    }
+
+    if (!guildSettings.welcomeChannelId) {
+      return;
+    }
+
+    const channel = await member.guild.channels
+      .fetch(guildSettings.welcomeChannelId)
+      .catch(() => null);
+
+    if (!channel?.isTextBased()) {
+      return;
+    }
+
+    const language = normalizeLanguage(guildSettings.language || defaultLanguage);
+    const message = replaceTemplate(guildSettings.welcomeMessage, member, member.guild);
+
+    await channel.send({
+      embeds: [softEmbed(language, "welcomeTitle", message, COLORS.blush)]
+    });
+  } catch (error) {
+    logger.warn("welcome_message_failed", {
+      error: error.message,
+      guildId: member.guild.id
+    });
+  }
+});
+
+client.on("interactionCreate", async (interaction) => {
+  if (interaction.isAutocomplete()) {
+    if (interaction.commandName === "feature") {
+      const focused = interaction.options.getFocused().toLowerCase();
+      const choices = Object.keys(FEATURES)
+        .filter((feature) => feature.toLowerCase().includes(focused))
+        .slice(0, 25)
+        .map((feature) => ({ name: feature, value: feature }));
+      await interaction.respond(choices).catch(() => null);
+    }
+    return;
+  }
+
+  if (!interaction.isChatInputCommand()) {
+    return;
+  }
+
+  const user = getUser(interaction.user.id);
+  const language = resolveLanguage(interaction, user);
+
+  try {
+    if (await isRateLimited(interaction, language)) {
+      return;
+    }
+
+    addUsageEvent({
+      commandName: interaction.commandName,
+      guildId: interaction.guild?.id || null,
+      userId: interaction.user.id
+    });
+
+    logger.info("command_used", {
+      commandName: interaction.commandName,
+      guildId: interaction.guild?.id || null,
+      userId: interaction.user.id
+    });
+
+    if (interaction.commandName === "help") {
+      await handleHelp(interaction, language);
+    } else if (interaction.commandName === "language") {
+      await handleLanguage(interaction);
+    } else if (interaction.commandName === "plans") {
+      await handlePlans(interaction, language);
+    } else if (interaction.commandName === "myplan") {
+      await handleMyPlan(interaction, language, user);
+    } else if (interaction.commandName === "upgrade") {
+      await handleUpgrade(interaction, language);
+    } else if (interaction.commandName === "verify") {
+      await handleVerify(interaction, language);
+    } else if (interaction.commandName === "verification") {
+      await handleVerification(interaction, language);
+    } else if (interaction.commandName === "data") {
+      await handleData(interaction, language);
+    } else if (interaction.commandName === "feature") {
+      await handleFeature(interaction, language, user);
+    } else if (interaction.commandName === "subscription") {
+      await handleSubscription(interaction, language);
+    } else if (interaction.commandName === "membership") {
+      await handleMembership(interaction, language, user);
+    } else if (interaction.commandName === "dashboard") {
+      await handleDashboard(interaction, language);
+    } else if (interaction.commandName === "ping") {
+      await handlePing(interaction, language);
+    } else if (interaction.commandName === "botinfo") {
+      await handleBotInfo(interaction, language);
+    } else if (interaction.commandName === "serverinfo") {
+      await handleServerInfo(interaction, language, user);
+    } else if (interaction.commandName === "userinfo") {
+      await handleUserInfo(interaction, language);
+    } else if (interaction.commandName === "avatar") {
+      await handleAvatar(interaction, language);
+    } else if (interaction.commandName === "choose") {
+      await handleChoose(interaction, language);
+    } else if (interaction.commandName === "poll") {
+      await handlePoll(interaction, language, user);
+    } else if (interaction.commandName === "announce") {
+      await handleAnnounce(interaction, language);
+    } else if (interaction.commandName === "fun") {
+      await handleFun(interaction, language, user);
+    } else if (interaction.commandName === "game") {
+      await handleGame(interaction, language, user);
+    } else if (interaction.commandName === "rank") {
+      await handleRank(interaction, language, user);
+    } else if (interaction.commandName === "leaderboard") {
+      await handleLeaderboard(interaction, language, user);
+    } else if (interaction.commandName === "daily") {
+      await handleDaily(interaction, language, user);
+    } else if (interaction.commandName === "profile") {
+      await handleProfile(interaction, language, user);
+    } else if (interaction.commandName === "music") {
+      await handleMusic(interaction, language, user);
+    } else if (interaction.commandName === "note") {
+      await handleNote(interaction, language, user);
+    } else if (interaction.commandName === "remind") {
+      await handleRemind(interaction, language, user);
+    } else if (interaction.commandName === "mod") {
+      await handleMod(interaction, language, user);
+    } else if (interaction.commandName === "ticket") {
+      await handleTicket(interaction, language, user);
+    } else if (interaction.commandName === "welcome") {
+      await handleWelcome(interaction, language, user);
+    } else if (interaction.commandName === "giveaway") {
+      await handleGiveaway(interaction, language, user);
+    } else if (interaction.commandName === "audit") {
+      await handleAudit(interaction, language);
+    } else if (interaction.commandName === "admin-set-plan") {
+      await handleAdminSetPlan(interaction, language);
+    } else if (interaction.commandName === "admin-set-server-plan") {
+      await handleAdminSetServerPlan(interaction, language);
+    } else {
+      await reply(
+        interaction,
+        softMessage(language, "noticeTitle", t(language, "unknownCommand"), COLORS.honey)
+      );
+    }
+  } catch (error) {
+    console.error(error);
+    await reply(
+      interaction,
+      softMessage(
+        language,
+        "noticeTitle",
+        "Something went wrong while handling that command.",
+        COLORS.softRed
+      )
+    );
+  }
+});
+
+client.on("messageCreate", async (message) => {
+  try {
+    if (message.author.bot || !client.user) {
+      return;
+    }
+
+    const user = getUser(message.author.id);
+    const language = normalizeLanguage(user.language || detectLanguage(message.content));
+    const guildSettings = message.guild ? getGuild(message.guild.id) : null;
+
+    if (guildSettings && await moderateMessage(message, guildSettings, language)) {
+      return;
+    }
+
+    if (
+      message.guild &&
+      (message.content.trim().length >= 3 || message.attachments.size > 0)
+    ) {
+      if (guildSettings.modules.leveling !== false) {
+        const access = effectiveAccessForUser(user, guildSettings);
+        const plan = access.plan;
+        const baseXp = 8 + Math.floor(Math.random() * 8);
+        const result = addExperience(
+          message.guild.id,
+          message.author.id,
+          Math.round(baseXp * multiplierForPlan(plan, access.membershipPoints)),
+          {
+            cooldownMs: guildSettings.leveling.xpCooldownSeconds * 1000,
+            message: true
+          }
+        );
+
+        if (result.leveledUp) {
+          if (guildSettings.leveling.announceLevelUps) {
+            const card = await renderRankCard({
+              avatarUrl: message.author.displayAvatarURL({ extension: "png", size: 256 }),
+              displayName:
+                message.member?.displayName ||
+                message.author.globalName ||
+                message.author.username,
+              membershipLevel: membershipLevelFromPoints(access.membershipPoints).level,
+              plan,
+              profile: result.profile,
+              rank: getUserRank(message.guild.id, message.author.id)
+            });
+            await message.channel.send({
+              content: t(language, "levelUpMessage", {
+                level: result.level,
+                user: message.author.toString()
+              }),
+              files: [
+                new AttachmentBuilder(card, {
+                  name: `tuantuan-level-${message.author.id}.png`
+                })
+              ],
+              allowedMentions: { users: [message.author.id] }
+            });
+          }
+          await runGuildAutomations(message.guild, "level_reached", {
+            level: result.level,
+            member: message.member,
+            previousLevel: result.previousLevel
+          });
+        }
+      }
+    }
+
+    const mentioned = message.mentions.users.has(client.user.id);
+
+    if (!mentioned) {
+      return;
+    }
+
+    await message.reply({
+      embeds: [
+        softEmbed(language, "helpTitle", t(language, "mentionReply"), COLORS.blush)
+      ]
+    });
+  } catch (error) {
+    logger.warn("message_event_failed", {
+      channelId: message.channelId,
+      error: error.message,
+      guildId: message.guild?.id || null
+    });
+  }
+});
+
+function closeServer(server) {
+  if (!server?.listening) {
+    return Promise.resolve();
+  }
+
+  return new Promise((resolve) => {
+    const timeout = setTimeout(() => {
+      server.closeAllConnections?.();
+      resolve();
+    }, 5000);
+
+    server.close(() => {
+      clearTimeout(timeout);
+      resolve();
+    });
+    server.closeIdleConnections?.();
+  });
+}
+
+async function shutdown(reason, exitCode = 0) {
+  if (shuttingDown) {
+    return;
+  }
+
+  shuttingDown = true;
+  logger.info("shutdown_started", { reason });
+
+  for (const timer of scheduledTimers) {
+    clearTimeout(timer);
+  }
+  scheduledTimers.clear();
+  reminderTimers.clear();
+
+  if (loginRetryTimer) {
+    clearTimeout(loginRetryTimer);
+    loginRetryTimer = null;
+  }
+
+  for (const guildId of [...musicStates.keys()]) {
+    destroyMusicState(guildId);
+  }
+
+  client.destroy();
+  await closeServer(healthServer);
+  logger.info("shutdown_complete", { reason });
+  process.exit(exitCode);
+}
+
+process.once("SIGTERM", () => {
+  void shutdown("SIGTERM");
+});
+
+process.once("SIGINT", () => {
+  void shutdown("SIGINT");
+});
+
+process.on("unhandledRejection", (error) => {
+  logger.error("unhandled_rejection", {
+    error: error instanceof Error ? error.stack : String(error)
+  });
+  void shutdown("unhandledRejection", 1);
+});
+
+process.on("uncaughtException", (error) => {
+  logger.error("uncaught_exception", { error: error.stack || error.message });
+  void shutdown("uncaughtException", 1);
+});
+
+healthServer = startHealthServer();
+
+async function loginWithRetry(attempt = 1) {
+  if (shuttingDown || client.isReady()) {
+    return;
+  }
+
+  try {
+    await client.login(token);
+  } catch (error) {
+    if (shuttingDown || client.isReady()) {
+      return;
+    }
+
+    const invalidToken =
+      error.code === "TokenInvalid" || /invalid token|tokeninvalid/i.test(error.message);
+
+      if (invalidToken) {
+        logger.error("discord_login_failed", { error: error.message, fatal: true });
+        await shutdown("discordTokenInvalid", 1);
+        return;
+      }
+
+      client.destroy();
+      const retryInMs = Math.min(60000, 5000 * 2 ** Math.min(4, attempt - 1));
+    logger.warn("discord_login_retry_scheduled", {
+      attempt,
+      error: error.message,
+      retryInMs
+    });
+    loginRetryTimer = setTimeout(() => {
+      loginRetryTimer = null;
+      void loginWithRetry(attempt + 1);
+    }, retryInMs);
+  }
+}
+
+void loginWithRetry();

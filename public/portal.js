@@ -206,4 +206,842 @@ const copybook = {
     messages: "Mesej hari ini", activeModules: "Modul aktif", effectivePlan: "Pelan semasa", healthy: "Sihat", liveData: "Status langsung",
     thisMonth: "+12% bulan ini", manageModules: "Urus modul", popularModules: "Modul popular", membership: "Perjalanan keahlian",
     viewPlans: "Lihat pelan", nextReward: "Ganjaran seterusnya", recentActivity: "Aktiviti terkini", pricingTitle: "11 pelan untuk setiap saiz komuniti",
-    pricingText: "Setiap pelan berbayar mempunyai×m<êÚ$z{-®éÜj×7ããÂöÆ&VÃãÂöF—cæ²Ò’æ¦ö–â‚""—ÓÂöF—cæ°§Ð ¦gVæ7F–öâ&VæFW%vVÆ6öÖR‚’°¢6öç7BvVÆ6öÖRÒ7FFRæwV–ÆCòç6WGF–æw3òçvVÆ6öÖRÇÂ²6†ææVÄ–C¢çVÆÂÂÖW76vS¢%vVÆ6öÖR·W6W'ÒFò·6W'fW'ÒâGVçGVâæF—2†’–÷R&R†W&Râ"Â&öÆT–C¢çVÆÂÓ°¢6öç7B6†ææVÇ2Ò7FFRæwV–ÆCòç'VçF–ÖSòæ6†ææVÇ2ÇÂµÓ°¢6öç7B&öÆW2Ò7FFRæwV–ÆCòç'VçF–ÖSòç&öÆW2ÇÂµÓ°¢6öç7B6†ææVÄ÷F–öç2ÒÆ÷F–öâfÇVSÒ"#äF—6&ÆVCÂö÷F–öãâG¶6†ææVÇ2æÖ‚†6†ææVÂ’ÓâÆ÷F–öâfÇVSÒ"G¶6†ææVÂæ–GÒ"G¶6†ææVÂæ–BÓÓÒvVÆ6öÖRæ6†ææVÄ–Bò'6VÆV7FVB"¢"'Óâ2G¶W66T‡FÖÂ†6†ææVÂææÖR—ÓÂö÷F–öãæ’æ¦ö–â‚""—Ö°¢6öç7B&öÆT÷F–öç2ÒÆ÷F–öâfÇVSÒ"#äæòWFöÖF–2&öÆSÂö÷F–öãâG·&öÆW2æÖ‚‡&öÆR’ÓâÆ÷F–öâfÇVSÒ"G·&öÆRæ–GÒ"G·&öÆRæ–BÓÓÒvVÆ6öÖRç&öÆT–Bò'6VÆV7FVB"¢"'ÓâG¶W66T‡FÖÂ‡&öÆRææÖR—ÓÂö÷F–öãæ’æ¦ö–â‚""—Ö°¢Ö–âæ–ææW$…DÔÂÒG·vT†VB†2‚'vVÆ6öÖUF—FÆR"’Â2‚'vVÆ6öÖUFW‡B"’Â$d•%5B”Õ$U54”ôâ"—ÒG·&Wf–Wtæ÷F–6R‚—ÓÆf÷&Ò–CÒ'vVÆ6öÖRÖf÷&Ò#ãÆF—b6Æ73Ò&f–VÆBÖw&–B#ãÆÆ&VÂ6Æ73Ò&f–VÆB#ãÇ7ãâG¶2‚&6†ææVÂ"—ÓÂ÷7ããÇ6VÆV7B–CÒ'vVÆ6öÖRÖ6†ææVÂ#âG¶6†ææVÄ÷F–öç7ÓÂ÷6VÆV7CãÂöÆ&VÃãÆÆ&VÂ6Æ73Ò&f–VÆB#ãÇ7ãâG¶2‚'&öÆR"—ÓÂ÷7ããÇ6VÆV7B–CÒ'vVÆ6öÖR×&öÆR#âG·&öÆT÷F–öç7ÓÂ÷6VÆV7CãÂöÆ&VÃãÆÆ&VÂ6Æ73Ò&f–VÆBgVÆÂ#ãÇ7ãâG¶2‚&ÖW76vR"—ÓÂ÷7ããÇFW‡F&V–CÒ'vVÆ6öÖRÖÖW76vR#âG¶W66T‡FÖÂ‡vVÆ6öÖRæÖW76vR—ÓÂ÷FW‡F&VãÂöÆ&VÃãÂöF—cãÆF—b6Æ73Ò&f÷&ÒÖ7F–öç2#ãÆ'WGFöâ6Æ73Ò&'WGFöâ&–Ö'’"G—SÒ'7V&Ö—B#âG¶2‚'6fUvVÆ6öÖR"—ÓÂö'WGFöããÆ6Æ73Ò&'WGFöâ"‡&VcÒ"öF6†&ö&BöÆWfVÇ2#âG¶2‚&6&EF†VÖR"—ÓÂöãÂöF—cãÂöf÷&Óæ°§Ð ¦gVæ7F–öâWFFT7F—fTæb‚’°¢6öç7BF‚Òv–æF÷ræÆö6F–öâçF†æÖRç&WÆ6R‚õÂòBòÂ""’ÇÂ"öF6†&ö&B#°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FF×&÷WFUÒ"’æf÷$V6‚‚†Æ–æ²’Óâ°¢Æ–æ²æ6Æ74Æ—7BçFövvÆR‚&7F—fR"ÂÆ–æ²æFF6WBç&÷WFRÓÓÒF‚“°¢Ò“°§Ð ¦gVæ7F–öâ&÷WFR‚’°¢6öç7BF‚Òv–æF÷ræÆö6F–öâçF†æÖRç&WÆ6R‚õÂòBòÂ""“°¢–b‡F‚ÓÓÒ"÷&–6–ær"’&VæFW%&–6–ær‚“°¢VÇ6R–b‡F‚ÓÓÒ"öfVGW&W2"’&VæFW$fVGW&W2‚“°¢VÇ6R–b‡F‚ÓÓÒ"ö6öÖÖæG2"’&VæFW$6öÖÖæG2‚“°¢VÇ6R–b‡F‚ÓÓÒ"öF6†&ö&BöÖöGVÆW2"’&VæFW$ÖöGVÆW2‚“°¢VÇ6R–b‡F‚ÓÓÒ"öF6†&ö&BöÆWfVÇ2"’&VæFW$ÆWfVÇ2‚“°¢VÇ6R–b‡F‚ÓÓÒ"öF6†&ö&BöWFöÖF–öç2"’&VæFW$WFöÖF–öç2‚“°¢VÇ6R–b‡F‚ÓÓÒ"öF6†&ö&BöÖöFW&F–öâ"’&VæFW$ÖöFW&F–öâ‚“°¢VÇ6R–b‡F‚ÓÓÒ"öF6†&ö&B÷vVÆ6öÖR"’&VæFW%vVÆ6öÖR‚“°¢VÇ6R&VæFW$÷fW'f–Wr‚“°¢WFFT7F—fTæb‚“°¢&–æEf–WtWfVçG2‚“°§Ð ¦ÆWBFö7EF–ÖW#°¦gVæ7F–öâFö7B†ÖW76vR’°¢6öç7BVÆVÖVçBÒFö7VÖVçBçVW'•6VÆV7F÷"‚"7Fö7B"“°¢VÆVÖVçBçFW‡D6öçFVçBÒÖW76vS°¢VÆVÖVçBæ6Æ74Æ—7BæFB‚'6†÷r"“°¢6ÆV%F–ÖV÷WB‡Fö7EF–ÖW"“°¢Fö7EF–ÖW"Ò6WEF–ÖV÷WB‚‚’ÓâVÆVÖVçBæ6Æ74Æ—7Bç&VÖ÷fR‚'6†÷r"’Â##“°§Ð ¦gVæ7F–öâ6fTÖöGVÆW2‚’°¢Æö6Å7F÷&vRç6WD—FVÒ‚'GVçGVâ×&Wf–WrÖÖöGVÆW2"Â¥4ôâç7G&–æv–g’‡7FFRæÖöGVÆW2’“°§Ð ¦gVæ7F–öâ&–æEf–WtWfVçG2‚’°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖÖöGVÆUÒ"’æf÷$V6‚‚†–çWB’Óâ°¢–çWBæFDWfVçDÆ—7FVæW"‚&6†ævR"Â7–æ2‚’Óâ°¢6öç7B&Wf–÷W2Ò–çWBæ6†V6¶VC°¢–çWBæF—6&ÆVBÒG'VS°¢G'’°¢–b‡7FFRæwV–ÆB’°¢v—B6fTwV–ÆE6WGF–æw2‡²ÖöGVÆW3¢²¶–çWBæFF6WBæÖöGVÆUÓ¢–çWBæ6†V6¶VBÒÒ“°¢ÒVÇ6R°¢7FFRæÖöGVÆW5¶–çWBæFF6WBæÖöGVÆUÒÒ–çWBæ6†V6¶VC°¢6fTÖöGVÆW2‚“°¢Ð¢Fö7B†2‚'6fVB"’“°¢Ò6F6‚†W'&÷"’°¢–çWBæ6†V6¶VBÒ&Wf–÷W3°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Òf–æÆÇ’°¢–çWBæF—6&ÆVBÒfÇ6S°¢Ð¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖÖöFW&F–öåÒ"’æf÷$V6‚‚†–çWB’Óâ°¢–çWBæFDWfVçDÆ—7FVæW"‚&6†ævR"Â7–æ2‚’Óâ°¢–b‚7FFRæwV–ÆB’°¢Fö7B†2‚'6fVB"’“°¢&WGW&ã°¢Ð¢6öç7B&Wf–÷W2Ò–çWBæ6†V6¶VC°¢–çWBæF—6&ÆVBÒG'VS°¢G'’°¢v—B6fTwV–ÆE6WGF–æw2‡²ÖöFW&F–öã¢²¶–çWBæFF6WBæÖöFW&F–öåÓ¢–çWBæ6†V6¶VBÒÒ“°¢Fö7B†2‚'6fVB"’“°¢Ò6F6‚†W'&÷"’°¢–çWBæ6†V6¶VBÒ&Wf–÷W3°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Òf–æÆÇ’°¢–çWBæF—6&ÆVBÒfÇ6S°¢Ð¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖÆWfVÂ×6WGF–æuÒ"’æf÷$V6‚‚†–çWB’Óâ°¢–çWBæFDWfVçDÆ—7FVæW"‚&6†ævR"Â7–æ2‚’Óâ°¢–b‚7FFRæwV–ÆB’&WGW&ã°¢6öç7B¶W’Ò–çWBæFF6WBæÆWfVÅ6WGF–æs°¢6öç7BfÇVRÒ–çWBçG—RÓÓÒ&6†V6¶&÷‚"ò–çWBæ6†V6¶VB¢çVÖ&W"†–çWBçfÇVR“°¢–çWBæF—6&ÆVBÒG'VS°¢G'’°¢v—B6fTwV–ÆE6WGF–æw2‡²ÆWfVÆ–æs¢²¶¶W•Ó¢fÇVRÒÒ“°¢Fö7B†2‚'6fVB"’“°¢Ò6F6‚†W'&÷"’°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢&÷WFR‚“°¢Òf–æÆÇ’°¢–çWBæF—6&ÆVBÒfÇ6S°¢Ð¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FF×6VÆV7B×ÆåÒ"’æf÷$V6‚‚†'WGFöâ’Óâ°¢'WGFöâæFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â‚’Óâ°¢7FFRçÆâÒ'WGFöâæFF6WBç6VÆV7EÆã°¢Æö6Å7F÷&vRç6WD—FVÒ‚'GVçGVâ×&Wf–Wr×Æâ"Â7FFRçÆâ“°¢Fö7B†2‚'Æå6VÆV7FVB"’“°¢&VæFW%&–6–ær‚“°¢&–æEf–WtWfVçG2‚“°¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖ6†V6¶÷WB×ÆåÒ"’æf÷$V6‚‚†'WGFöâ’Óâ°¢'WGFöâæFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â7–æ2‚’Óâ°¢'WGFöâæF—6&ÆVBÒG'VS°¢Fö7B†2‚&6†V6¶÷WE7F'F–ær"’“°¢G'’°¢v—B7F'D6†V6¶÷WB†'WGFöâæFF6WBæ6†V6¶÷WEÆâ“°¢Ò6F6‚†W'&÷"’°¢'WGFöâæF—6&ÆVBÒfÇ6S°¢Fö7B†W'&÷"æÖW76vRÇÂ2‚&6†V6¶÷WDf–ÆVB"’“°¢Ð¢Ò“°¢Ò“°¢6öç7B6V&6‚ÒFö7VÖVçBçVW'•6VÆV7F÷"‚"66öÖÖæB×6V&6‚"“°¢6öç7B6FVv÷'’ÒFö7VÖVçBçVW'•6VÆV7F÷"‚"66öÖÖæBÖ6FVv÷'’"“°¢–b‡6V&6‚bb6FVv÷'’’°¢6öç7BWFFRÒ‚’Óâ&VæFW$6öÖÖæE&÷w2‡6V&6‚çfÇVRÂ6FVv÷'’çfÇVR“°¢6V&6‚æFDWfVçDÆ—7FVæW"‚&–çWB"ÂWFFR“°¢6FVv÷'’æFDWfVçDÆ—7FVæW"‚&6†ævR"ÂWFFR“°¢Ð¢6öç7BÆå6VÆV7BÒFö7VÖVçBçVW'•6VÆV7F÷"‚"7&æ²×Æâ"“°¢6öç7BÆWfVÅ&ævRÒFö7VÖVçBçVW'•6VÆV7F÷"‚"6ÖVÖ&W"ÖÆWfVÂ"“°¢–b‡Æå6VÆV7B’°¢Æå6VÆV7BæFDWfVçDÆ—7FVæW"‚&6†ævR"Â‚’Óâ°¢7FFRçÆâÒÆå6VÆV7BçfÇVS°¢Æö6Å7F÷&vRç6WD—FVÒ‚'GVçGVâ×&Wf–Wr×Æâ"Â7FFRçÆâ“°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"7&æ²Ö×VÇF—Æ–W""’çFW‡D6öçFVçBÒG¶f–æÄ×VÇF—Æ–W"‚—×†°¢Ò“°¢Ð¢–b†ÆWfVÅ&ævR’°¢ÆWfVÅ&ævRæFDWfVçDÆ—7FVæW"‚&–çWB"Â‚’Óâ°¢7FFRæÖVÖ&W'6†—ÆWfVÂÒçVÖ&W"†ÆWfVÅ&ævRçfÇVR“°¢Æö6Å7F÷&vRç6WD—FVÒ‚'GVçGVâÖÖVÖ&W'6†—ÖÆWfVÂ"Â7FFRæÖVÖ&W'6†—ÆWfVÂ“°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6ÖVÖ&W"ÖÆWfVÂ×fÇVR"’çFW‡D6öçFVçBÒ7FFRæÖVÖ&W'6†—ÆWfVÃ°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"7&æ²Ö×VÇF—Æ–W""’çFW‡D6öçFVçBÒG¶f–æÄ×VÇF—Æ–W"‚—×†°¢Ò“°¢Ð¢6öç7BWFöÖF–öåG&–vvW"ÒFö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâ×G&–vvW""“°¢6öç7BWFöÖF–öä7F–öâÒFö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖ7F–öâ"“°¢6öç7BWFFTWFöÖF–öäf–VÆG2Ò‚’Óâ°¢6öç7BÆWfVÄf–VÆBÒFö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖÆWfVÂÖf–VÆB"“°¢6öç7BÖW76vTf–VÆG2ÒFö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖÖW76vRÖf–VÆG2"“°¢6öç7B&öÆTf–VÆG2ÒFö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâ×&öÆRÖf–VÆG2"“°¢–b‚ÆWfVÄf–VÆBÇÂÖW76vTf–VÆG2ÇÂ&öÆTf–VÆG2’&WGW&ã°¢ÆWfVÄf–VÆBæ†–FFVâÒWFöÖF–öåG&–vvW"çfÇVRÓÒ&ÆWfVÅ÷&V6†VB#°¢ÖW76vTf–VÆG2æ†–FFVâÒWFöÖF–öä7F–öâçfÇVRÓÒ'6VæEöÖW76vR#°¢&öÆTf–VÆG2æ†–FFVâÒWFöÖF–öä7F–öâçfÇVRÓÒ&FE÷&öÆR#°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖÆWfVÂ"’ç&WV—&VBÒÆWfVÄf–VÆBæ†–FFVã°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖ6†ææVÂ"’ç&WV—&VBÒÖW76vTf–VÆG2æ†–FFVã°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖÖW76vR"’ç&WV—&VBÒÖW76vTf–VÆG2æ†–FFVã°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâ×&öÆR"’ç&WV—&VBÒ&öÆTf–VÆG2æ†–FFVã°¢Ó°¢WFöÖF–öåG&–vvW#òæFDWfVçDÆ—7FVæW"‚&6†ævR"ÂWFFTWFöÖF–öäf–VÆG2“°¢WFöÖF–öä7F–öãòæFDWfVçDÆ—7FVæW"‚&6†ævR"ÂWFFTWFöÖF–öäf–VÆG2“°¢–b†WFöÖF–öåG&–vvW"bbWFöÖF–öä7F–öâ’WFFTWFöÖF–öäf–VÆG2‚“° ¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖf÷&Ò"“òæFDWfVçDÆ—7FVæW"‚'7V&Ö—B"Â7–æ2†WfVçB’Óâ°¢WfVçBç&WfVçDFVfVÇB‚“°¢6öç7B'WGFöâÒWfVçBç7V&Ö—GFW#°¢–b†'WGFöâ’'WGFöâæF—6&ÆVBÒG'VS°¢G'’°¢6öç7BG&–vvW%G—RÒWFöÖF–öåG&–vvW"çfÇVS°¢6öç7B7F–öåG—RÒWFöÖF–öä7F–öâçfÇVS°¢6öç7B–ÆöBÒ°¢7F–öã¢7F–öåG—RÓÓÒ&FE÷&öÆR ¢ò²&öÆT–C¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâ×&öÆR"’çfÇVRÂG—S¢7F–öåG—RÐ¢¢°¢6†ææVÄ–C¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖ6†ææVÂ"’çfÇVRÀ¢ÖW76vS¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖÖW76vR"’çfÇVRÀ¢G—S¢7F–öåG—P¢ÒÀ¢Væ&ÆVC¢7FFRæVF—F–ætWFöÖF–öä–@¢ò7FFRæWFöÖF–öç2æWFöÖF–öç2æf–æB‚†WFöÖF–öâ’ÓâWFöÖF–öâæ–BÓÓÒ7FFRæVF—F–ætWFöÖF–öä–B“òæVæ&ÆVBÓÒfÇ6P¢¢G'VRÀ¢æÖS¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖæÖR"’çfÇVRÀ¢G&–vvW#¢G&–vvW%G—RÓÓÒ&ÆWfVÅ÷&V6†VB ¢ò²ÆWfVÃ¢çVÖ&W"†Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖÆWfVÂ"’çfÇVR’ÂG—S¢G&–vvW%G—RÐ¢¢²G—S¢G&–vvW%G—RÐ¢Ó°¢6öç7BVF—F–æt–BÒ7FFRæVF—F–ætWFöÖF–öä–C°¢v—B6fTWFöÖF–öâ†VF—F–æt–Bò%D4‚"¢%õ5B"ÂVF—F–æt–BÂ–ÆöB“°¢7FFRæVF—F–ætWFöÖF–öä–BÒçVÆÃ°¢&÷WFR‚“°¢Fö7B†2‚&WFöÖF–öå6fVB"’“°¢Ò6F6‚†W'&÷"’°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Òf–æÆÇ’°¢–b†'WGFöâ’'WGFöâæF—6&ÆVBÒfÇ6S°¢Ð¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"6WFöÖF–öâÖ6æ6VÂ"“òæFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â‚’Óâ°¢7FFRæVF—F–ætWFöÖF–öä–BÒçVÆÃ°¢&÷WFR‚“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖWFöÖF–öâÖVF—EÒ"’æf÷$V6‚‚†'WGFöâ’Óâ°¢'WGFöâæFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â‚’Óâ°¢7FFRæVF—F–ætWFöÖF–öä–BÒ'WGFöâæFF6WBæWFöÖF–öäVF—C°¢&÷WFR‚“°¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖWFöÖF–öâ×FövvÆUÒ"’æf÷$V6‚‚†–çWB’Óâ°¢–çWBæFDWfVçDÆ—7FVæW"‚&6†ævR"Â7–æ2‚’Óâ°¢–çWBæF—6&ÆVBÒG'VS°¢G'’°¢v—B6fTWFöÖF–öâ‚%D4‚"Â–çWBæFF6WBæWFöÖF–öåFövvÆRÂ²Væ&ÆVC¢–çWBæ6†V6¶VBÒ“°¢Fö7B†2‚&WFöÖF–öå6fVB"’“°¢Ò6F6‚†W'&÷"’°¢–çWBæ6†V6¶VBÒ–çWBæ6†V6¶VC°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Òf–æÆÇ’°¢–çWBæF—6&ÆVBÒfÇ6S°¢Ð¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷$ÆÂ‚%¶FFÖWFöÖF–öâÖFVÆWFUÒ"’æf÷$V6‚‚†'WGFöâ’Óâ°¢'WGFöâæFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â7–æ2‚’Óâ°¢–b‚v–æF÷ræ6öæf—&Ò†2‚&FVÆWFTWFöÖF–öä6öæf—&Ò"’’’&WGW&ã°¢'WGFöâæF—6&ÆVBÒG'VS°¢G'’°¢v—B6fTWFöÖF–öâ‚$DTÄUDR"Â'WGFöâæFF6WBæWFöÖF–öäFVÆWFR“°¢–b‡7FFRæVF—F–ætWFöÖF–öä–BÓÓÒ'WGFöâæFF6WBæWFöÖF–öäFVÆWFR’°¢7FFRæVF—F–ætWFöÖF–öä–BÒçVÆÃ°¢Ð¢&÷WFR‚“°¢Fö7B†2‚&WFöÖF–öäFVÆWFVB"’“°¢Ò6F6‚†W'&÷"’°¢'WGFöâæF—6&ÆVBÒfÇ6S°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Ð¢Ò“°¢Ò“°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"7vVÆ6öÖRÖf÷&Ò"“òæFDWfVçDÆ—7FVæW"‚'7V&Ö—B"Â7–æ2†WfVçB’Óâ°¢WfVçBç&WfVçDFVfVÇB‚“°¢–b‚7FFRæwV–ÆB’°¢Fö7B†2‚&f÷&Õ6fVB"’“°¢&WGW&ã°¢Ð¢6öç7B'WGFöâÒWfVçBç7V&Ö—GFW#°¢–b†'WGFöâ’'WGFöâæF—6&ÆVBÒG'VS°¢G'’°¢v—B6fTwV–ÆE6WGF–æw2‡°¢vVÆ6öÖS¢°¢6†ææVÄ–C¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"7vVÆ6öÖRÖ6†ææVÂ"’çfÇVRÇÂçVÆÂÀ¢ÖW76vS¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"7vVÆ6öÖRÖÖW76vR"’çfÇVRÀ¢&öÆT–C¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"7vVÆ6öÖR×&öÆR"’çfÇVRÇÂçVÆÀ¢Ð¢Ò“°¢Fö7B†2‚&f÷&Õ6fVB"’“°¢Ò6F6‚†W'&÷"’°¢Fö7B†G¶2‚'6fTf–ÆVB"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Òf–æÆÇ’°¢–b†'WGFöâ’'WGFöâæF—6&ÆVBÒfÇ6S°¢Ð¢Ò“°§Ð ¦7–æ2gVæ7F–öâ–æ—F–Æ—¦R‚’°¢6WDFö7VÖVçD6÷’‚“°¢WFFT7F—fTæb‚“°¢G'’°¢6öç7B¶6FÆöu&W7öç6RÂ7FGW5&W7öç6RÂ6W76–öå&W7öç6UÒÒv—B&öÖ—6RæÆÂ…°¢fWF6‚‚"ö’ö6FÆör"Â²66†S¢&æò×7F÷&R"Ò’À¢fWF6‚‚"ö’÷7FGW2"Â²66†S¢&æò×7F÷&R"Ò’À¢fWF6‚‚"ö’÷6W76–öâ"Â²66†S¢&æò×7F÷&R"Â7&VFVçF–Ç3¢'6ÖRÖ÷&–v–â"Ò¢Ò“°¢–b‚6FÆöu&W7öç6Ræö²ÇÂ7FGW5&W7öç6Ræö²ÇÂ6W76–öå&W7öç6Ræö²’F‡&÷ræWrW'&÷"‚$’Væf–Æ&ÆR"“°¢7FFRæ6FÆörÒv—B6FÆöu&W7öç6Ræ§6öâ‚“°¢7FFRç7FGW2Òv—B7FGW5&W7öç6Ræ§6öâ‚“°¢7FFRç6W76–öâÒv—B6W76–öå&W7öç6Ræ§6öâ‚“°¢–b‚7FFRæ6FÆörçÆç2ç6öÖR‚‡Æâ’ÓâÆâææÖRÓÓÒ7FFRçÆâ’’7FFRçÆâÒ'&VÖ—VÒ#°¢–b‡7FFRç6W76–öâæWF†VçF–6FVB’°¢v—BÆöE6VÆV7FVDwV–ÆB‚“°¢Ð¢6öç7B6W'f–6U7FFRÒFö7VÖVçBçVW'•6VÆV7F÷"‚"76W'f–6R×7FFR"“°¢6öç7BöæÆ–æRÒ&ööÆVâ‡7FFRç7FGW2ç&VG’óò7FFRç7FGW2æö²“°¢6W'f–6U7FFRæ6Æ74Æ—7BæFB†öæÆ–æRò&öæÆ–æR"¢&öffÆ–æR"“°¢6W'f–6U7FFRçVW'•6VÆV7F÷"‚'7â"’çFW‡D6öçFVçBÒöæÆ–æRò2‚&öæÆ–æR"’¢2‚&öffÆ–æR"“°¢6öæf–wW&U6W76–öåV’‚“°¢&÷WFR‚“°¢6öç7BVW'’ÒæWrU$Å6V&6…&×2‡v–æF÷ræÆö6F–öâç6V&6‚“°¢6öç7BWF…&W7VÇBÒVW'’ævWB‚&WF‚"“°¢–b†WF…&W7VÇB’°¢6öç7BÖW76vW2Ò°¢FVæ–VC¢2‚&öWF„FVæ–VB"’À¢f–ÆVC¢2‚&öWF„f–ÆVB"’À¢Væf–Æ&ÆS¢2‚&öWF…Væf–Æ&ÆR"¢Ó°¢Fö7B†ÖW76vW5¶WF…&W7VÇEÒÇÂ2‚&öWF„f–ÆVB"’“°¢ÒVÇ6R–b‡7FFRç6W76–öâæWF†VçF–6FVBbb7FFRç6W76–öâæwV–ÆG2æÆVæwF‚’°¢Fö7B†2‚&æôwV–ÆG2"’“°¢Ð¢6öç7B6†V6¶÷WE&W7VÇBÒVW'’ævWB‚&6†V6¶÷WB"“°¢–b†6†V6¶÷WE&W7VÇBÓÓÒ'7V66W72"’°¢Fö7B†2‚&6†V6¶÷WE7V66W72"’“°¢ÒVÇ6R–b†6†V6¶÷WE&W7VÇBÓÓÒ&6æ6VÆVB"’°¢Fö7B†2‚&6†V6¶÷WD6æ6VÆVB"’“°¢Ð¢–b†WF…&W7VÇBÇÂ6†V6¶÷WE&W7VÇBÇÂVW'’æ†2‚'6W76–öåö–B"’’°¢VW'’æFVÆWFR‚&WF‚"“°¢VW'’æFVÆWFR‚&6†V6¶÷WB"“°¢VW'’æFVÆWFR‚'6W76–öåö–B"“°¢6öç7B7Vff—‚ÒVW'’çFõ7G&–ær‚“°¢v–æF÷ræ†—7F÷'’ç&WÆ6U7FFR‡·ÒÂ""ÂG·v–æF÷ræÆö6F–öâçF†æÖWÒG·7Vff—‚òòG·7Vff—‡Ö¢"'Ö“°¢Ð¢Ò6F6‚†W'&÷"’°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"76W'f–6R×7FFR"’æ6Æ74Æ—7BæFB‚&öffÆ–æR"“°¢Fö7VÖVçBçVW'•6VÆV7F÷"‚"76W'f–6R×7FFR7â"’çFW‡D6öçFVçBÒ2‚'7FGW5Væf–Æ&ÆR"“°¢Ö–âæ–ææW$…DÔÂÒÆF—b6Æ73Ò&V×G’×7FFR#ãÆƒâG¶2‚'7FGW5Væf–Æ&ÆR"—ÓÂöƒãÇâG¶W66T‡FÖÂ†W'&÷"æÖW76vR—ÓÂ÷ãÂöF—cæ°¢Ð§Ð ¦ÆæwVvU6VÆV7BæFDWfVçDÆ—7FVæW"‚&6†ævR"Â‚’Óâ°¢7FFRæÆö6ÆRÒÆæwVvU6VÆV7BçfÇVS°¢Æö6Å7F÷&vRç6WD—FVÒ‚'GVçGVâ×÷'FÂÖÆö6ÆR"Â7FFRæÆö6ÆR“°¢6WDFö7VÖVçD6÷’‚“°¢6öæf–wW&U6W76–öåV’‚“°¢–b‡7FFRæ6FÆör’&÷WFR‚“°§Ò“° ¦wV–ÆE6VÆV7BæFDWfVçDÆ—7FVæW"‚&6†ævR"Â7–æ2‚’Óâ°¢wV–ÆE6VÆV7BæF—6&ÆVBÒG'VS°¢G'’°¢v—BÆöE6VÆV7FVDwV–ÆB†wV–ÆE6VÆV7BçfÇVR“°¢6öæf–wW&U6W76–öåV’‚“°¢&÷WFR‚“°¢Ò6F6‚†W'&÷"’°¢Fö7B†G¶2‚'7FGW5Væf–Æ&ÆR"—Ó¢G¶W'&÷"æÖW76vWÖ“°¢Òf–æÆÇ’°¢wV–ÆE6VÆV7BæF—6&ÆVBÒfÇ6S°¢Ð§Ò“° ¦Fö7VÖVçBçVW'•6VÆV7F÷"‚"6Æöv÷WBÖ'WGFöâ"’æFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â7–æ2‚’Óâ°¢–b‚7FFRç6W76–öãòæWF†VçF–6FVB’&WGW&ã°¢6öç7B&W7öç6RÒv—BfWF6‚‚"ö’öÆöv÷WB"Â°¢7&VFVçF–Ç3¢'6ÖRÖ÷&–v–â"À¢†VFW'3¢²'‚Ö77&b×Fö¶Vâ#¢7FFRç6W76–öâæ77&eFö¶VâÒÀ¢ÖWF†öC¢%õ5B ¢Ò“°¢–b‡&W7öç6Ræö²’°¢v–æF÷ræÆö6F–öâæ76–vâ‚"öF6†&ö&B"“°¢ÒVÇ6R°¢Fö7B†2‚'6fTf–ÆVB"’“°¢Ð§Ò“° ¦Fö7VÖVçBçVW'•6VÆV7F÷"‚"6ÖVçRÖ'WGFöâ"’æFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â‚’Óâ6–FV&"æ6Æ74Æ—7BçFövvÆR‚&÷Vâ"’“°¦Fö7VÖVçBæFDWfVçDÆ—7FVæW"‚&6Æ–6²"Â†WfVçB’Óâ°¢–b‡v–æF÷ræ–ææW%v–GF‚ÃÒscbb6–FV&"æ6Æ74Æ—7Bæ6öçF–ç2‚&÷Vâ"’bb6–FV&"æ6öçF–ç2†WfVçBçF&vWB’bbWfVçBçF&vWBæ6Æ÷6W7B‚"6ÖVçRÖ'WGFöâ"’’°¢6–FV&"æ6Æ74Æ—7Bç&VÖ÷fR‚&÷Vâ"“°¢Ð§Ò“° ¦–æ—F–Æ—¦R‚“°
+    pricingText: "Setiap pelan berbayar mempunyai lima tahap keahlian. Pembaharuan dan naik taraf menambah mata untuk membuka XP, ganjaran harian dan kesan kad tahap.",
+    perMonth: "/bulan", choosePlan: "Pilih dalam pratonton", selected: "Pratonton dipilih", verification: "Pengesahan diperlukan",
+    includedFeatures: "fungsi", levelJourney: "Lima tahap keahlian dalam setiap pelan berbayar", levelJourneyText: "Pelan menentukan akses fungsi, manakala tahap keahlian menentukan kekuatan ganjaran.",
+    featuresTitle: "Satu bot untuk seluruh aliran kerja komuniti", featuresText: "Tahap, pengurusan, sambutan, automasi, muzik, peringatan sosial dan analitik berkongsi satu model akses.",
+    firstAvailable: "Bermula dengan", commandsTitle: "Katalog arahan Discord yang boleh dicari", commandsText: "Arahan datang terus daripada definisi bot supaya jumlah di web dan Discord sentiasa sama.",
+    searchCommands: "Cari arahan atau penerangan", allCommands: "Semua kategori", options: "Pilihan", noResults: "Tiada arahan yang sepadan.",
+    modulesTitle: "Aktifkan modul yang sesuai untuk komuniti", modulesText: "Pratonton keadaan modul dan pelan minimum. Sambungkan pelayan untuk menggunakannya secara langsung.",
+    enabled: "Aktif", saved: "Tetapan pratonton disimpan", levelsTitle: "Tahap dengan ganjaran visual", levelsText: "Ahli memperoleh XP melalui sembang dan menerima kad panda peribadi apabila naik tahap.",
+    cardTheme: "Tema kad tahap", planPreview: "Pelan pratonton", membershipLevel: "Tahap keahlian", xpMultiplier: "Pengganda XP akhir",
+    automationsTitle: "Biarkan kerja komuniti berulang berjalan sendiri", automationsText: "Gabungkan pencetus dan tindakan untuk sambutan, pengumuman, ganjaran peranan dan pengurusan.",
+    createAutomation: "Automasi baharu", trigger: "Pencetus", action: "Tindakan", runs: "Larian", moderationTitle: "Keselamatan tanpa mengganggu perbualan biasa",
+    automationName: "Nama automasi", triggerType: "Jenis pencetus", memberJoins: "Ahli menyertai", levelReached: "Tahap dicapai",
+    targetLevel: "Tahap sasaran", actionType: "Jenis tindakan", sendMessage: "Hantar mesej", addRole: "Tambah peranan",
+    automationChannel: "Saluran mesej", automationMessage: "Kandungan mesej", automationRole: "Peranan sasaran",
+    create: "Cipta", edit: "Sunting", update: "Kemas kini", cancel: "Batal", delete: "Padam", failedRuns: "Gagal", automationLocked: "Automasi aliran kerja memerlukan pelan Pro atau lebih tinggi.",
+    automationLimit: "{used} daripada {limit} aliran digunakan", noAutomations: "Belum ada aliran kerja automasi.",
+    automationSaved: "Aliran kerja automasi disimpan", automationDeleted: "Aliran kerja automasi dipadam",
+    deleteAutomationConfirm: "Padam aliran kerja automasi ini?",
+    moderationText: "Konfigurasikan anti-spam, anti-serbuan, penapis pautan dan audit tindakan dalam satu tempat.", welcomeTitle: "Reka mesej pertama yang mesra",
+    antiSpamName: "Anti-spam", antiSpamText: "Hentikan mesej bertubi-tubi, mesej berulang dan banjir sebutan.",
+    antiRaidName: "Anti-serbuan", antiRaidText: "Kesan penyertaan luar biasa dan asingkan ahli baharu yang mencurigakan buat sementara.",
+    linkSafetyName: "Perlindungan jemputan", linkSafetyText: "Sekat pautan jemputan Discord yang tidak dibenarkan.",
+    auditTrailName: "Jejak audit", auditTrailText: "Rekod tindakan pengurusan dan automasi untuk pentadbir pelayan.",
+    gentleWarningsName: "Amaran lembut", gentleWarningsText: "Maklumkan ahli selepas kandungan dibuang sebelum moderator menentukan tindakan seterusnya.",
+    welcomeText: "Tetapkan saluran, mesej dan peranan automatik, kemudian pratonton sebelum diterbitkan.", channel: "Saluran sambutan", message: "Mesej sambutan",
+    role: "Peranan automatik", saveWelcome: "Simpan tetapan pratonton", formSaved: "Tetapan sambutan disimpan dalam ruang pratonton",
+    automationAdded: "Automasi ditambah ke ruang pratonton", planSelected: "Pelan pratonton dikemas kini", statusUnavailable: "Status tidak tersedia",
+    authenticatedWorkspace: "Ruang pelayan langsung", changesSync: "Perubahan diselaraskan terus kepada bot Tuantuan Panda.",
+    botMissing: "Tuantuan Panda belum berada dalam pelayan ini. Tetapan boleh disimpan dan akan aktif selepas bot dijemput.", addBot: "Jemput bot",
+    oauthUnavailable: "Log masuk Discord belum dikonfigurasi. Tetapkan Client Secret baharu dahulu.", oauthDenied: "Log masuk Discord dibatalkan atau semakan keselamatan gagal.",
+    oauthFailed: "Log masuk Discord gagal buat sementara. Cuba lagi.", noGuilds: "Akaun ini tiada pelayan Discord yang boleh diurus.", signOut: "Log keluar", saveFailed: "Tetapan tidak dapat disimpan"
+  }
+};
+
+const planDescriptions = {
+  free: ["åŸºæœ¬æŒ‡ä»¤ä¸Žç­‰çº§å¡", "Core commands and rank cards", "Arahan asas dan kad tahap"],
+  starter: ["æŽ’è¡Œæ¦œã€æŠ•ç¥¨ä¸Žç¬”è®°", "Leaderboards, polls, and notes", "Carta, undian dan nota"],
+  basic: ["ç¿»è¯‘ã€æé†’ä¸ŽæœåŠ¡å™¨å·¥å…·", "Translation, reminders, and server tools", "Terjemahan, peringatan dan alat pelayan"],
+  plus: ["éŸ³ä¹ã€ç­‰çº§å¡å®šåˆ¶ä¸Žèº«ä»½ç»„å¥–åŠ±", "Music, rank customization, and role rewards", "Muzik, kad tersuai dan ganjaran peranan"],
+  premium: ["ç®¡ç†ã€æ¬¢è¿Žã€å·¥å•ä¸Žè‡ªå®šä¹‰æŒ‡ä»¤", "Moderation, welcome, tickets, and custom commands", "Pengurusan, sambutan, tiket dan arahan tersuai"],
+  creator: ["ç¤¾äº¤æé†’ã€å®šæ—¶å†…å®¹ä¸Žå“ç‰Œå·¥å…·", "Social alerts, scheduling, and creator branding", "Peringatan sosial, jadual dan penjenamaan"],
+  pro: ["AIã€è‡ªåŠ¨åŒ–ã€åˆ†æžä¸Žç¤¾åŒºç»æµŽ", "AI, automation, analytics, and economy", "AI, automasi, analitik dan ekonomi"],
+  community: ["é˜²çªè¢­ã€è¡¨å•ä¸Žå¤šæœåŠ¡å™¨æŽ§åˆ¶", "Anti-raid, forms, and multi-server control", "Anti-serbuan, borang dan kawalan berbilang pelayan"],
+  student: ["å­¦ç”ŸéªŒè¯åŽçš„æŠ˜æ‰£é«˜çº§å·¥å…·", "Discounted advanced tools for verified students", "Alat lanjutan diskaun untuk pelajar disahkan"],
+  business: ["å›¢é˜Ÿé¢æ¿ã€API ä¸Žå®¡è®¡æ—¥å¿—", "Team dashboard, API, and audit logs", "Papan pasukan, API dan log audit"],
+  enterprise: ["ç™½æ ‡ã€å…¨éƒ¨æ¨¡å—ä¸Žè‡ªå®šä¹‰é¢åº¦", "White label, every module, and custom limits", "Label putih, semua modul dan had tersuai"]
+};
+
+const moduleCatalog = [
+  { feature: "leveling", mark: "XP", title: ["ç­‰çº§ä¸Žç­‰çº§å¡", "Levels and rank cards", "Tahap dan kad tahap"], text: ["èŠå¤©èŽ·å¾—ç»éªŒå¹¶è‡ªåŠ¨ç”Ÿæˆå‡çº§å›¾ç‰‡ã€‚", "Earn chat XP and generate level-up images.", "Dapatkan XP sembang dan jana imej naik tahap."] },
+  { feature: "moderation", mark: "MD", title: ["è‡ªåŠ¨ç®¡ç†", "Auto moderation", "Pengurusan automatik"], text: ["è¿‡æ»¤åžƒåœ¾å†…å®¹ã€å±é™©é“¾æŽ¥ä¸Žé‡å¤æ¶ˆæ¯ã€‚", "Filter spam, risky links, and repeated messages.", "Tapis spam, pautan berisiko dan mesej berulang."] },
+  { feature: "welcome", mark: "HI", title: ["æ¬¢è¿Žæµç¨‹", "Welcome flow", "Aliran sambutan"], text: ["æ¬¢è¿Žæ¶ˆæ¯ã€é¢‘é“å’Œè‡ªåŠ¨èº«ä»½ç»„ã€‚", "Welcome messages, channels, and automatic roles.", "Mesej sambutan, saluran dan peranan automatik."] },
+  { feature: "music", mark: "MU", title: ["éŸ³ä¹ä¸Žè¯­éŸ³", "Music and voice", "Muzik dan suara"], text: ["è¯­éŸ³æ’­æ”¾ã€é˜Ÿåˆ—ä¸Žåˆ›ä½œè€…å·¥å…·ã€‚", "Voice playback, queues, and creator tools.", "Main balik suara, baris gilir dan alat pencipta."] },
+  { feature: "automations", mark: "AU", title: ["å·¥ä½œæµè‡ªåŠ¨åŒ–", "Workflow automation", "Automasi aliran kerja"], text: ["ç»„åˆè§¦å‘å™¨ã€æ¡ä»¶å’Œç¤¾åŒºåŠ¨ä½œã€‚", "Combine triggers, conditions, and community actions.", "Gabungkan pencetus, syarat dan tindakan komuniti."] },
+  { feature: "reactionRoles", mark: "RR", title: ["ååº”èº«ä»½ç»„", "Reaction roles", "Peranan reaksi"], text: ["æˆå‘˜é€šè¿‡æŒ‰é’®æˆ–ååº”é€‰æ‹©èº«ä»½ç»„ã€‚", "Let members choose roles with buttons or reactions.", "Ahli memilih peranan melalui butang atau reaksi."] },
+  { feature: "socialAlerts", mark: "SA", title: ["ç¤¾äº¤å¹³å°æé†’", "Social alerts", "Peringatan sosial"], text: ["å‘å¸ƒæ–°å†…å®¹æ—¶é€šçŸ¥ç¤¾åŒºã€‚", "Notify the community when new content is published.", "Maklumkan komuniti apabila kandungan baharu diterbitkan."] },
+  { feature: "analytics", mark: "AN", title: ["ç¤¾åŒºåˆ†æž", "Community analytics", "Analitik komuniti"], text: ["æŸ¥çœ‹æ´»è·ƒã€ç•™å­˜ä¸ŽæŒ‡ä»¤ä½¿ç”¨è¶‹åŠ¿ã€‚", "Track activity, retention, and command trends.", "Jejak aktiviti, pengekalan dan trend arahan."] },
+  { feature: "economy", mark: "EC", title: ["ç¤¾åŒºç»æµŽ", "Community economy", "Ekonomi komuniti"], text: ["ç§¯åˆ†ã€å¥–åŠ±ä¸Žç¤¾åŒºå•†åº—åŸºç¡€ã€‚", "Credits, rewards, and community shop foundations.", "Kredit, ganjaran dan asas kedai komuniti."] },
+  { feature: "antiRaid", mark: "AR", title: ["é˜²çªè¢­ä¿æŠ¤", "Anti-raid protection", "Perlindungan anti-serbuan"], text: ["æ£€æµ‹å¼‚å¸¸åŠ å…¥å¹¶ä¿æŠ¤é‡è¦é¢‘é“ã€‚", "Detect unusual joins and protect important channels.", "Kesan penyertaan luar biasa dan lindungi saluran penting."] }
+];
+
+const state = {
+  automations: null,
+  catalog: null,
+  editingAutomationId: null,
+  guild: null,
+  locale: localStorage.getItem("tuantuan-portal-locale") || "zh",
+  modules: JSON.parse(localStorage.getItem("tuantuan-preview-modules") || "{}"),
+  plan: localStorage.getItem("tuantuan-preview-plan") || "premium",
+  session: null,
+  membershipLevel: Number(localStorage.getItem("tuantuan-membership-level") || 3),
+  status: null
+};
+
+const main = document.querySelector("#portal-main");
+const languageSelect = document.querySelector("#portal-language");
+const guildSelect = document.querySelector("#guild-select");
+const sidebar = document.querySelector("#portal-sidebar");
+const localeOrder = { zh: 0, en: 1, ms: 2 };
+
+function c(key) {
+  return copybook[state.locale]?.[key] || copybook.en[key] || key;
+}
+
+function cf(key, values) {
+  return Object.entries(values).reduce(
+    (message, [name, value]) => message.replaceAll(`{${name}}`, value),
+    c(key)
+  );
+}
+
+function localized(values) {
+  return values[localeOrder[state.locale] ?? 1] || values[1];
+}
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function humanize(value) {
+  return String(value).replace(/([a-z])([A-Z])/g, "$1 $2").replace(/^./, (character) => character.toUpperCase());
+}
+
+function planByName(name) {
+  return state.catalog.plans.find((plan) => plan.name === name) || state.catalog.plans[0];
+}
+
+function currentPlanName() {
+  return state.guild?.settings?.plan || state.plan;
+}
+
+function currentMembershipLevel() {
+  if (state.guild?.settings) {
+    const points = Number(state.guild.settings.membershipPoints) || 0;
+    return state.catalog.membershipLevels.reduce(
+      (current, level) => (points >= level.minPoints ? level.level : current),
+      1
+    );
+  }
+  return state.membershipLevel;
+}
+
+function activePlan() {
+  return planByName(currentPlanName());
+}
+
+function activeMembership() {
+  return state.catalog.membershipLevels[Math.min(4, Math.max(0, currentMembershipLevel() - 1))];
+}
+
+function finalMultiplier() {
+  const plan = activePlan();
+  const membership = activeMembership();
+  return Number((plan.xpMultiplier * (1 + membership.xpBonus)).toFixed(3));
+}
+
+function minimumPlan(feature) {
+  return state.catalog.plans.find((plan) => plan.features.includes(feature))?.name || "enterprise";
+}
+
+function setDocumentCopy() {
+  document.documentElement.lang = state.locale === "zh" ? "zh-Hans" : state.locale;
+  languageSelect.value = state.locale;
+  document.querySelectorAll("[data-copy]").forEach((element) => {
+    element.textContent = c(element.dataset.copy);
+  });
+  document.querySelector("#connect-button").textContent = c("connect");
+  document.querySelector("#logout-button").setAttribute("aria-label", c("signOut"));
+  document.querySelector("#logout-button").title = c("signOut");
+  if (!state.session?.authenticated) {
+    document.querySelector("#workspace-name").textContent = c("previewServer");
+    document.querySelector("#workspace-mode").textContent = c("previewMode");
+  }
+}
+
+function configureSessionUi() {
+  const connectButton = document.querySelector("#connect-button");
+  const logoutButton = document.querySelector("#logout-button");
+  const guildControl = document.querySelector("#guild-control");
+  const workspaceName = document.querySelector("#workspace-name");
+  const workspaceMode = document.querySelector("#workspace-mode");
+
+  if (!state.session?.authenticated) {
+    connectButton.hidden = false;
+    connectButton.textContent = c("connect");
+    connectButton.href = "/auth/discord";
+    logoutButton.hidden = true;
+    guildControl.hidden = true;
+    workspaceName.textContent = c("previewServer");
+    workspaceMode.textContent = c("previewMode");
+    return;
+  }
+
+  connectButton.hidden = true;
+  logoutButton.hidden = false;
+  guildControl.hidden = state.session.guilds.length === 0;
+  guildSelect.innerHTML = state.session.guilds
+    .map((guild) => `<option value="${guild.id}" ${state.guild?.id === guild.id ? "selected" : ""}>${escapeHtml(guild.name)}</option>`)
+    .join("");
+  workspaceName.textContent = state.guild?.name || state.session.user.globalName;
+  workspaceMode.textContent = state.guild
+    ? c("authenticatedWorkspace")
+    : c("noGuilds");
+}
+
+async function loadSelectedGuild(requestedId) {
+  state.editingAutomationId = null;
+  if (!state.session?.authenticated || !state.session.guilds.length) {
+    state.guild = null;
+    state.automations = null;
+    return;
+  }
+
+  const savedId = requestedId || localStorage.getItem("tuantuan-selected-guild");
+  const guildIdentity = state.session.guilds.find((guild) => guild.id === savedId) || state.session.guilds[0];
+  const [settingsResponse, automationsResponse] = await Promise.all([
+    fetch(`/api/guilds/${guildIdentity.id}/settings`, {
+      cache: "no-store",
+      credentials: "same-origin"
+    }),
+    fetch(`/api/guilds/${guildIdentity.id}/automations`, {
+      cache: "no-store",
+      credentials: "same-origin"
+    })
+  ]);
+  if (!settingsResponse.ok || !automationsResponse.ok) {
+    throw new Error(
+      `Guild workspace request failed with HTTP ${settingsResponse.status}/${automationsResponse.status}.`
+    );
+  }
+  const data = await settingsResponse.json();
+  state.automations = await automationsResponse.json();
+  state.guild = {
+    ...guildIdentity,
+    runtime: data.runtime,
+    settings: data.settings
+  };
+  localStorage.setItem("tuantuan-selected-guild", guildIdentity.id);
+}
+
+async function saveAutomation(method, automationId = null, payload = null) {
+  if (!state.session?.authenticated || !state.guild) {
+    throw new Error("No authenticated guild is selected.");
+  }
+  const endpoint = `/api/guilds/${state.guild.id}/automations${automationId ? `/${automationId}` : ""}`;
+  const headers = { "x-csrf-token": state.session.csrfToken };
+  const options = {
+    credentials: "same-origin",
+    headers,
+    method
+  };
+  if (payload !== null) {
+    headers["content-type"] = "application/json";
+    options.body = JSON.stringify(payload);
+  }
+  const response = await fetch(endpoint, options);
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    throw new Error(data.error || `HTTP ${response.status}`);
+  }
+  const refreshed = await fetch(`/api/guilds/${state.guild.id}/automations`, {
+    cache: "no-store",
+    credentials: "same-origin"
+  });
+  state.automations = await refreshed.json();
+  return data;
+}
+
+async function saveGuildSettings(patch) {
+  if (!state.session?.authenticated || !state.guild) {
+    throw new Error("No authenticated guild is selected.");
+  }
+  const response = await fetch(`/api/guilds/${state.guild.id}/settings`, {
+    body: JSON.stringify(patch),
+    credentials: "same-origin",
+    headers: {
+      "content-type": "application/json",
+      "x-csrf-token": state.session.csrfToken
+    },
+    method: "PATCH"
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    throw new Error(data.error || `HTTP ${response.status}`);
+  }
+  state.guild.settings = data.settings;
+  state.guild.runtime = data.runtime;
+  return data;
+}
+
+async function startCheckout(plan) {
+  if (!state.session?.authenticated || !state.guild) {
+    throw new Error(c("connectToSubscribe"));
+  }
+  const response = await fetch(`/api/guilds/${state.guild.id}/billing/checkout`, {
+    body: JSON.stringify({ plan }),
+    credentials: "same-origin",
+    headers: {
+      "content-type": "application/json",
+      "x-csrf-token": state.session.csrfToken
+    },
+    method: "POST"
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const messages = {
+      checkout_unavailable: c("checkoutUnavailable"),
+      custom_plan_contact_required: c("contactSales"),
+      plan_verification_required: c("verificationBeforeCheckout")
+    };
+    throw new Error(messages[data.error] || c("checkoutFailed"));
+  }
+  const checkoutUrl = new URL(data.url);
+  if (checkoutUrl.protocol !== "https:" || checkoutUrl.hostname !== "checkout.stripe.com") {
+    throw new Error(c("checkoutFailed"));
+  }
+  window.location.assign(checkoutUrl.toString());
+}
+
+function pageHead(title, text, eyebrow = "TUANTUAN PANDA") {
+  return `<header class="page-head"><div><p class="eyebrow">${escapeHtml(eyebrow)}</p><h1>${escapeHtml(title)}</h1><p>${escapeHtml(text)}</p></div></header>`;
+}
+
+function previewNotice() {
+  if (state.session?.authenticated && state.guild) {
+    const connected = state.guild.runtime?.botConnected;
+    return `<div class="preview-notice ${connected ? "live" : ""}"><span>${connected ? "âœ“" : "â—‡"}</span><div><strong>${c("authenticatedWorkspace")}</strong><br>${connected ? c("changesSync") : c("botMissing")}</div>${connected ? "" : `<a href="/invite">${c("addBot")}</a>`}</div>`;
+  }
+  return `<div class="preview-notice"><span>â—‡</span><div><strong>${c("previewTitle")}</strong><br>${c("previewText")}</div><a href="/auth/discord">${c("connectNow")}</a></div>`;
+}
+
+function isModuleEnabled(feature) {
+  if (state.guild?.settings?.modules) {
+    return state.guild.settings.modules[feature] !== false;
+  }
+  return state.modules[feature] ?? ["leveling", "welcome", "music"].includes(feature);
+}
+
+function moduleRows(modules = moduleCatalog.slice(0, 5)) {
+  return modules.map((module) => {
+    const enabled = isModuleEnabled(module.feature);
+    return `<div class="module-row"><span class="module-mark">${module.mark}</span><div class="module-copy"><h3>${escapeHtml(localized(module.title))}</h3><p>${escapeHtml(localized(module.text))} Â· ${c("firstAvailable")}: ${humanize(minimumPlan(module.feature))}</p></div><label class="switch"><input type="checkbox" data-module="${module.feature}" ${enabled ? "checked" : ""} aria-label="${escapeHtml(localized(module.title))}"><span></span></label></div>`;
+  }).join("");
+}
+
+function membershipPanel() {
+  const level = activeMembership();
+  const next = state.catalog.membershipLevels[level.level] || null;
+  const points = state.guild?.settings
+    ? Number(state.guild.settings.membershipPoints) || 0
+    : level.minPoints + Math.round((next ? next.minPoints - level.minPoints : 100) * 0.42);
+  const progressPercent = next
+    ? Math.min(100, Math.max(0, ((points - level.minPoints) / (next.minPoints - level.minPoints)) * 100))
+    : 100;
+  const progressClass = `progress-${Math.round(progressPercent / 10) * 10}`;
+  return `<div class="membership-panel"><div class="plan-line"><span>${c("effectivePlan")}</span><strong>${humanize(currentPlanName())}</strong></div><div class="plan-line"><span>${c("membershipLevel")}</span><b>Lv.${level.level} Â· ${level.name}</b></div><div class="progress-track"><span class="${progressClass}"></span></div><div class="progress-copy"><span>${points} pts</span><span>${next ? next.minPoints : points} pts</span></div><p class="reward-line"><b>${c("nextReward")}:</b> ${escapeHtml(next?.reward || level.reward)}<br><b>${c("xpMultiplier")}:</b> ${finalMultiplier()}x</p></div>`;
+}
+
+function renderOverview() {
+  const enabledCount = moduleCatalog.filter((module) => isModuleEnabled(module.feature)).length;
+  const memberCount = (
+    state.guild?.runtime?.memberCount ?? state.guild?.approximateMemberCount
+  )?.toLocaleString() || "12,840";
+  main.innerHTML = `${pageHead(c("overviewTitle"), c("overviewText"), "COMMUNITY CONTROL")}${previewNotice()}<section class="metric-grid"><div class="metric"><small>${c("members")}</small><strong>${memberCount}</strong><span>${state.guild ? c("liveData") : c("thisMonth")}</span></div><div class="metric"><small>${c("messages")}</small><strong>3,291</strong><span>${c("liveData")}</span></div><div class="metric"><small>${c("activeModules")}</small><strong>${enabledCount} / ${moduleCatalog.length}</strong><span>${c("healthy")}</span></div><div class="metric"><small>${c("effectivePlan")}</small><strong>${humanize(currentPlanName())}</strong><span>Member Lv.${currentMembershipLevel()}</span></div></section><div class="content-grid"><section class="section-block"><div class="section-title"><h2>${c("popularModules")}</h2><a href="/dashboard/modules">${c("manageModules")}</a></div><div class="module-list">${moduleRows()}</div></section><section class="section-block"><div class="section-title"><h2>${c("membership")}</h2><a href="/pricing">${c("viewPlans")}</a></div>${membershipPanel()}<div class="section-title spaced"><h2>${c("recentActivity")}</h2></div><div class="activity-list"><div class="activity-row"><i></i><p>/rank generated a new card</p><small>2m</small></div><div class="activity-row"><i></i><p>Welcome flow completed</p><small>11m</small></div><div class="activity-row"><i></i><p>Daily reward claimed</p><small>24m</small></div></div></section></div>`;
+}
+
+function pricingAction(plan) {
+  const liveGuild = state.session?.authenticated && state.guild;
+  if (!liveGuild) {
+    return `<a class="button" href="/auth/discord">${c("connectToSubscribe")}</a>`;
+  }
+  if (state.guild.settings.plan === plan.name) {
+    return `<button class="button secondary" type="button" disabled>${c("currentSubscription")}</button>`;
+  }
+  if (!plan.paid) {
+    return `<button class="button" type="button" disabled>${c("checkoutUnavailable")}</button>`;
+  }
+  if (plan.name === "enterprise") {
+    return `<button class="button" type="button" disabled>${c("contactSales")}</button>`;
+  }
+  const verifiedForPlan = state.session.account?.plan === plan.name &&
+    state.session.account?.verificationStatus === "verified";
+  if (plan.requiresVerification && !verifiedForPlan) {
+    return `<button class="button" type="button" disabled>${c("verificationBeforeCheckout")}</button>`;
+  }
+  if (!plan.checkoutAvailable) {
+    return `<button class="button" type="button" disabled>${c("checkoutUnavailable")}</button>`;
+  }
+  return `<button class="button primary" type="button" data-checkout-plan="${plan.name}">${c("subscribe")}</button>`;
+}
+
+function renderPricing() {
+  const levelSteps = state.catalog.membershipLevels.map((level) => `<div class="level-step"><b>LEVEL ${level.level} Â· ${level.name}</b><strong>${level.minPoints} pts</strong><small>+${Math.round(level.xpBonus * 100)}% XP Â· ${escapeHtml(level.reward)}</small></div>`).join("");
+  const cards = state.catalog.plans.map((plan) => {
+    const priceSuffix = plan.monthlyPrice.startsWith("$") && plan.monthlyPrice !== "$0" ? `<small>${c("perMonth")}</small>` : "";
+      return `<article class="price-card ${plan.name === "premium" ? "featured" : ""} ${plan.name === "enterprise" ? "enterprise" : ""}"><div class="price-card-head"><h3>${humanize(plan.name)}</h3>${plan.requiresVerification ? `<span class="verified-label">${c("verification")}</span>` : ""}</div><div class="price">${plan.monthlyPrice}${priceSuffix}</div><p>${escapeHtml(localized(planDescriptions[plan.name]))}</p><div class="price-meta"><span>${plan.xpMultiplier}x XP</span><span>${plan.features.length} ${c("includedFeatures")}</span><span>Member Lv.1-5</span>${plan.limits.automations ? `<span>${plan.limits.automations} ${c("automations")}</span>` : ""}</div>${pricingAction(plan)}</article>`;
+  }).join("");
+  main.innerHTML = `${pageHead(c("pricingTitle"), c("pricingText"), "PLANS & MEMBERSHIP")}<section><div class="section-title"><div><h2>${c("levelJourney")}</h2><p class="section-note">${c("levelJourneyText")}</p></div></div><div class="level-ladder">${levelSteps}</div></section><div class="pricing-grid">${cards}</div>`;
+}
+
+function renderFeatures() {
+  const cards = state.catalog.features.map((feature) => `<article class="feature-item"><h3>${escapeHtml(humanize(feature))}</h3><p>${escapeHtml(moduleCatalog.find((module) => module.feature === feature)?.text ? localized(moduleCatalog.find((module) => module.feature === feature).text) : `${humanize(feature)} module for community operations.`)}</p><span>${c("firstAvailable")}: ${humanize(minimumPlan(feature))}</span></article>`).join("");
+  main.innerHTML = `${pageHead(c("featuresTitle"), c("featuresText"), "39 CONNECTED MODULES")}<div class="feature-grid">${cards}</div>`;
+}
+
+function commandCategory(name) {
+  if (["mod", "audit", "welcome", "ticket", "giveaway", "announce", "admin-set-plan", "admin-set-server-plan"].includes(name)) return "admin";
+  if (["rank", "leaderboard", "daily", "profile", "membership"].includes(name)) return "levels";
+  if (["plans", "myplan", "upgrade", "subscription", "feature", "verification", "verify", "dashboard"].includes(name)) return "plans";
+  return "tools";
+}
+
+function renderCommandRows(filter = "", category = "all") {
+  const normalized = filter.trim().toLowerCase();
+  const commands = state.catalog.commands.filter((command) => (category === "all" || commandCategory(command.name) === category) && (!normalized || command.name.includes(normalized) || command.description.toLowerCase().includes(normalized)));
+  const list = document.querySelector("#command-list");
+  list.innerHTML = commands.length ? commands.map((command) => `<div class="command-row"><code>/${escapeHtml(command.name)}</code><p>${escapeHtml(command.description)}</p><span>${command.options.length ? `${c("options")}: ${command.options.map(escapeHtml).join(", ")}` : ""}</span></div>`).join("") : `<div class="empty-state">${c("noResults")}</div>`;
+}
+
+function renderCommands() {
+  main.innerHTML = `${pageHead(c("commandsTitle"), c("commandsText"), `${state.catalog.commands.length} LIVE COMMANDS`)}<div class="command-toolbar"><label class="search-field"><span class="sr-only">${c("searchCommands")}</span><input id="command-search" type="search" placeholder="${c("searchCommands")}"></label><select class="filter-select" id="command-category"><option value="all">${c("allCommands")}</option><option value="tools">Tools</option><option value="levels">Levels</option><option value="plans">Plans</option><option value="admin">Admin</option></select></div><div class="command-list" id="command-list"></div>`;
+  renderCommandRows();
+}
+
+function renderModules() {
+  main.innerHTML = `${pageHead(c("modulesTitle"), c("modulesText"), "MODULE LIBRARY")}${previewNotice()}<div class="module-list">${moduleRows(moduleCatalog)}</div>`;
+}
+
+function renderLevels() {
+  const activePlanName = currentPlanName();
+  const activeLevel = currentMembershipLevel();
+  const locked = state.guild ? "disabled" : "";
+  const planOptions = state.catalog.plans.map((plan) => `<option value="${plan.name}" ${plan.name === activePlanName ? "selected" : ""}>${humanize(plan.name)} Â· ${plan.xpMultiplier}x</option>`).join("");
+  const levelSettings = state.guild ? `<label class="field"><span>XP cooldown</span><select id="xp-cooldown" data-level-setting="xpCooldownSeconds"><option value="30" ${state.guild.settings.leveling.xpCooldownSeconds === 30 ? "selected" : ""}>30 seconds</option><option value="60" ${state.guild.settings.leveling.xpCooldownSeconds === 60 ? "selected" : ""}>60 seconds</option><option value="120" ${state.guild.settings.leveling.xpCooldownSeconds === 120 ? "selected" : ""}>120 seconds</option><option value="300" ${state.guild.settings.leveling.xpCooldownSeconds === 300 ? "selected" : ""}>300 seconds</option></select></label><div class="setting-row compact-setting"><div><h3>Level-up announcements</h3><p>Generate and send a panda card when a member reaches a new level.</p></div><label class="switch"><input type="checkbox" data-level-setting="announceLevelUps" ${state.guild.settings.leveling.announceLevelUps ? "checked" : ""}><span></span></label></div>` : "";
+  main.innerHTML = `${pageHead(c("levelsTitle"), c("levelsText"), "LEVEL STUDIO")}${state.guild ? previewNotice() : ""}<div class="rank-workbench"><img src="/assets/rank-card-sample-v1.png" alt="Tuantuan Panda generated level card" width="1200" height="400"><div class="rank-controls"><label class="field"><span>${c("planPreview")}</span><select id="rank-plan" ${locked}>${planOptions}</select></label><label class="field"><span>${c("membershipLevel")}: <b id="member-level-value">${activeLevel}</b></span><input id="member-level" type="range" min="1" max="5" step="1" value="${activeLevel}" ${locked}></label><label class="field"><span>${c("cardTheme")}</span><select><option>Garden</option><option>Mint</option><option>Blush</option><option>Midnight</option><option>Gold</option></select></label>${levelSettings}<div class="membership-panel rank-membership"><div class="plan-line"><span>${c("xpMultiplier")}</span><strong id="rank-multiplier">${finalMultiplier()}x</strong></div><p class="reward-line">${escapeHtml(activeMembership().reward)}</p></div></div></div>`;
+}
+
+function automationSummary(automation) {
+  const channels = state.guild?.runtime?.channels || [];
+  const roles = state.guild?.runtime?.roles || [];
+  const trigger = automation.trigger.type === "member_join"
+    ? c("memberJoins")
+    : `${c("levelReached")} ${automation.trigger.level}`;
+  const action = automation.action.type === "add_role"
+    ? `${c("addRole")}: ${roles.find((role) => role.id === automation.action.roleId)?.name || automation.action.roleId}`
+    : `${c("sendMessage")}: #${channels.find((channel) => channel.id === automation.action.channelId)?.name || automation.action.channelId}`;
+  return `${trigger} > ${action}`;
+}
+
+function renderAutomations() {
+  if (!state.guild) {
+    main.innerHTML = `${pageHead(c("automationsTitle"), c("automationsText"), "WORKFLOW BUILDER")}${previewNotice()}<div class="automation-preview"><div class="automation-item"><div><strong>${c("memberJoins")}</strong><p>${c("sendMessage")} > ${c("addRole")}</p></div><span>1,248 ${c("runs")}</span></div><div class="automation-item"><div><strong>${c("levelReached")} 10</strong><p>${c("addRole")}</p></div><span>86 ${c("runs")}</span></div></div>`;
+    return;
+  }
+
+  const entitlement = state.automations?.entitlement || { entitled: false, limit: 0, minimumPlan: "pro" };
+  const automations = state.automations?.automations || [];
+  if (!entitlement.entitled) {
+    main.innerHTML = `${pageHead(c("automationsTitle"), c("automationsText"), "WORKFLOW BUILDER")}${previewNotice()}<section class="plan-lock"><div><h2>${c("automationLocked")}</h2><p>${c("firstAvailable")}: ${humanize(entitlement.minimumPlan)}</p></div><a class="button primary" href="/pricing">${c("viewPlans")}</a></section>`;
+    return;
+  }
+
+  const editing = automations.find((automation) => automation.id === state.editingAutomationId) || null;
+  const draft = editing || {
+    action: { channelId: "", message: "Welcome {user} to {server}.", roleId: "", type: "send_message" },
+    enabled: true,
+    name: "",
+    trigger: { level: 10, type: "member_join" }
+  };
+  const channels = state.guild.runtime?.channels || [];
+  const roles = state.guild.runtime?.roles || [];
+  const channelOptions = channels.map((channel) => `<option value="${channel.id}" ${draft.action.channelId === channel.id ? "selected" : ""}># ${escapeHtml(channel.name)}</option>`).join("");
+  const roleOptions = roles.map((role) => `<option value="${role.id}" ${draft.action.roleId === role.id ? "selected" : ""}>${escapeHtml(role.name)}</option>`).join("");
+  const rows = automations.length
+    ? automations.map((automation) => `<article class="automation-item"><div class="automation-copy"><div class="automation-title"><strong>${escapeHtml(automation.name)}</strong><span>${escapeHtml(automation.id)}</span></div><p>${escapeHtml(automationSummary(automation))}</p><small>${automation.runs} ${c("runs")} Â· ${automation.failures} ${c("failedRuns")}</small></div><div class="automation-actions"><label class="switch"><input type="checkbox" data-automation-toggle="${automation.id}" ${automation.enabled ? "checked" : ""} aria-label="${escapeHtml(automation.name)}"><span></span></label><button class="button compact" type="button" data-automation-edit="${automation.id}">${c("edit")}</button><button class="button compact danger" type="button" data-automation-delete="${automation.id}">${c("delete")}</button></div></article>`).join("")
+    : `<div class="automation-empty">${c("noAutomations")}</div>`;
+
+  main.innerHTML = `${pageHead(c("automationsTitle"), c("automationsText"), "WORKFLOW BUILDER")}${previewNotice()}<div class="section-title"><h2>${c("automations")}</h2><span>${escapeHtml(cf("automationLimit", { used: automations.length, limit: entitlement.limit }))}</span></div><div class="automation-layout"><form class="automation-form" id="automation-form"><h2>${editing ? c("update") : c("createAutomation")}</h2><label class="field"><span>${c("automationName")}</span><input id="automation-name" maxlength="60" required value="${escapeHtml(draft.name)}"></label><label class="field"><span>${c("triggerType")}</span><select id="automation-trigger"><option value="member_join" ${draft.trigger.type === "member_join" ? "selected" : ""}>${c("memberJoins")}</option><option value="level_reached" ${draft.trigger.type === "level_reached" ? "selected" : ""}>${c("levelReached")}</option></select></label><label class="field" id="automation-level-field" ${draft.trigger.type !== "level_reached" ? "hidden" : ""}><span>${c("targetLevel")}</span><input id="automation-level" type="number" min="2" max="100" value="${draft.trigger.level || 10}"></label><label class="field"><span>${c("actionType")}</span><select id="automation-action"><option value="send_message" ${draft.action.type === "send_message" ? "selected" : ""}>${c("sendMessage")}</option><option value="add_role" ${draft.action.type === "add_role" ? "selected" : ""}>${c("addRole")}</option></select></label><div id="automation-message-fields" ${draft.action.type !== "send_message" ? "hidden" : ""}><label class="field"><span>${c("automationChannel")}</span><select id="automation-channel" required><option value=""></option>${channelOptions}</select></label><label class="field"><span>${c("automationMessage")}</span><textarea id="automation-message" maxlength="500">${escapeHtml(draft.action.message || "Welcome {user} to {server}.")}</textarea></label></div><div id="automation-role-fields" ${draft.action.type !== "add_role" ? "hidden" : ""}><label class="field"><span>${c("automationRole")}</span><select id="automation-role" required><option value=""></option>${roleOptions}</select></label></div><div class="form-actions"><button class="button primary" type="submit">${editing ? c("update") : c("create")}</button>${editing ? `<button class="button" type="button" id="automation-cancel">${c("cancel")}</button>` : ""}</div></form><div class="automation-list" id="automation-list">${rows}</div></div>`;
+}
+
+function renderModeration() {
+  const settings = [
+    ["antiSpam", c("antiSpamName"), c("antiSpamText")],
+    ["antiRaid", c("antiRaidName"), c("antiRaidText")],
+    ["linkSafety", c("linkSafetyName"), c("linkSafetyText")],
+    ["auditTrail", c("auditTrailName"), c("auditTrailText")],
+    ["gentleWarnings", c("gentleWarningsName"), c("gentleWarningsText")]
+  ];
+  main.innerHTML = `${pageHead(c("moderationTitle"), c("moderationText"), "TRUST & SAFETY")}${previewNotice()}<div class="settings-list">${settings.map(([key, name, text], index) => { const checked = state.guild?.settings?.moderation ? state.guild.settings.moderation[key] : index < 3; return `<div class="setting-row"><div><h3>${name}</h3><p>${text}</p></div><label class="switch"><input type="checkbox" data-moderation="${key}" ${checked ? "checked" : ""} aria-label="${name}"><span></span></label></div>`; }).join("")}</div>`;
+}
+
+function renderWelcome() {
+  const welcome = state.guild?.settings?.welcome || { channelId: null, message: "Welcome {user} to {server}. Tuantuan Panda is happy you are here.", roleId: null };
+  const channels = state.guild?.runtime?.channels || [];
+  const roles = state.guild?.runtime?.roles || [];
+  const channelOptions = `<option value="">Disabled</option>${channels.map((channel) => `<option value="${channel.id}" ${channel.id === welcome.channelId ? "selected" : ""}># ${escapeHtml(channel.name)}</option>`).join("")}`;
+  const roleOptions = `<option value="">No automatic role</option>${roles.map((role) => `<option value="${role.id}" ${role.id === welcome.roleId ? "selected" : ""}>${escapeHtml(role.name)}</option>`).join("")}`;
+  main.innerHTML = `${pageHead(c("welcomeTitle"), c("welcomeText"), "FIRST IMPRESSION")}${previewNotice()}<form id="welcome-form"><div class="field-grid"><label class="field"><span>${c("channel")}</span><select id="welcome-channel">${channelOptions}</select></label><label class="field"><span>${c("role")}</span><select id="welcome-role">${roleOptions}</select></label><label class="field full"><span>${c("message")}</span><textarea id="welcome-message">${escapeHtml(welcome.message)}</textarea></label></div><div class="form-actions"><button class="button primary" type="submit">${c("saveWelcome")}</button><a class="button" href="/dashboard/levels">${c("cardTheme")}</a></div></form>`;
+}
+
+function updateActiveNav() {
+  const path = window.location.pathname.replace(/\/$/, "") || "/dashboard";
+  document.querySelectorAll("[data-route]").forEach((link) => {
+    link.classList.toggle("active", link.dataset.route === path);
+  });
+}
+
+function route() {
+  const path = window.location.pathname.replace(/\/$/, "");
+  if (path === "/pricing") renderPricing();
+  else if (path === "/features") renderFeatures();
+  else if (path === "/commands") renderCommands();
+  else if (path === "/dashboard/modules") renderModules();
+  else if (path === "/dashboard/levels") renderLevels();
+  else if (path === "/dashboard/automations") renderAutomations();
+  else if (path === "/dashboard/moderation") renderModeration();
+  else if (path === "/dashboard/welcome") renderWelcome();
+  else renderOverview();
+  updateActiveNav();
+  bindViewEvents();
+}
+
+let toastTimer;
+function toast(message) {
+  const element = document.querySelector("#toast");
+  element.textContent = message;
+  element.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => element.classList.remove("show"), 2200);
+}
+
+function saveModules() {
+  localStorage.setItem("tuantuan-preview-modules", JSON.stringify(state.modules));
+}
+
+function bindViewEvents() {
+  document.querySelectorAll("[data-module]").forEach((input) => {
+    input.addEventListener("change", async () => {
+      const previous = !input.checked;
+      input.disabled = true;
+      try {
+        if (state.guild) {
+          await saveGuildSettings({ modules: { [input.dataset.module]: input.checked } });
+        } else {
+          state.modules[input.dataset.module] = input.checked;
+          saveModules();
+        }
+        toast(c("saved"));
+      } catch (error) {
+        input.checked = previous;
+        toast(`${c("saveFailed")}: ${error.message}`);
+      } finally {
+        input.disabled = false;
+      }
+    });
+  });
+  document.querySelectorAll("[data-moderation]").forEach((input) => {
+    input.addEventListener("change", async () => {
+      if (!state.guild) {
+        toast(c("saved"));
+        return;
+      }
+      const previous = !input.checked;
+      input.disabled = true;
+      try {
+        await saveGuildSettings({ moderation: { [input.dataset.moderation]: input.checked } });
+        toast(c("saved"));
+      } catch (error) {
+        input.checked = previous;
+        toast(`${c("saveFailed")}: ${error.message}`);
+      } finally {
+        input.disabled = false;
+      }
+    });
+  });
+  document.querySelectorAll("[data-level-setting]").forEach((input) => {
+    input.addEventListener("change", async () => {
+      if (!state.guild) return;
+      const key = input.dataset.levelSetting;
+      const value = input.type === "checkbox" ? input.checked : Number(input.value);
+      input.disabled = true;
+      try {
+        await saveGuildSettings({ leveling: { [key]: value } });
+        toast(c("saved"));
+      } catch (error) {
+        toast(`${c("saveFailed")}: ${error.message}`);
+        route();
+      } finally {
+        input.disabled = false;
+      }
+    });
+  });
+  document.querySelectorAll("[data-select-plan]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.plan = button.dataset.selectPlan;
+      localStorage.setItem("tuantuan-preview-plan", state.plan);
+      toast(c("planSelected"));
+      renderPricing();
+      bindViewEvents();
+    });
+  });
+  document.querySelectorAll("[data-checkout-plan]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      toast(c("checkoutStarting"));
+      try {
+        await startCheckout(button.dataset.checkoutPlan);
+      } catch (error) {
+        button.disabled = false;
+        toast(error.message || c("checkoutFailed"));
+      }
+    });
+  });
+  const search = document.querySelector("#command-search");
+  const category = document.querySelector("#command-category");
+  if (search && category) {
+    const update = () => renderCommandRows(search.value, category.value);
+    search.addEventListener("input", update);
+    category.addEventListener("change", update);
+  }
+  const planSelect = document.querySelector("#rank-plan");
+  const levelRange = document.querySelector("#member-level");
+  if (planSelect) {
+    planSelect.addEventListener("change", () => {
+      state.plan = planSelect.value;
+      localStorage.setItem("tuantuan-preview-plan", state.plan);
+      document.querySelector("#rank-multiplier").textContent = `${finalMultiplier()}x`;
+    });
+  }
+  if (levelRange) {
+    levelRange.addEventListener("input", () => {
+      state.membershipLevel = Number(levelRange.value);
+      localStorage.setItem("tuantuan-membership-level", state.membershipLevel);
+      document.querySelector("#member-level-value").textContent = state.membershipLevel;
+      document.querySelector("#rank-multiplier").textContent = `${finalMultiplier()}x`;
+    });
+  }
+  const automationTrigger = document.querySelector("#automation-trigger");
+  const automationAction = document.querySelector("#automation-action");
+  const updateAutomationFields = () => {
+    const levelField = document.querySelector("#automation-level-field");
+    const messageFields = document.querySelector("#automation-message-fields");
+    const roleFields = document.querySelector("#automation-role-fields");
+    if (!levelField || !messageFields || !roleFields) return;
+    levelField.hidden = automationTrigger.value !== "level_reached";
+    messageFields.hidden = automationAction.value !== "send_message";
+    roleFields.hidden = automationAction.value !== "add_role";
+    document.querySelector("#automation-level").required = !levelField.hidden;
+    document.querySelector("#automation-channel").required = !messageFields.hidden;
+    document.querySelector("#automation-message").required = !messageFields.hidden;
+    document.querySelector("#automation-role").required = !roleFields.hidden;
+  };
+  automationTrigger?.addEventListener("change", updateAutomationFields);
+  automationAction?.addEventListener("change", updateAutomationFields);
+  if (automationTrigger && automationAction) updateAutomationFields();
+
+  document.querySelector("#automation-form")?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const button = event.submitter;
+    if (button) button.disabled = true;
+    try {
+      const triggerType = automationTrigger.value;
+      const actionType = automationAction.value;
+      const payload = {
+        action: actionType === "add_role"
+          ? { roleId: document.querySelector("#automation-role").value, type: actionType }
+          : {
+              channelId: document.querySelector("#automation-channel").value,
+              message: document.querySelector("#automation-message").value,
+              type: actionType
+            },
+        enabled: state.editingAutomationId
+          ? state.automations.automations.find((automation) => automation.id === state.editingAutomationId)?.enabled !== false
+          : true,
+        name: document.querySelector("#automation-name").value,
+        trigger: triggerType === "level_reached"
+          ? { level: Number(document.querySelector("#automation-level").value), type: triggerType }
+          : { type: triggerType }
+      };
+      const editingId = state.editingAutomationId;
+      await saveAutomation(editingId ? "PATCH" : "POST", editingId, payload);
+      state.editingAutomationId = null;
+      route();
+      toast(c("automationSaved"));
+    } catch (error) {
+      toast(`${c("saveFailed")}: ${error.message}`);
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
+  document.querySelector("#automation-cancel")?.addEventListener("click", () => {
+    state.editingAutomationId = null;
+    route();
+  });
+  document.querySelectorAll("[data-automation-edit]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.editingAutomationId = button.dataset.automationEdit;
+      route();
+    });
+  });
+  document.querySelectorAll("[data-automation-toggle]").forEach((input) => {
+    input.addEventListener("change", async () => {
+      input.disabled = true;
+      try {
+        await saveAutomation("PATCH", input.dataset.automationToggle, { enabled: input.checked });
+        toast(c("automationSaved"));
+      } catch (error) {
+        input.checked = !input.checked;
+        toast(`${c("saveFailed")}: ${error.message}`);
+      } finally {
+        input.disabled = false;
+      }
+    });
+  });
+  document.querySelectorAll("[data-automation-delete]").forEach((button) => {
+    button.addEventListener("click", async () => {
+      if (!window.confirm(c("deleteAutomationConfirm"))) return;
+      button.disabled = true;
+      try {
+        await saveAutomation("DELETE", button.dataset.automationDelete);
+        if (state.editingAutomationId === button.dataset.automationDelete) {
+          state.editingAutomationId = null;
+        }
+        route();
+        toast(c("automationDeleted"));
+      } catch (error) {
+        button.disabled = false;
+        toast(`${c("saveFailed")}: ${error.message}`);
+      }
+    });
+  });
+  document.querySelector("#welcome-form")?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!state.guild) {
+      toast(c("formSaved"));
+      return;
+    }
+    const button = event.submitter;
+    if (button) button.disabled = true;
+    try {
+      await saveGuildSettings({
+        welcome: {
+          channelId: document.querySelector("#welcome-channel").value || null,
+          message: document.querySelector("#welcome-message").value,
+          roleId: document.querySelector("#welcome-role").value || null
+        }
+      });
+      toast(c("formSaved"));
+    } catch (error) {
+      toast(`${c("saveFailed")}: ${error.message}`);
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
+}
+
+async function initialize() {
+  setDocumentCopy();
+  updateActiveNav();
+  try {
+    const [catalogResponse, statusResponse, sessionResponse] = await Promise.all([
+      fetch("/api/catalog", { cache: "no-store" }),
+      fetch("/api/status", { cache: "no-store" }),
+      fetch("/api/session", { cache: "no-store", credentials: "same-origin" })
+    ]);
+    if (!catalogResponse.ok || !statusResponse.ok || !sessionResponse.ok) throw new Error("API unavailable");
+    state.catalog = await catalogResponse.json();
+    state.status = await statusResponse.json();
+    state.session = await sessionResponse.json();
+    if (!state.catalog.plans.some((plan) => plan.name === state.plan)) state.plan = "premium";
+    if (state.session.authenticated) {
+      await loadSelectedGuild();
+    }
+    const serviceState = document.querySelector("#service-state");
+    const online = Boolean(state.status.ready ?? state.status.ok);
+    serviceState.classList.add(online ? "online" : "offline");
+    serviceState.querySelector("span").textContent = online ? c("online") : c("offline");
+    configureSessionUi();
+    route();
+    const query = new URLSearchParams(window.location.search);
+    const authResult = query.get("auth");
+    if (authResult) {
+      const messages = {
+        denied: c("oauthDenied"),
+        failed: c("oauthFailed"),
+        unavailable: c("oauthUnavailable")
+      };
+      toast(messages[authResult] || c("oauthFailed"));
+    } else if (state.session.authenticated && !state.session.guilds.length) {
+      toast(c("noGuilds"));
+    }
+    const checkoutResult = query.get("checkout");
+    if (checkoutResult === "success") {
+      toast(c("checkoutSuccess"));
+    } else if (checkoutResult === "canceled") {
+      toast(c("checkoutCanceled"));
+    }
+    if (authResult || checkoutResult || query.has("session_id")) {
+      query.delete("auth");
+      query.delete("checkout");
+      query.delete("session_id");
+      const suffix = query.toString();
+      window.history.replaceState({}, "", `${window.location.pathname}${suffix ? `?${suffix}` : ""}`);
+    }
+  } catch (error) {
+    document.querySelector("#service-state").classList.add("offline");
+    document.querySelector("#service-state span").textContent = c("statusUnavailable");
+    main.innerHTML = `<div class="empty-state"><h1>${c("statusUnavailable")}</h1><p>${escapeHtml(error.message)}</p></div>`;
+  }
+}
+
+languageSelect.addEventListener("change", () => {
+  state.locale = languageSelect.value;
+  localStorage.setItem("tuantuan-portal-locale", state.locale);
+  setDocumentCopy();
+  configureSessionUi();
+  if (state.catalog) route();
+});
+
+guildSelect.addEventListener("change", async () => {
+  guildSelect.disabled = true;
+  try {
+    await loadSelectedGuild(guildSelect.value);
+    configureSessionUi();
+    route();
+  } catch (error) {
+    toast(`${c("statusUnavailable")}: ${error.message}`);
+  } finally {
+    guildSelect.disabled = false;
+  }
+});
+
+document.querySelector("#logout-button").addEventListener("click", async () => {
+  if (!state.session?.authenticated) return;
+  const response = await fetch("/api/logout", {
+    credentials: "same-origin",
+    headers: { "x-csrf-token": state.session.csrfToken },
+    method: "POST"
+  });
+  if (response.ok) {
+    window.location.assign("/dashboard");
+  } else {
+    toast(c("saveFailed"));
+  }
+});
+
+document.querySelector("#menu-button").addEventListener("click", () => sidebar.classList.toggle("open"));
+document.addEventListener("click", (event) => {
+  if (window.innerWidth <= 760 && sidebar.classList.contains("open") && !sidebar.contains(event.target) && !event.target.closest("#menu-button")) {
+    sidebar.classList.remove("open");
+  }
+});
+
+initialize();

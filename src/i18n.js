@@ -332,26 +332,531 @@ const dictionaries = {
     verificationAlreadyPending: "ä½ å·²ç»æœ‰ä¸€ä»½å¾…å®¡æ ¸ç”³è¯·ï¼š`{id}`ï¼Œè¯·ç­‰å¾…å®¡æ ¸ã€‚",
     verificationNoRequest: "ä½ è¿˜æ²¡æœ‰æäº¤èº«ä»½éªŒè¯ç”³è¯·ã€‚",
     verificationStatusMessage:
-      "ç”³è¯· `{id}`ï¼š{plan}\nçŠ¶æ€ï¼š**{status}**\næäº¤æ—¶é—´ï¼š{submitted}\nå®¡æ ¸å¤‡æ³Û½¹¶‰Ëkºwµçx…­Í•Ìˆ°(€€€¡•±ÁQ½½±Í¥•±è€‰±…Ğ½µ•°‘…¸‰•ÉÕ¹„ˆ°(€€€¡•±Á‘µ¥¹¥•±è€‰±…Ğ…‘µ¥¸ˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‰	…¡…Í„…¹‘„­¥¹¤	…¡…Í„5•±…åÔ¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‰Y•ÉÍ¤Ñ•ÉÍ•‘¥„ˆ°(€€€µåA±…¹Q¥Ñ±”è€‰Y•ÉÍ¤…¹‘„ˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‰Y•ÉÍ¤Í•µ…Í„èíÁ±…¹ôˆ°(€€€ÕÉÉ•¹ÑM•ÉÙ•ÉA±…¸è€‰Y•ÉÍ¤Á•±…å…¸èíÁ±…¹ôˆ°(€€€µ•µ‰•ÉÍ¡¥ÁQ¥Ñ±”è€‰A•É©…±…¹…¸­•…¡±¥…¸ˆ°(€€€‘…Í¡‰½…É‘Q¥Ñ±”è€‰AÕÍ…Ğ­…İ…±…¸Á•±…å…¸ˆ°(€€€µ•µ‰•ÉÍ¡¥ÁMÕµµ…Éäè(€€€€€€‰A•±…¸‰•É­•Í…¸è€¨©íÁ±…¹ô¨©q¹-•…¡±¥…¸è€¨©Q…¡…Àí±•Ù•±ôƒ
-Üí¹…µ•ô¨©q¹5…Ñ„è€¨©íÁ½¥¹ÑÍô¨©q¹A•¹…¹‘„a@è€¨©íµÕ±Ñ¥Á±¥•Éõà¨¨ˆ°(€€€µ•µ‰•ÉÍ¡¥Á9•áĞè(€€€€€€‰M•Ñ•ÉÕÍ¹å„è€¨©Q…¡…Àí±•Ù•±ôƒ
-Üí¹…µ•ô¨¨Á…‘„íÑ…É•Ñôµ…Ñ„€¡íÉ•µ…¥¹¥¹ô±…¤¤¸…¹©…É…¸èíÉ•İ…É‘ôˆ°(€€€µ•µ‰•ÉÍ¡¥Á5…àè€‰Q…¡…À­•…¡±¥…¸µ…­Í¥µÕ´‘¥…Á…¤¸…¹©…É…¸èíÉ•İ…É‘ôˆ°(€€€‘…Í¡‰½…É‘1¥¹¬è€‰	Õ­„ÁÕÍ…Ğ­…İ…±…¸Á•±…å…¸QÕ…¹ÑÕ…¸A…¹‘„èíÕÉ±ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‰A•¹•Í…¡…¸èíÍÑ…ÑÕÍôˆ°(€€€±¥µ¥ÑÌè€‰!…èíµ•ÍÍ…•Íôµ•Í•¨½¡…É¤°íÍ•ÉÙ•ÉÍôÁ•±…å…¸¸ˆ°(€€€ÕÁÉ…‘•è€‰Y•ÉÍ¤…¹‘„­¥¹¤íÁ±…¹ô¸	…å…É…¸‰½±• ‘¥Í…µ‰Õ¹œµ•±…±Õ¤İ•‰¡½½¬Á•µ‰…å…É…¸­•µÕ‘¥…¸¸ˆ°(€€€Á…åµ•¹ÑI•ÅÕ¥É•è(€€€€€€‰A•Éµ¥¹Ñ……¸íÁ±…¹ô…¹‘„Ñ•±… ‘¥Í¥µÁ…¸°Ñ•Ñ…Á¤…­Í•Ì‰•É‰…å…È‰•±Õ´…­Ñ¥˜¸1•¹­…Á­…¸±…¹…¹…¸Á•±…å…¸…Ñ…Ô¡Õ‰Õ¹¤Í½­½¹…¸¸ˆ°(€€€Ù•É¥™¥…Ñ¥½¹EÕ•Õ•è€‰íÁ±…¹ô‘¥Á¥±¥ ¸A•¹•Í…¡…¸‘¥Á•É±Õ­…¸Í•‰•±Õ´™Õ¹Í¤Ñ•É­Õ¹¤‘¥‰Õ­„¸ˆ°(€€€Ù•É¥™¥•è€‰A•¹•Í…¡…¸íÁ±…¹ô‰•É©…å„¸Õ¹Í¤­¥¹¤‘¥‰Õ­„¸ˆ°(€€€¥¹Ù…±¥‘Y•É¥™¥…Ñ¥½¸è€‰-½Á•¹•Í…¡…¸¥ÑÔÑ¥‘…¬Í… Õ¹ÑÕ¬íÁ±…¹ô¸ˆ°(€€€¹½Y•É¥™¥…Ñ¥½¹I•ÅÕ¥É•è€‰íÁ±…¹ôÑ¥‘…¬µ•µ•É±Õ­…¸Á•¹•Í…¡…¸¸ˆ°(€€€Ù•É¥™¥…Ñ¥½¹ÁÁ±¥…Ñ¥½¹Q¥Ñ±”è€‰A•Éµ½¡½¹…¸Á•¹•Í…¡…¸ˆ°(€€€‘…Ñ…Q¥Ñ±”è€‰…Ñ„…¹‘„ˆ°(€€€Ù•É¥™¥…Ñ¥½¹I•ÅÕ•ÍÑÉ•…Ñ•è(€€€€€€‰A•Éµ½¡½¹…¸í¥‘õ€Õ¹ÑÕ¬íÁ±…¹ôÑ•±… ‘¥¡…¹Ñ…È¸A•¹Ñ…‘‰¥È­½µ•ÉÍ¥…°Á•É±Ôµ•¹å•µ…­¹å„Í•‰•±Õ´…­Í•Ì‘¥‰Õ­„¸ˆ°(€€€Ù•É¥™¥…Ñ¥½¹±É•…‘åA•¹‘¥¹œè(€€€€€€‰¹‘„ÍÕ‘… µ•µÁÕ¹å…¤Á•Éµ½¡½¹…¸å…¹œµ•¹Õ¹Ôèí¥‘õ€¸M¥±„ÑÕ¹ÔÍ•µ…­…¸¸ˆ°(€€€Ù•É¥™¥…Ñ¥½¹9½I•ÅÕ•ÍĞè€‰¹‘„‰•±Õ´µ•µÁÕ¹å…¤Á•Éµ½¡½¹…¸Á•¹•Í…¡…¸¸ˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÍ5•ÍÍ…”è(€€€€€€‰A•Éµ½¡½¹…¸í¥‘õ€Õ¹ÑÕ¬íÁ±…¹õq¹MÑ…ÑÕÌè€¨©íÍÑ…ÑÕÍô¨©q¹¥¡…¹Ñ…ÈèíÍÕ‰µ¥ÑÑ•‘õq¹9½Ñ„Í•µ…­…¸èí¹½Ñ•ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹%¹ÍÁ•Ñ5•ÍÍ…”è(€€€€€€‰A•Éµ½¡½¹…¸í¥‘õq¹A•µ½¡½¸è€ñíÕÍ•É%‘ôø€¡íÕÍ•É%‘õ€¥q¹A•±…¸èíÁ±…¹õq¹MÑ…ÑÕÌè€¨©íÍÑ…ÑÕÍô¨©q¹¥¡…¹Ñ…ÈèíÍÕ‰µ¥ÑÑ•‘õq¹IÕ©Õ­…¸èíÉ•™•É•¹•ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹I•Ù¥•İ•è(€€€€€€‰A•Éµ½¡½¹…¸í¥‘õ€­¥¹¤€¨©íÍÑ…ÑÕÍô¨¨¸­Í•ÌÁ•µ½¡½¸Ñ•±… ‘¥­•µ…Ì­¥¹¤¸ˆ°(€€€Ù•É¥™¥…Ñ¥½¹I•ÅÕ•ÍÑ5¥ÍÍ¥¹œè(€€€€€€‰A•Éµ½¡½¹…¸¥ÑÔÑ¥‘…¬İÕ©Õ…Ñ…ÔÑ•±… ÁÕ¸‘¥Í•µ…¬¸ˆ°(€€€½µµ•É¥…±‘µ¥¹=¹±äè(€€€€€€‰!…¹å„Á•¹Ñ…‘‰¥È­½µ•ÉÍ¥…°å…¹œ‘¥­½¹™¥ÕÉ…Í¤‰½±• µ•¹Õ¹…­…¸Ñ¥¹‘…­…¸¥¹¤¸ˆ°(€€€‘…Ñ…áÁ½ÉÑI•…‘äè€‰­ÍÁ½ÉĞ‘…Ñ„Á•É¥‰…‘¤…¹‘„‘¥±…µÁ¥É­…¸¸M¥µÁ…¸‘•¹…¸Í•±…µ…Ğ¸ˆ°(€€€‘…Ñ…•±•Ñ•½¹™¥Éµ…Ñ¥½¸è€‰Q…¥À1Q€Ñ•Á…ĞÕ¹ÑÕ¬µ•¹•Í…¡­…¸Á•µ…‘…µ…¸­•­…°¸ˆ°(€€€‘…Ñ…•±•Ñ•è(€€€€€€‰AÉ½™¥°°¹½Ñ„°Á•É¥¹…Ñ…¸°…µ…É…¸‘…¸Á•Éµ½¡½¹…¸Á•¹•Í…¡…¸…¹‘„Ñ•±… ‘¥Á…‘…´¸1½œ­•Í•±…µ…Ñ…¸µÕ¹­¥¸‘¥Í¥µÁ…¸Í•…É„Ñ…¹Á„¹…µ„¸ˆ°(€€€‘…Ñ…áÁ½ÉÑQ½½1…É”è€‰­ÍÁ½ÉĞ…¹‘„Ñ•É±…±Ô‰•Í…ÈÕ¹ÑÕ¬¥Í½É¸M¥±„¡Õ‰Õ¹¤Í½­½¹…¸¸ˆ°(€€€±•…‘•É‰½…É‘µÁÑäè€‰	•±Õ´…‘„…¡±¤µ•µÁ•É½±• a@Á•±…å…¸¸ˆ°(€€€‘…¥±å±…¥µ•è(€€€€€€‰¹‘„µ•¹•É¥µ„€¨©íáÁôa@¨¨‘•¹…¸É•¹Ñ•Ñ…¸€¨©íÍÑÉ•…­ô¡…É¤¨¨¸A•¹…¹‘„Á•±…¸è€¨©íµÕ±Ñ¥Á±¥•Éõà¨¨¸ˆ°(€€€‘…¥±å±É•…‘å±…¥µ•è€‰a@¡…É¤¥¹¤Ñ•±… ‘¥ÑÕ¹ÑÕĞ¸-•µ‰…±¤Í•±•Á…ÌÑ•Ñ…Á…¸Í•µÕ±„UQ¸ˆ°(€€€ÁÉ½™¥±•UÁ‘…Ñ•è€‰A•¹å•ÍÕ…¥…¸­…ÁÉ½™¥°…¹‘„Ñ•±… ‘¥­•µ…Ì­¥¹¤¸ˆ°(€€€ÁÉ½™¥±•%¹Ù…±¥‘½±½Èè€‰Õ¹…­…¸İ…É¹„¡•à•¹…´‘¥¥ĞÍ•Á•ÉÑ¤€˜Í„åˆá€¸ˆ°(€€€ÁÉ½™¥±•¹Ñ•ÉÁÉ¥Í•Q¡•µ”è€‰Q•µ„•µ…Ì‘¥­¡…Í­…¸Õ¹ÑÕ¬…­Í•Ì¹Ñ•ÉÁÉ¥Í”¸ˆ°(€€€±•Ù•±UÁ5•ÍÍ…”è€‰íÕÍ•Éôµ•¹…Á…¤€¨©Q…¡…Àí±•Ù•±ô¨¨¸ˆ°(€€€™•…ÑÕÉ•±±½İ•è€‰¥‰•¹…É­…¸èÙ•ÉÍ¤íÁ±…¹ô…¹‘„‰½±• Õ¹„í™•…ÑÕÉ•ô¸ˆ°(€€€™•…ÑÕÉ••¹¥•è€‰¥­Õ¹¤èÙ•ÉÍ¤íÁ±…¹ô…¹‘„‰•±Õ´‰½±• Õ¹„í™•…ÑÕÉ•ô°…Ñ…ÔÁ•¹•Í…¡…¸µ…Í¥ ‰•±Õ´Í•±•Í…¤¸ˆ°(€€€µ½‘Õ±•¥Í…‰±•è€‰5½‘Õ°í™•…ÑÕÉ•ô‘¥µ…Ñ¥­…¸Õ¹ÑÕ¬Á•±…å…¸¥¹¤¸A•¹ÕÉÕÌ‰½±• µ•¹…­Ñ¥™­…¹¹å„µ•±…±Õ¤€½‘…Í¡‰½…É‘€¸ˆ°(€€€…‘µ¥¹=¹±äè€‰!…¹å„Á•¹ÕÉÕÌÍ•ÉÙ•È‰½±• Õ¹„…É…¡…¸¥¹¤¸ˆ°(€€€…‘µ¥¹A±…¹UÁ‘…Ñ•è€‰íÕÍ•Éô­¥¹¤Á…‘„íÁ±…¹ô¸A•¹•Í…¡…¸èíÍÑ…ÑÕÍô¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‰!…¤¸M…å„µ•¹å½­½¹œ‰…¹å…¬‰…¡…Í„¸Õ¹„€½¡•±Á€Õ¹ÑÕ¬±¥¡…Ğ™Õ¹Í¤Í…å„¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸1…Ñ•¹Í¤]•‰M½­•Ğèí±…Ñ•¹åõµÌ¸ˆ°(€€€É•ÅÕ•ÍÑMÑ…ÑÕÍ•Ìèì(€€€€€…ÁÁÉ½Ù•è€‰‘¥±Õ±ÕÍ­…¸ˆ°(€€€€€Á•¹‘¥¹œè€‰µ•¹Õ¹Ôˆ°(€€€€€É•©•Ñ•è€‰‘¥Ñ½±…¬ˆ(€€€ô°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‰5…­±Õµ…Ğ‰½Ğˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‰5…­±Õµ…ĞÍ•ÉÙ•Èˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‰5…­±Õµ…ĞÁ•¹Õ¹„ˆ°(€€€…Ù…Ñ…ÉQ¥Ñ±”è€‰Ù…Ñ…ÈíÕÍ•Éôˆ°(€€€¡½¥•I•Á±äè€‰M…å„Á¥±¥ èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‰U¹‘¥…¸ˆ°(€€€Á½±±½½Ñ•Èè€‰U¹‘¤‘•¹…¸É•…­Í¤‘¤‰…İ… ¸ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‰A•¹ÕµÕµ…¸‘¥¡…¹Ñ…È¸ˆ°(€€€¹½Õ¥±è€‰É…¡…¸¥¹¤¡…¹å„‰½±• ‘¥Õ¹…­…¸‘…±…´Í•ÉÙ•È¸ˆ°(€€€É•…Ñ•‘Ğè€‰¥¥ÁÑ„ˆ°(€€€©½¥¹•‘Ğè€‰¥Í•ÉÑ…¤ˆ°(€€€½İ¹•Èè€‰A•µ¥±¥¬ˆ°(€€€µ•µ‰•ÉÌè€‰¡±¤ˆ°(€€€¡…¹¹•±Ìè€‰M…±ÕÉ…¸ˆ°(€€€É½±•Ìè€‰A•É…¹…¸ˆ°(€€€ÕÁÑ¥µ”è€‰5…Í„¡¥‘ÕÀˆ°(€€€Á±…¹9…µ•Ìèì(€€€€€™É•”è€‰A•ÉÕµ„ˆ°(€€€€€ÍÑ…ÉÑ•Èè€‰MÑ…ÉÑ•Èˆ°(€€€€€‰…Í¥Œè€‰	…Í¥Œˆ°(€€€€€Á±ÕÌè€‰A±ÕÌˆ°(€€€€€ÁÉ•µ¥Õ´è€‰AÉ•µ¥Õ´ˆ°(€€€€€É•…Ñ½Èè€‰É•…Ñ½Èˆ°(€€€€€ÁÉ¼è€‰AÉ¼ˆ°(€€€€€½µµÕ¹¥Ñäè€‰½µµÕ¹¥Ñäˆ°(€€€€€ÍÑÕ‘•¹Ğè€‰A•±…©…Èˆ°(€€€€€‰ÕÍ¥¹•ÍÌè€‰	ÕÍ¥¹•ÍÌˆ°(€€€€€•¹Ñ•ÉÁÉ¥Í”è€‰¹Ñ•ÉÁÉ¥Í”ˆ(€€€ô°(€€€ÍÑ…ÑÕÍ•Ìèì(€€€€€¹½¹”è€‰Ñ¥…‘„ˆ°(€€€€€Á•¹‘¥¹œè€‰µ•¹Õ¹Ôˆ°(€€€€€Ù•É¥™¥•è€‰‘¥Í…¡­…¸ˆ(€€€ô(€ô°(€¥èì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰%¹‘½¹•Í¥…¸ˆ°(€€€¡•±ÁQ¥Ñ±”è€‰A•É¥¹Ñ… ‰½Ğˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‰	…¡…Í„¹‘„Í•­…É…¹œ	…¡…Í„%¹‘½¹•Í¥„¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‰Y•ÉÍ¤Ñ•ÉÍ•‘¥„ˆ°(€€€µåA±…¹Q¥Ñ±”è€‰Y•ÉÍ¤¹‘„ˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‰Y•ÉÍ¤Í……Ğ¥¹¤èíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‰Y•É¥™¥­…Í¤èíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‰!…¹å„Á•¹•±½±„Í•ÉÙ•Èå…¹œ‘…Á…Ğµ•µ…­…¤Á•É¥¹Ñ… ¥¹¤¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‰!…¤¸M…å„µ•¹‘Õ­Õ¹œ‰…¹å…¬‰…¡…Í„¸Õ¹…­…¸€½¡•±Á€Õ¹ÑÕ¬µ•±¥¡…Ğ™¥ÑÕÈÍ…å„¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸1…Ñ•¹Í¤]•‰M½­•Ğèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‰%¹™½Éµ…Í¤‰½Ğˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‰%¹™½Éµ…Í¤Í•ÉÙ•Èˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‰%¹™½Éµ…Í¤Á•¹Õ¹„ˆ°(€€€¡½¥•I•Á±äè€‰M…å„Á¥±¥ èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‰A½±±¥¹œˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‰A•¹ÕµÕµ…¸‘¥­¥É¥´¸ˆ(€ô°(€Ñ èì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰Q¡…¤ˆ°(€€€¡•±ÁQ¥Ñ±”è€‹‚â‚âÏ‚â«‚âÇ‚æ#‚â‚âk‚â·‚â\ˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‹‚âW‚âÇ‚æ'‚â‚â‚æ#‚âË‚âƒ‚âË‚â§‚âË‚æ‚âo‚æ‚âg‚âƒ‚âË‚â§‚âË‚æ‚â_‚â‹‚æ‚â—‚æ'‚âœˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‹‚æ‚âŸ‚â·‚â‚æ3‚â+‚âÇ‚âg‚â_‚â×‚æ#‚â‡‚âÔˆ°(€€€µåA±…¹Q¥Ñ±”è€‹‚æ‚âŸ‚â·‚â‚æ3‚â+‚âÇ‚âg‚â‚â·‚â‚â‚âã‚âLˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‹‚æ‚âŸ‚â·‚â‚æ3‚â+‚âÇ‚âg‚âo‚âÇ‚â#‚â#‚âã‚âk‚âÇ‚âdèíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‹‚â‚âË‚â‚â‹‚âß‚âg‚â‹‚âÇ‚âdèíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‹‚æ‚â'‚â{‚âË‚âÃ‚âs‚âç‚æ'‚â#‚âÇ‚âS‚â‚âË‚â‚æ‚â/‚âÓ‚â‚æ3‚â‚æ‚âŸ‚â·‚â‚æ3‚æ‚â_‚æ#‚âË‚âg‚âÇ‚æ'‚âg‚â_‚â×‚æ#‚æ‚â+‚æ'‚â‚âÏ‚â«‚âÇ‚æ#‚â‚âg‚â×‚æ'‚æ‚âS‚æ$ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‹‚â«‚âŸ‚âÇ‚â«‚âS‚âÔƒ‚â'‚âÇ‚âg‚â‚â·‚â‚â‚âÇ‚âk‚â¯‚â—‚âË‚â‹‚âƒ‚âË‚â§‚âÈƒ‚æ‚â+‚æ$€½¡•±Á€ƒ‚æ‚â{‚âß‚æ#‚â·‚âS‚âç‚â‚âŸ‚âË‚â‡‚â«‚âË‚â‡‚âË‚â‚â[‚â‚â·‚â‚â'‚âÇ‚âdˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸]•‰M½­•Ğ±…Ñ•¹äèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‹‚â‚æ'‚â·‚â‡‚âç‚â—‚âk‚â·‚â\ˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‹‚â‚æ'‚â·‚â‡‚âç‚â—‚æ‚â/‚âÓ‚â‚æ3‚â‚æ‚âŸ‚â·‚â‚æ0ˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‹‚â‚æ'‚â·‚â‡‚âç‚â—‚âs‚âç‚æ'‚æ‚â+‚æ$ˆ°(€€€¡½¥•I•Á±äè€‹‚â'‚âÇ‚âg‚æ‚â—‚âß‚â·‚âèí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‹‚æ‚â{‚â”ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‹‚â«‚æ#‚â‚âo‚â‚âÃ‚â‚âË‚â£‚æ‚â—‚æ'‚âœˆ(€ô°(€©„èì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰)…Á…¹•Í”ˆ°(€€€¡•±ÁQ¥Ñ±”è€‰	½Ğƒ
-Ï{Ï$ˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‹¢¢¢ª{
-Kš^—šr³¢ª{¯¢¢·–ºk_û_ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‹–"§R£Ÿ7
-/_§Ìˆ°(€€€µåA±…¹Q¥Ñ±”è€‹«»_§Ìˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‹>û–r£»_§ÌèíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‹¢ª7¢¢ğèíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‹O»
-Ï{Ï'¿
-×óCóº‡B¢»ÿ’öÿR£Ÿ7ûgˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‹O
-O¯‡¿–’k¢¢¢ª{¯–¾û–şs_›ûg	€½¡•±Á€ƒŸš¦¢÷
-KŠë¢ª7Ÿ7ûgˆ°(€€€Á¥¹I•Á±äè€‰A½¹Ÿ	]•‰M½­•Ğƒ³
-“Ï
-Üèí±…Ñ•¹åõµÏˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‰	½Ğƒš–‚Äˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‹
-×óCóš–‚Äˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‹›ó
-Ûóš–‚Äˆ°(€€€¡½¥•I•Á±äè€‹O
-3
-K¦ãÏûdèí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‹š*W– ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‹+~—
-'o
-K¦’ş‡_û_ˆ(€ô°(€­¼èì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰-½É•…¸ˆ°(€€€¡•±ÁQ¥Ñ±”è€‹®Òƒ®ª®‚ç²ZĞˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‹²Zã²ZÓªÂ ƒ¶VsªÖ·²ZÓ®†pƒ²“²‚W®Bc²^#²*×®.#®.¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‹²
-³²j¤ƒªÂ®*—¶Vpƒ®Ê²‚ˆ°(€€€µåA±…¹Q¥Ñ±”è€‹®
-Ğƒ®Ê²‚ˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‹¶b²z°ƒ®Ê²‚èíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‹²vã²štèíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‹²s®ÊƒªÒ®š³²zC®0ƒ²vĞƒ®ª®‚ç²ZÓ®–ğƒ²
-³²j§¶V€ƒ²"`ƒ²z#²*×®.#®.¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‹²V#®W¶Vc²ã²jP¸ƒ²^³®~°ƒ²Zã²ZÓ®–ğƒ²²nC¶V§®.#®.¸€½¡•±Á€ƒ®†pƒªâÃ®*—²vƒ¶fW²vã¶Vc²ã²jP¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸]•‰M½­•Ğƒ²²^Àƒ².sªÂèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‹®Òƒ²‚W®ÎĞˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‹²s®Êƒ²‚W®ÎĞˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‹²
-³²j§²z@ƒ²‚W®ÎĞˆ°(€€€¡½¥•I•Á±äè€‹²‚pƒ²ƒ¶w²v èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‹¶"³¶Fpˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‹ªÎ×²²
-³¶V·²vƒ®ÎÓ®#²*×®.#®.¸ˆ(€ô°(€•Ìèì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰MÁ…¹¥Í ˆ°(€€€¡•±ÁQ¥Ñ±”è€‰½µ…¹‘½Ì‘•°‰½Ğˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‰QÔ¥‘¥½µ„…¡½É„•Ì•ÍÁ‡Å½°¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‰Y•ÉÍ¥½¹•Ì‘¥ÍÁ½¹¥‰±•Ìˆ°(€€€µåA±…¹Q¥Ñ±”è€‰QÔÙ•ÉÍ§Í¸ˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‰Y•ÉÍ§Í¸…ÑÕ…°èíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‰Y•É¥™¥…§Í¸èíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‰M½±¼±½Ì…‘µ¥¹¥ÍÑÉ…‘½É•Ì‘•°Í•ÉÙ¥‘½ÈÁÕ•‘•¸ÕÍ…È•ÍÑ”½µ…¹‘¼¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‰!½±„¸M½Á½ÉÑ¼µÕ¡½Ì¥‘¥½µ…Ì¸UÍ„€½¡•±Á€Á…É„Ù•Èµ¥Ì™Õ¹¥½¹•Ì¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸1…Ñ•¹¥„]•‰M½­•Ğèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‰%¹™½Éµ…§Í¸‘•°‰½Ğˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‰%¹™½Éµ…§Í¸‘•°Í•ÉÙ¥‘½Èˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‰%¹™½Éµ…§Í¸‘•°ÕÍÕ…É¥¼ˆ°(€€€¡½¥•I•Á±äè€‰±¥©¼èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‰¹Õ•ÍÑ„ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‰¹Õ¹¥¼•¹Ù¥…‘¼¸ˆ(€ô°(€™Èèì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰É•¹ ˆ°(€€€¡•±ÁQ¥Ñ±”è€‰½µµ…¹‘•Ì‘Ô‰½Ğˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‰Y½ÑÉ”±…¹Õ”•ÍĞµ…¥¹Ñ•¹…¹Ğ±”™É…»…¥Ì¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‰Y•ÉÍ¥½¹Ì‘¥ÍÁ½¹¥‰±•Ìˆ°(€€€µåA±…¹Q¥Ñ±”è€‰Y½ÑÉ”Ù•ÉÍ¥½¸ˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‰Y•ÉÍ¥½¸…ÑÕ•±±”€èíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‰[¥É¥™¥…Ñ¥½¸€èíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‰M•Õ±Ì±•Ì•ÍÑ¥½¹¹…¥É•Ì‘ÔÍ•ÉÙ•ÕÈÁ•ÕÙ•¹ĞÕÑ¥±¥Í•È•ÑÑ”½µµ…¹‘”¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‰	½¹©½ÕÈ¸)”ÁÉ•¹‘Ì•¸¡…É”Á±ÕÍ¥•ÕÉÌ±…¹Õ•Ì¸UÑ¥±¥Í•è€½¡•±Á€Á½ÕÈÙ½¥Èµ•Ì™½¹Ñ¥½¹Ì¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸1…Ñ•¹”]•‰M½­•Ğ€èí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‰%¹™½Éµ…Ñ¥½¹Ì‘Ô‰½Ğˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‰%¹™½Éµ…Ñ¥½¹Ì‘ÔÍ•ÉÙ•ÕÈˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‰%¹™½Éµ…Ñ¥½¹ÌÕÑ¥±¥Í…Ñ•ÕÈˆ°(€€€¡½¥•I•Á±äè€‰)”¡½¥Í¥Ì€èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‰M½¹‘…”ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‰¹¹½¹”•¹Ù½ç¥”¸ˆ(€ô°(€‘”èì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰•Éµ…¸ˆ°(€€€¡•±ÁQ¥Ñ±”è€‰	½Ğµ	•™•¡±”ˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‰•¥¹”MÁÉ…¡”¥ÍĞ©•ÑéĞ•ÕÑÍ ¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‰Y•É›ñ‰…É”Y•ÉÍ¥½¹•¸ˆ°(€€€µåA±…¹Q¥Ñ±”è€‰•¥¹”Y•ÉÍ¥½¸ˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‰­ÑÕ•±±”Y•ÉÍ¥½¸èíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‰Y•É¥™¥é¥•ÉÕ¹œèíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‰9ÕÈM•ÉÙ•Èµ5…¹…•È¯Ù¹¹•¸‘¥•Í•¸	•™•¡°Ù•Éİ•¹‘•¸¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‰!…±±¼¸% Õ¹Ñ•ÉÍÓñÑé”Ù¥•±”MÁÉ…¡•¸¸9ÕÑé”€½¡•±Á€°Õ´µ•¥¹”Õ¹­Ñ¥½¹•¸éÔÍ•¡•¸¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸]•‰M½­•Ğµ1…Ñ•¹èèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‰	½Ğµ%¹™½Éµ…Ñ¥½¹•¸ˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‰M•ÉÙ•Èµ%¹™½Éµ…Ñ¥½¹•¸ˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‰	•¹ÕÑé•É¥¹™½Éµ…Ñ¥½¹•¸ˆ°(€€€¡½¥•I•Á±äè€‰% ß‘¡±”èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‰Uµ™É…”ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‰¹¯ñ¹‘¥Õ¹œ•Í•¹‘•Ğ¸ˆ(€ô°(€…Èèì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰É…‰¥Œˆ°(€€€¡•±ÁQ¥Ñ±”è€‹bf#bŸfbÄƒbŸfb£f#b¨ˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‹b«fƒb«bëf+f+bÄƒfbëb«fƒb—ff$ƒbŸfbçbÇb£f+b¤¸ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‹bŸfb—b×b¿bŸbÇbŸb¨ƒbŸffb«bŸb·b¤ˆ°(€€€µåA±…¹Q¥Ñ±”è€‹b—b×b¿bŸbÇfˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‹bŸfb—b×b¿bŸbÄƒbŸfb·bŸff(èíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‹bŸfb«b·ffèíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‹f+fffƒffb¿f+bÇf(ƒbŸfb»bŸb¿fƒffbÜƒbŸbÏb«b»b¿bŸfƒfbÃbœƒbŸfbfbÄ¸ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‹fbÇb·b£bŸf,¸ƒbb¿bçfƒbçb¿b¤ƒfbëbŸb¨¸ƒbŸbÏb«b»b¿f€½¡•±Á€ƒfbÇb“f+b¤ƒbŸfff+bËbŸb¨¸ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸ƒbËff]•‰M½­•Ğèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‹fbçff#fbŸb¨ƒbŸfb£f#b¨ˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‹fbçff#fbŸb¨ƒbŸfb»bŸb¿fˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‹fbçff#fbŸb¨ƒbŸffbÏb«b»b¿fˆ°(€€€¡½¥•I•Á±äè€‹bb»b«bŸbÄèí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‹b«b×f#f+b¨ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‹b«fƒb—bÇbÏbŸfƒbŸfb—bçfbŸf¸ˆ(€ô°(€¡¤èì(€€€€¸¸¹•¸°(€€€±…¹Õ…•9…µ”è€‰!¥¹‘¤ˆ°(€€€¡•±ÁQ¥Ñ±”è€‹‚’³‚–'‚’|ƒ‚’W‚’»‚’û‚’‚’„ˆ°(€€€±…¹Õ…•UÁ‘…Ñ•è€‹‚’‚’«‚’W‚– ƒ‚’·‚’û‚’ß‚’øƒ‚’‚’°ƒ‚’ç‚’ÿ‚’‚’›‚– ƒ‚’ç‚–#‚–ˆ°(€€€Á±…¹ÍQ¥Ñ±”è€‹‚’'‚’«‚’Ë‚’³‚–7‚’œƒ‚’ã‚’‚’ã‚–7‚’W‚’Ã‚’Œˆ°(€€€µåA±…¹Q¥Ñ±”è€‹‚’‚’«‚’W‚’øƒ‚’ã‚’‚’ã‚–7‚’W‚’Ã‚’Œˆ°(€€€ÕÉÉ•¹ÑA±…¸è€‹‚’×‚’Ã‚–7‚’“‚’»‚’û‚’ ƒ‚’ã‚’‚’ã‚–7‚’W‚’Ã‚’ŒèíÁ±…¹ôˆ°(€€€Ù•É¥™¥…Ñ¥½¹MÑ…ÑÕÌè€‹‚’ã‚’“‚–7‚’¿‚’û‚’«‚’ èíÍÑ…ÑÕÍôˆ°(€€€…‘µ¥¹=¹±äè€‹‚’W‚–‚’×‚’Èƒ‚’ã‚’Ã‚–7‚’×‚’Àƒ‚’»‚–#‚’£‚–‚’s‚’Àƒ‚’‚’àƒ‚’W‚’»‚’û‚’‚’„ƒ‚’W‚’øƒ‚’'‚’«‚’¿‚–/‚’\ƒ‚’W‚’Àƒ‚’ã‚’W‚’“‚–ƒ‚’ç‚–#‚’‚–ˆ°(€€€µ•¹Ñ¥½¹I•Á±äè€‹‚’£‚’»‚’ã‚–7‚’“‚–‚–ƒ‚’»‚–#‚’ƒ‚’W‚’ ƒ‚’·‚’û‚’ß‚’û‚’O‚’ƒ‚’W‚’øƒ‚’ã‚’»‚’Ã‚–7‚’—‚’ ƒ‚’W‚’Ã‚’“‚’øƒ‚’ç‚–‚’‚–ƒ‚’»‚–‚’Ã‚– ƒ‚’ã‚–‚’×‚’ÿ‚’Ÿ‚’û‚’?‚’ƒ‚’›‚–‚’[‚’£‚–ƒ‚’W‚–ƒ‚’Ë‚’ÿ‚’<€½¡•±Á€ƒ‚’'‚’«‚’¿‚–/‚’\ƒ‚’W‚’Ã‚–‚’‚–ˆ°(€€€Á¥¹I•Á±äè€‰A½¹œ¸]•‰M½­•Ğ±…Ñ•¹äèí±…Ñ•¹åõµÌ¸ˆ°(€€€‰½Ñ%¹™½Q¥Ñ±”è€‹‚’³‚–'‚’|ƒ‚’s‚’û‚’£‚’W‚’û‚’Ã‚– ˆ°(€€€Í•ÉÙ•É%¹™½Q¥Ñ±”è€‹‚’ã‚’Ã‚–7‚’×‚’Àƒ‚’s‚’û‚’£‚’W‚’û‚’Ã‚– ˆ°(€€€ÕÍ•É%¹™½Q¥Ñ±”è€‹‚’¿‚–‚’s‚’Àƒ‚’s‚’û‚’£‚’W‚’û‚’Ã‚– ˆ°(€€€¡½¥•I•Á±äè€‹‚’»‚–#‚’ƒ‚’k‚–‚’£‚’“‚’øƒ‚’ç‚–‚’èí¡½¥•ôˆ°(€€€Á½±±Q¥Ñ±”è€‹‚’»‚’“‚’›‚’û‚’ ˆ°(€€€…¹¹½Õ¹•M•¹Ğè€‹‚’c‚–/‚’ß‚’‚’øƒ‚’·‚–‚’pƒ‚’›‚– ƒ‚’_‚’#‚–ˆ(€ô)ôì()™Õ¹Ñ¥½¸¹½Éµ…±¥é•1…¹Õ…”¡±…¹Õ…”¤ì(€É•ÑÕÉ¸‘¥Ñ¥½¹…É¥•Ím±…¹Õ…•t€ü±…¹Õ…”€è€‰•¸ˆì)ô()™Õ¹Ñ¥½¸™É½µ¥Í½É‘1½…±”¡±½…±”¤ì(€¥˜€ …±½…±”¤ì(€€€É•ÑÕÉ¸€‰•¸ˆì(€ô((€½¹ÍĞ¹½Éµ…±¥é•€ô±½…±”¹Ñ½1½İ•É…Í” ¤ì(€½¹ÍĞ•á…Ğ€ô¹½Éµ…±¥é•¹ÍÁ±¥Ğ ˆ´ˆ¥lÁtì((€¥˜€¡‘¥Ñ¥½¹…É¥•Ím•á…Ñt¤ì(€€€É•ÑÕÉ¸•á…Ğì(€ô((€É•ÑÕÉ¸€‰•¸ˆì)ô()™Õ¹Ñ¥½¸‘•Ñ•Ñ1…¹Õ…”¡Ñ•áĞ¤ì(€¥˜€ ½mqÔÌĞÀÀµqÔå™™™t¼¹Ñ•ÍĞ¡Ñ•áĞ¤¤ì(€€€É•ÑÕÉ¸€‰é ˆì(€ô((€¥˜€ ½mqÔÌÀĞÀµqÔÌÁ™™t¼¹Ñ•ÍĞ¡Ñ•áĞ¤¤ì(€€€É•ÑÕÉ¸€‰©„ˆì(€ô((€¥˜€ ½mqÕ…ŒÀÀµqÕİ…™t¼¹Ñ•ÍĞ¡Ñ•áĞ¤¤ì(€€€É•ÑÕÉ¸€‰­¼ˆì(€ô((€¥˜€ ½mqÔÁ”ÀÀµqÔÁ”İ™t¼¹Ñ•ÍĞ¡Ñ•áĞ¤¤ì(€€€É•ÑÕÉ¸€‰Ñ ˆì(€ô((€¥˜€ ½mqÔÀØÀÀµqÔÀÙ™™t¼¹Ñ•ÍĞ¡Ñ•áĞ¤¤ì(€€€É•ÑÕÉ¸€‰…Èˆì(€ô((€¥˜€ ½mqÔÀäÀÀµqÔÀäİ™t¼¹Ñ•ÍĞ¡Ñ•áĞ¤¤ì(€€€É•ÑÕÉ¸€‰¡¤ˆì(€ô((€¥˜€ (€€€€½qˆ¡Í…å…ñ…¹‘…ñ‰½±•¡ñÑ¥‘…­ñÑ•É¥µ„­…Í¥¡ñÍ•±…µ…Ññ‰…¡…Í…ñÁ•±…©…ÉñÁ•ÉÕµ…ñÍå…É¥­…Ññ‰…å…È¥qˆ½¤¹Ñ•ÍĞ (€€€€€Ñ•áĞ(€€€€¤(€€¤ì(€€€É•ÑÕÉ¸€‰µÌˆì(€ô((€É•ÑÕÉ¸€‰•¸ˆì)ô()™Õ¹Ñ¥½¸•ÑY…±Õ”¡‘¥Ñ¥½¹…Éä°­•ä¤ì(€É•ÑÕÉ¸­•ä¹ÍÁ±¥Ğ ˆ¸ˆ¤¹É•‘Õ” ¡Ù…±Õ”°Á…ÉĞ¤€ôøì(€€€¥˜€ …Ù…±Õ”ñğÑåÁ•½˜Ù…±Õ”€„ôô€‰½‰©•Ğˆ¤ì(€€€€€É•ÑÕÉ¸Õ¹‘•™¥¹•ì(€€€ô((€€€É•ÑÕÉ¸Ù…±Õ•mÁ…ÉÑtì(€ô°‘¥Ñ¥½¹…Éä¤ì)ô()™Õ¹Ñ¥½¸¥¹Ñ•ÉÁ½±…Ñ”¡Ñ•µÁ±…Ñ”°Ù…É¥…‰±•Ì¤ì(€É•ÑÕÉ¸Ñ•µÁ±…Ñ”¹É•Á±…” ½qì¡qÜ¬¥qô½œ°€¡|°¹…µ”¤€ôøì(€€€É•ÑÕÉ¸Ù…É¥…‰±•Ím¹…µ•t€ôôôÕ¹‘•™¥¹•€üì‘í¹…µ•õõ€€èMÑÉ¥¹œ¡Ù…É¥…‰±•Ím¹…µ•t¤ì(€ô¤ì)ô()™Õ¹Ñ¥½¸Ğ¡±…¹Õ…”°­•ä°Ù…É¥…‰±•Ì€ôíô¤ì(€½¹ÍĞ±…¹œ€ô¹½Éµ…±¥é•1…¹Õ…”¡±…¹Õ…”¤ì(€½¹ÍĞ‘¥Ñ¥½¹…Éä€ô‘¥Ñ¥½¹…É¥•Ím±…¹tì(€½¹ÍĞ™…±±‰…¬€ô‘¥Ñ¥½¹…É¥•Ì¹•¸ì(€½¹ÍĞÑ•µÁ±…Ñ”€ô•ÑY…±Õ”¡‘¥Ñ¥½¹…Éä°­•ä¤ñğ•ÑY…±Õ”¡™…±±‰…¬°­•ä¤ñğ­•äì((€¥˜€¡ÑåÁ•½˜Ñ•µÁ±…Ñ”€„ôô€‰ÍÑÉ¥¹œˆ¤ì(€€€É•ÑÕÉ¸­•äì(€ô((€É•ÑÕÉ¸¥¹Ñ•ÉÁ½±…Ñ”¡Ñ•µÁ±…Ñ”°Ù…É¥…‰±•Ì¤ì)ô()µ½‘Õ±”¹•áÁ½ÉÑÌ€ôì(€MUAA=IQ}19UL°(€‘•Ñ•Ñ1…¹Õ…”°(€‘¥Ñ¥½¹…É¥•Ì°(€™É½µ¥Í½É‘1½…±”°(€¹½Éµ…±¥é•1…¹Õ…”°(€Ğ)ôì(
+      "ç”³è¯· `{id}`ï¼š{plan}\nçŠ¶æ€ï¼š**{status}**\næäº¤æ—¶é—´ï¼š{submitted}\nå®¡æ ¸å¤‡æ³¨ï¼š{note}",
+    verificationInspectMessage:
+      "ç”³è¯· `{id}`\nç”³è¯·äººï¼š<@{userId}>ï¼ˆ`{userId}`ï¼‰\nç‰ˆæœ¬ï¼š{plan}\nçŠ¶æ€ï¼š**{status}**\næäº¤æ—¶é—´ï¼š{submitted}\néªŒè¯èµ„æ–™ï¼š{reference}",
+    verificationReviewed: "ç”³è¯· `{id}` å·²å˜æ›´ä¸º **{status}**ï¼Œç”³è¯·äººçš„æƒé™å·²ç»åŒæ­¥ã€‚",
+    verificationRequestMissing: "æ‰¾ä¸åˆ°è¿™ä»½ç”³è¯·ï¼Œæˆ–å®ƒå·²ç»å®¡æ ¸å®Œæˆã€‚",
+    commercialAdminOnly: "åªæœ‰å·²é…ç½®çš„å•†ä¸šç®¡ç†å‘˜å¯ä»¥æ‰§è¡Œè¿™ä¸ªæ“ä½œã€‚",
+    dataExportReady: "ä½ çš„ç§äººæ•°æ®å¯¼å‡ºå·²é™„åœ¨æ¶ˆæ¯ä¸­ï¼Œè¯·å¦¥å–„ä¿ç®¡ã€‚",
+    dataDeleteConfirmation: "è¯·è¾“å…¥å®Œå…¨ä¸€è‡´çš„ `DELETE` æ‰èƒ½æ°¸ä¹…åˆ é™¤ã€‚",
+    dataDeleted:
+      "ä½ çš„ä¸ªäººè®¾ç½®ã€ç¬”è®°ã€æé†’ã€è­¦å‘Šå’ŒéªŒè¯ç”³è¯·å·²ç»åˆ é™¤ã€‚å®‰å…¨æ—¥å¿—å¯èƒ½ä¼šä»¥åŒ¿åå½¢å¼ä¿ç•™ã€‚",
+    dataExportTooLarge: "ä½ çš„æ•°æ®å¯¼å‡ºè¶…è¿‡ Discord æ–‡ä»¶é™åˆ¶ï¼Œè¯·è”ç³»æ”¯æŒäººå‘˜ã€‚",
+    leaderboardEmpty: "è¿™ä¸ªæœåŠ¡å™¨è¿˜æ²¡æœ‰æˆå‘˜è·å¾—ç»éªŒã€‚",
+    dailyClaimed: "ä½ è·å¾—äº† **{xp} XP**ï¼Œè¿ç»­ç­¾åˆ° **{streak} å¤©**ã€‚å¥—é¤å€ç‡ï¼š**{multiplier}x**ã€‚",
+    dailyAlreadyClaimed: "ä»Šå¤©çš„ç»éªŒå·²ç»é¢†å–ï¼Œè¯·åœ¨ä¸‹ä¸€ä¸ª UTC æ—¥æœŸå†å›æ¥ã€‚",
+    profileUpdated: "ä½ çš„ä¸ªäººç­‰çº§å¡å·²ç»æ›´æ–°ã€‚",
+    profileInvalidColor: "è¯·è¾“å…¥å…­ä½åå…­è¿›åˆ¶é¢œè‰²ï¼Œä¾‹å¦‚ `#f3a9b8`ã€‚",
+    profileEnterpriseTheme: "é‡‘è‰²ä¼ä¸šä¸»é¢˜åªæä¾›ç»™ Enterprise ç‰ˆæœ¬ã€‚",
+    levelUpMessage: "{user} å‡åˆ°äº† **{level} çº§**ã€‚",
+    featureAllowed: "å¯ä»¥ä½¿ç”¨ï¼šä½ çš„ {plan} ç‰ˆæœ¬å¯ä»¥ä½¿ç”¨ {feature}ã€‚",
+    featureDenied: "æš‚æ—¶ä¸èƒ½ä½¿ç”¨ï¼šä½ çš„ {plan} ç‰ˆæœ¬è¿˜ä¸èƒ½ä½¿ç”¨ {feature}ï¼Œæˆ–éªŒè¯å°šæœªå®Œæˆã€‚",
+    commandLocked: "è¿™ä¸ªæŒ‡ä»¤éœ€è¦ {feature}ã€‚ä½ å½“å‰çš„ç‰ˆæœ¬æ˜¯ {plan}ã€‚",
+    moduleDisabled: "è¿™ä¸ªæœåŠ¡å™¨å·²å…³é—­ {feature} æ¨¡å—ã€‚æœåŠ¡å™¨ç®¡ç†å‘˜å¯ä»¥åœ¨ `/dashboard` å¼€å¯ã€‚",
+    coinFlipReply: "ç¡¬å¸è½åœ¨äº†ï¼š{side}ã€‚",
+    diceReply: "æ·å‡º {count}d{sides}ï¼š{rolls}ã€‚æ€»æ•°ï¼š{total}ã€‚",
+    eightBallReply: "å›¢å›¢ç†ŠçŒ«æ‚„æ‚„è¯´ï¼š{answer}",
+    noteAdded: "æˆ‘å¸®ä½ æŠŠè¿™æ¡ç¬”è®°æ”¶å¥½å•¦ã€‚",
+    noteListEmpty: "ä½ è¿˜æ²¡æœ‰ä¿å­˜ä»»ä½•ç¬”è®°ã€‚",
+    noteDeleted: "ç¬¬ {number} æ¡ç¬”è®°å·²ç»åˆ é™¤ã€‚",
+    noteMissing: "æˆ‘æ‰¾ä¸åˆ°ç¬¬ {number} æ¡ç¬”è®°ã€‚",
+    reminderCreated: "æˆ‘ä¼šåœ¨ {minutes} åˆ†é’Ÿåæé†’ä½ ï¼š{message}",
+    reminderListEmpty: "ä½ ç›®å‰æ²¡æœ‰è¿›è¡Œä¸­çš„æé†’ã€‚",
+    reminderDue: "{user}ï¼Œæ¸©æŸ”æé†’ï¼š{message}",
+    clearedMessages: "å·²æ¸…ç† {count} æ¡æ¶ˆæ¯ã€‚",
+    warnedUser: "å·²è­¦å‘Š {user}ã€‚åŸå› ï¼š{reason}",
+    warningsEmpty: "{user} ç›®å‰æ²¡æœ‰è­¦å‘Šè®°å½•ã€‚",
+    warningsCleared: "{user} çš„è­¦å‘Šè®°å½•å·²æ¸…ç©ºã€‚",
+    timeoutUser: "{user} å·²è¢«ç¦è¨€ {minutes} åˆ†é’Ÿã€‚",
+    slowmodeSet: "æ…¢é€Ÿæ¨¡å¼å·²è®¾ç½®ä¸º {seconds} ç§’ã€‚",
+    ticketCreated: "å·¥å•å·²åˆ›å»ºï¼š{channel}",
+    ticketClosed: "è¿™ä¸ªå·¥å•ç°åœ¨ä¼šå…³é—­ã€‚",
+    welcomeSaved: "æ¬¢è¿æ¶ˆæ¯å·²ä¿å­˜åˆ° {channel}ã€‚",
+    welcomePreview: "{user} çš„æ¬¢è¿é¢„è§ˆï¼š{message}",
+    giveawayStarted: "{prize} çš„æŠ½å¥–å·²ç»å¼€å§‹ï¼Œä¼šåœ¨ {minutes} åˆ†é’Ÿåç»“æŸã€‚",
+    giveawayEnded: "æŠ½å¥–ç»“æŸï¼Œä¸­å¥–è€…ï¼š{winners}",
+    giveawayNoEntries: "æŠ½å¥–ç»“æŸäº†ï¼Œä¸è¿‡è¿˜æ²¡æœ‰äººå‚åŠ ã€‚",
+    invalidNumber: "è¯·è¾“å…¥æœ‰æ•ˆæ•°å­—ã€‚",
+    missingPermission: "æˆ‘ç›®å‰æ²¡æœ‰è¶³å¤Ÿæƒé™å®Œæˆè¿™ä»¶äº‹ã€‚",
+    rateLimited: "è¯·ç¨ç­‰ä¸€ä¸‹å†ä½¿ç”¨ä¸‹ä¸€ä¸ªæŒ‡ä»¤ã€‚",
+    serverPlanUpdated: "æœåŠ¡å™¨ç‰ˆæœ¬å·²æ›´æ–°ä¸º {plan}ã€‚çŠ¶æ€ï¼š{status}ã€‚",
+    auditEmpty: "ç›®å‰è¿˜æ²¡æœ‰å®¡è®¡è®°å½•ã€‚",
+    adminOnly: "åªæœ‰æœåŠ¡å™¨ç®¡ç†å‘˜å¯ä»¥ä½¿ç”¨è¿™ä¸ªæŒ‡ä»¤ã€‚",
+    adminPlanUpdated: "{user} å·²åˆ‡æ¢åˆ° {plan}ã€‚éªŒè¯çŠ¶æ€ï¼š{status}ã€‚",
+    mentionReply: "ä½ å¥½ï¼Œæˆ‘æ”¯æŒå¤šç§è¯­è¨€ã€‚è¾“å…¥ `/help` å¯ä»¥æŸ¥çœ‹åŠŸèƒ½ã€‚",
+    unknownCommand: "æˆ‘è¿˜ä¸è®¤è¯†è¿™ä¸ªæŒ‡ä»¤ã€‚",
+    requestStatuses: {
+      approved: "å·²é€šè¿‡",
+      pending: "ç­‰å¾…å®¡æ ¸",
+      rejected: "å·²æ‹’ç»"
+    },
+    pingReply: "Pongã€‚WebSocket å»¶è¿Ÿï¼š{latency}msã€‚",
+    botInfoTitle: "æœºå™¨äººä¿¡æ¯",
+    serverInfoTitle: "æœåŠ¡å™¨ä¿¡æ¯",
+    userInfoTitle: "ç”¨æˆ·ä¿¡æ¯",
+    avatarTitle: "{user} çš„å¤´åƒ",
+    choiceReply: "æˆ‘é€‰æ‹©ï¼š{choice}",
+    pollTitle: "æŠ•ç¥¨",
+    pollFooter: "è¯·ç”¨ä¸‹é¢çš„ååº”æŠ•ç¥¨ã€‚",
+    announceSent: "å…¬å‘Šå·²å‘é€ã€‚",
+    noGuild: "è¿™ä¸ªæŒ‡ä»¤åªèƒ½åœ¨æœåŠ¡å™¨é‡Œä½¿ç”¨ã€‚",
+    createdAt: "åˆ›å»ºæ—¶é—´",
+    joinedAt: "åŠ å…¥æ—¶é—´",
+    owner: "æœä¸»",
+    members: "æˆå‘˜",
+    channels: "é¢‘é“",
+    roles: "èº«ä»½ç»„",
+    uptime: "è¿è¡Œæ—¶é—´",
+    plans: {
+      free: "å…è´¹ç‰ˆ - åŸºæœ¬æŒ‡ä»¤ã€å¤šè¯­è¨€å›å¤ã€æ¯å¤© 25 æ¡æ¶ˆæ¯ã€1 ä¸ªæœåŠ¡å™¨ã€‚",
+      starter: "Starter - æ’è¡Œæ¦œã€æŠ•ç¥¨å’Œç¬”è®°ï¼Œé€‚åˆåˆšèµ·æ­¥çš„å°å‹ç¤¾åŒºã€‚",
+      basic: "Basic åŸºç¡€ä»˜è´¹ç‰ˆ - ç¿»è¯‘å’Œç®¡ç†å·¥å…·ã€æ¯å¤© 250 æ¡æ¶ˆæ¯ã€3 ä¸ªæœåŠ¡å™¨ã€‚",
+      plus: "Plus - éŸ³ä¹ã€ç­‰çº§å¡å®šåˆ¶ã€èº«ä»½ç»„å¥–åŠ±å’Œè‡ªå®šä¹‰å…¬å‘Šã€‚",
+      premium:
+        "Premium é«˜çº§ä»˜è´¹ç‰ˆ - ç®¡ç†ã€æ¬¢è¿ã€å·¥å•ã€æŠ½å¥–å’Œè‡ªå®šä¹‰æŒ‡ä»¤ã€‚",
+      creator: "Creator åˆ›ä½œè€…ç‰ˆ - ç¤¾äº¤æé†’ã€å®šæ—¶å†…å®¹ã€å“ç‰Œå’Œè¯­éŸ³å·¥å…·ã€‚",
+      pro: "Pro ä¸“ä¸šç‰ˆ - AI èŠå¤©ã€è‡ªåŠ¨åŒ–ã€åˆ†æå’Œç¤¾åŒºç»æµã€‚",
+      community: "Community ç¤¾ç¾¤ç‰ˆ - ååº”èº«ä»½ç»„ã€è¡¨å•ã€é˜²çªè¢­å’Œå¤šæœåŠ¡å™¨ç®¡ç†ã€‚",
+      student: "å­¦ç”Ÿç‰ˆ - éªŒè¯å­¦ç”Ÿå¯ç”¨çš„æŠ˜æ‰£ Premiumã€AI ä¸å­¦ä¹ å·¥å…·ã€‚",
+      business: "Business å•†åŠ¡ç‰ˆ - å›¢é˜Ÿé¢æ¿ã€å®¡è®¡æ—¥å¿—ã€API å’Œä¼˜å…ˆæ”¯æŒã€‚",
+      enterprise: "ä¼ä¸šç‰ˆ - ä¼ä¸šéªŒè¯åå¯ç”¨å›¢é˜Ÿé¢æ¿ã€å®¡è®¡æ—¥å¿—å’Œè‡ªå®šä¹‰é¢åº¦ã€‚"
+    },
+    planNames: {
+      free: "å…è´¹ç‰ˆ",
+      starter: "Starter å…¥é—¨ç‰ˆ",
+      basic: "Basic åŸºç¡€ä»˜è´¹ç‰ˆ",
+      plus: "Plus è¿›é˜¶ç‰ˆ",
+      premium: "Premium é«˜çº§ä»˜è´¹ç‰ˆ",
+      creator: "Creator åˆ›ä½œè€…ç‰ˆ",
+      pro: "Pro ä¸“ä¸šç‰ˆ",
+      community: "Community ç¤¾ç¾¤ç‰ˆ",
+      student: "å­¦ç”Ÿç‰ˆ",
+      business: "Business å•†åŠ¡ç‰ˆ",
+      enterprise: "ä¼ä¸šç‰ˆ"
+    },
+    statuses: {
+      none: "æ— ",
+      pending: "ç­‰å¾…éªŒè¯",
+      verified: "å·²éªŒè¯"
+    },
+    features: {
+      ...baseFeatures,
+      basicCommands: "åŸºæœ¬æŒ‡ä»¤",
+      triLanguageReplies: "å¤šè¯­è¨€å›å¤",
+      infoTools: "ä¿¡æ¯å·¥å…·",
+      funTools: "è¶£å‘³å·¥å…·",
+      polls: "æŠ•ç¥¨",
+      notes: "ç¬”è®°",
+      reminders: "æé†’",
+      serverTools: "æœåŠ¡å™¨å·¥å…·",
+      translation: "ç¿»è¯‘",
+      moderation: "ç®¡ç†å·¥å…·",
+      aiChat: "AI èŠå¤©",
+      automations: "è‡ªåŠ¨åŒ–",
+      welcome: "æ¬¢è¿æ¶ˆæ¯",
+      tickets: "å·¥å•",
+      giveaways: "æŠ½å¥–",
+      customAnnouncements: "è‡ªå®šä¹‰å…¬å‘Š",
+      customBranding: "è‡ªå®šä¹‰å“ç‰Œ",
+      studentTools: "å­¦ç”Ÿå·¥å…·",
+      teamDashboard: "å›¢é˜Ÿé¢æ¿",
+      auditLogs: "å®¡è®¡æ—¥å¿—",
+      prioritySupport: "ä¼˜å…ˆæ”¯æŒ",
+      reactionRoles: "ååº”èº«ä»½ç»„",
+      socialAlerts: "ç¤¾äº¤å¹³å°æé†’",
+      economy: "ç¤¾åŒºç»æµ",
+      analytics: "æ•°æ®åˆ†æ",
+      scheduledMessages: "å®šæ—¶æ¶ˆæ¯",
+      roleRewards: "ç­‰çº§èº«ä»½ç»„å¥–åŠ±",
+      voiceTools: "è¯­éŸ³å·¥å…·",
+      forms: "è¡¨å•",
+      antiRaid: "é˜²çªè¢­ä¿æŠ¤",
+      apiAccess: "API æ¥å£",
+      whiteLabel: "ç™½æ ‡å“ç‰Œ",
+      multiServerControl: "å¤šæœåŠ¡å™¨ç®¡ç†",
+      customCommands: "è‡ªå®šä¹‰æŒ‡ä»¤"
+    }
+  },
+  ms: {
+    ...en,
+    languageName: "Bahasa Melayu",
+    autoModerationNotice: "{user}, mesej itu mencetuskan perlindungan {reason}, jadi Tuantuan Panda telah membuangnya dengan lembut.",
+    antiRaidActivated: "Tuantuan Panda mengesan {count} penyertaan pantas dalam 20 saat. Perlindungan anti-serbuan kini aktif.",
+    rankTitle: "Kad tahap",
+    leaderboardTitle: "Carta pelayan",
+    dailyTitle: "XP harian",
+    profileTitle: "Kad profil",
+    brandName: "Tuantuan Panda",
+    brandTagline: "Pembantu berbilang bahasa yang lembut untuk server anda.",
+    brandFooter: "Tuantuan Panda menemani anda dengan lembut.",
+    helpTitle: "Arahan bot",
+    helpIntro:
+      "Saya Tuantuan Panda. Pilih arahan di bawah dan saya bantu dengan lembut.",
+    helpPlansField: "Versi dan akses",
+    helpToolsField: "Alat comel dan berguna",
+    helpAdminField: "Alat admin",
+    languageUpdated: "Bahasa anda kini Bahasa Melayu.",
+    plansTitle: "Versi tersedia",
+    myPlanTitle: "Versi anda",
+    currentPlan: "Versi semasa: {plan}",
+    currentServerPlan: "Versi pelayan: {plan}",
+    membershipTitle: "Perjalanan keahlian",
+    dashboardTitle: "Pusat kawalan pelayan",
+    membershipSummary:
+      "Pelan berkesan: **{plan}**\nKeahlian: **Tahap {level} Â· {name}**\nMata: **{points}**\nPengganda XP: **{multiplier}x**",
+    membershipNext:
+      "Seterusnya: **Tahap {level} Â· {name}** pada {target} mata ({remaining} lagi). Ganjaran: {reward}",
+    membershipMax: "Tahap keahlian maksimum dicapai. Ganjaran: {reward}",
+    dashboardLink: "Buka pusat kawalan pelayan Tuantuan Panda: {url}",
+    verificationStatus: "Pengesahan: {status}",
+    limits: "Had: {messages} mesej/hari, {servers} pelayan.",
+    upgraded: "Versi anda kini {plan}. Bayaran boleh disambung melalui webhook pembayaran kemudian.",
+    paymentRequired:
+      "Permintaan {plan} anda telah disimpan, tetapi akses berbayar belum aktif. Lengkapkan langganan pelayan atau hubungi sokongan.",
+    verificationQueued: "{plan} dipilih. Pengesahan diperlukan sebelum fungsi terkunci dibuka.",
+    verified: "Pengesahan {plan} berjaya. Fungsi kini dibuka.",
+    invalidVerification: "Kod pengesahan itu tidak sah untuk {plan}.",
+    noVerificationRequired: "{plan} tidak memerlukan pengesahan.",
+    verificationApplicationTitle: "Permohonan pengesahan",
+    dataTitle: "Data anda",
+    verificationRequestCreated:
+      "Permohonan `{id}` untuk {plan} telah dihantar. Pentadbir komersial perlu menyemaknya sebelum akses dibuka.",
+    verificationAlreadyPending:
+      "Anda sudah mempunyai permohonan yang menunggu: `{id}`. Sila tunggu semakan.",
+    verificationNoRequest: "Anda belum mempunyai permohonan pengesahan.",
+    verificationStatusMessage:
+      "Permohonan `{id}` untuk {plan}\nStatus: **{status}**\nDihantar: {submitted}\nNota semakan: {note}",
+    verificationInspectMessage:
+      "Permohonan `{id}`\nPemohon: <@{userId}> (`{userId}`)\nPelan: {plan}\nStatus: **{status}**\nDihantar: {submitted}\nRujukan: {reference}",
+    verificationReviewed:
+      "Permohonan `{id}` kini **{status}**. Akses pemohon telah dikemas kini.",
+    verificationRequestMissing:
+      "Permohonan itu tidak wujud atau telah pun disemak.",
+    commercialAdminOnly:
+      "Hanya pentadbir komersial yang dikonfigurasi boleh menggunakan tindakan ini.",
+    dataExportReady: "Eksport data peribadi anda dilampirkan. Simpan dengan selamat.",
+    dataDeleteConfirmation: "Taip `DELETE` tepat untuk mengesahkan pemadaman kekal.",
+    dataDeleted:
+      "Profil, nota, peringatan, amaran dan permohonan pengesahan anda telah dipadam. Log keselamatan mungkin disimpan secara tanpa nama.",
+    dataExportTooLarge: "Eksport anda terlalu besar untuk Discord. Sila hubungi sokongan.",
+    leaderboardEmpty: "Belum ada ahli memperoleh XP pelayan.",
+    dailyClaimed:
+      "Anda menerima **{xp} XP** dengan rentetan **{streak} hari**. Pengganda pelan: **{multiplier}x**.",
+    dailyAlreadyClaimed: "XP hari ini telah dituntut. Kembali selepas tetapan semula UTC.",
+    profileUpdated: "Penyesuaian kad profil anda telah dikemas kini.",
+    profileInvalidColor: "Gunakan warna hex enam digit seperti `#f3a9b8`.",
+    profileEnterpriseTheme: "Tema emas dikhaskan untuk akses Enterprise.",
+    levelUpMessage: "{user} mencapai **Tahap {level}**.",
+    featureAllowed: "Dibenarkan: versi {plan} anda boleh guna {feature}.",
+    featureDenied: "Dikunci: versi {plan} anda belum boleh guna {feature}, atau pengesahan masih belum selesai.",
+    moduleDisabled: "Modul {feature} dimatikan untuk pelayan ini. Pengurus boleh mengaktifkannya melalui `/dashboard`.",
+    adminOnly: "Hanya pengurus server boleh guna arahan ini.",
+    adminPlanUpdated: "{user} kini pada {plan}. Pengesahan: {status}.",
+    mentionReply: "Hai. Saya menyokong banyak bahasa. Guna `/help` untuk lihat fungsi saya.",
+    pingReply: "Pong. Latensi WebSocket: {latency}ms.",
+    requestStatuses: {
+      approved: "diluluskan",
+      pending: "menunggu",
+      rejected: "ditolak"
+    },
+    botInfoTitle: "Maklumat bot",
+    serverInfoTitle: "Maklumat server",
+    userInfoTitle: "Maklumat pengguna",
+    avatarTitle: "Avatar {user}",
+    choiceReply: "Saya pilih: {choice}",
+    pollTitle: "Undian",
+    pollFooter: "Undi dengan reaksi di bawah.",
+    announceSent: "Pengumuman dihantar.",
+    noGuild: "Arahan ini hanya boleh digunakan dalam server.",
+    createdAt: "Dicipta",
+    joinedAt: "Disertai",
+    owner: "Pemilik",
+    members: "Ahli",
+    channels: "Saluran",
+    roles: "Peranan",
+    uptime: "Masa hidup",
+    planNames: {
+      free: "Percuma",
+      starter: "Starter",
+      basic: "Basic",
+      plus: "Plus",
+      premium: "Premium",
+      creator: "Creator",
+      pro: "Pro",
+      community: "Community",
+      student: "Pelajar",
+      business: "Business",
+      enterprise: "Enterprise"
+    },
+    statuses: {
+      none: "tiada",
+      pending: "menunggu",
+      verified: "disahkan"
+    }
+  },
+  id: {
+    ...en,
+    languageName: "Indonesian",
+    helpTitle: "Perintah bot",
+    languageUpdated: "Bahasa Anda sekarang Bahasa Indonesia.",
+    plansTitle: "Versi tersedia",
+    myPlanTitle: "Versi Anda",
+    currentPlan: "Versi saat ini: {plan}",
+    verificationStatus: "Verifikasi: {status}",
+    adminOnly: "Hanya pengelola server yang dapat memakai perintah ini.",
+    mentionReply: "Hai. Saya mendukung banyak bahasa. Gunakan `/help` untuk melihat fitur saya.",
+    pingReply: "Pong. Latensi WebSocket: {latency}ms.",
+    botInfoTitle: "Informasi bot",
+    serverInfoTitle: "Informasi server",
+    userInfoTitle: "Informasi pengguna",
+    choiceReply: "Saya pilih: {choice}",
+    pollTitle: "Polling",
+    announceSent: "Pengumuman dikirim."
+  },
+  th: {
+    ...en,
+    languageName: "Thai",
+    helpTitle: "à¸„à¸³à¸ªà¸±à¹ˆà¸‡à¸šà¸­à¸—",
+    languageUpdated: "à¸•à¸±à¹‰à¸‡à¸„à¹ˆà¸²à¸ à¸²à¸©à¸²à¹€à¸›à¹‡à¸™à¸ à¸²à¸©à¸²à¹„à¸—à¸¢à¹à¸¥à¹‰à¸§",
+    plansTitle: "à¹€à¸§à¸­à¸£à¹Œà¸Šà¸±à¸™à¸—à¸µà¹ˆà¸¡à¸µ",
+    myPlanTitle: "à¹€à¸§à¸­à¸£à¹Œà¸Šà¸±à¸™à¸‚à¸­à¸‡à¸„à¸¸à¸“",
+    currentPlan: "à¹€à¸§à¸­à¸£à¹Œà¸Šà¸±à¸™à¸›à¸±à¸ˆà¸ˆà¸¸à¸šà¸±à¸™: {plan}",
+    verificationStatus: "à¸à¸²à¸£à¸¢à¸·à¸™à¸¢à¸±à¸™: {status}",
+    adminOnly: "à¹€à¸‰à¸à¸²à¸°à¸œà¸¹à¹‰à¸ˆà¸±à¸”à¸à¸²à¸£à¹€à¸‹à¸´à¸£à¹Œà¸Ÿà¹€à¸§à¸­à¸£à¹Œà¹€à¸—à¹ˆà¸²à¸™à¸±à¹‰à¸™à¸—à¸µà¹ˆà¹ƒà¸Šà¹‰à¸„à¸³à¸ªà¸±à¹ˆà¸‡à¸™à¸µà¹‰à¹„à¸”à¹‰",
+    mentionReply: "à¸ªà¸§à¸±à¸ªà¸”à¸µ à¸‰à¸±à¸™à¸£à¸­à¸‡à¸£à¸±à¸šà¸«à¸¥à¸²à¸¢à¸ à¸²à¸©à¸² à¹ƒà¸Šà¹‰ `/help` à¹€à¸à¸·à¹ˆà¸­à¸”à¸¹à¸„à¸§à¸²à¸¡à¸ªà¸²à¸¡à¸²à¸£à¸–à¸‚à¸­à¸‡à¸‰à¸±à¸™",
+    pingReply: "Pong. WebSocket latency: {latency}ms.",
+    botInfoTitle: "à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¸šà¸­à¸—",
+    serverInfoTitle: "à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¹€à¸‹à¸´à¸£à¹Œà¸Ÿà¹€à¸§à¸­à¸£à¹Œ",
+    userInfoTitle: "à¸‚à¹‰à¸­à¸¡à¸¹à¸¥à¸œà¸¹à¹‰à¹ƒà¸Šà¹‰",
+    choiceReply: "à¸‰à¸±à¸™à¹€à¸¥à¸·à¸­à¸: {choice}",
+    pollTitle: "à¹‚à¸à¸¥",
+    announceSent: "à¸ªà¹ˆà¸‡à¸›à¸£à¸°à¸à¸²à¸¨à¹à¸¥à¹‰à¸§"
+  },
+  ja: {
+    ...en,
+    languageName: "Japanese",
+    helpTitle: "Bot ã‚³ãƒãƒ³ãƒ‰",
+    languageUpdated: "è¨€èªã‚’æ—¥æœ¬èªã«è¨­å®šã—ã¾ã—ãŸã€‚",
+    plansTitle: "åˆ©ç”¨ã§ãã‚‹ãƒ—ãƒ©ãƒ³",
+    myPlanTitle: "ã‚ãªãŸã®ãƒ—ãƒ©ãƒ³",
+    currentPlan: "ç¾åœ¨ã®ãƒ—ãƒ©ãƒ³: {plan}",
+    verificationStatus: "èªè¨¼: {status}",
+    adminOnly: "ã“ã®ã‚³ãƒãƒ³ãƒ‰ã¯ã‚µãƒ¼ãƒãƒ¼ç®¡ç†è€…ã®ã¿ä½¿ç”¨ã§ãã¾ã™ã€‚",
+    mentionReply: "ã“ã‚“ã«ã¡ã¯ã€‚å¤šè¨€èªã«å¯¾å¿œã—ã¦ã„ã¾ã™ã€‚`/help` ã§æ©Ÿèƒ½ã‚’ç¢ºèªã§ãã¾ã™ã€‚",
+    pingReply: "Pongã€‚WebSocket ãƒ¬ã‚¤ãƒ†ãƒ³ã‚·: {latency}msã€‚",
+    botInfoTitle: "Bot æƒ…å ±",
+    serverInfoTitle: "ã‚µãƒ¼ãƒãƒ¼æƒ…å ±",
+    userInfoTitle: "ãƒ¦ãƒ¼ã‚¶ãƒ¼æƒ…å ±",
+    choiceReply: "ã“ã‚Œã‚’é¸ã³ã¾ã™: {choice}",
+    pollTitle: "æŠ•ç¥¨",
+    announceSent: "ãŠçŸ¥ã‚‰ã›ã‚’é€ä¿¡ã—ã¾ã—ãŸã€‚"
+  },
+  ko: {
+    ...en,
+    languageName: "Korean",
+    helpTitle: "ë´‡ ëª…ë ¹ì–´",
+    languageUpdated: "ì–¸ì–´ê°€ í•œêµ­ì–´ë¡œ ì„¤ì •ë˜ì—ˆìŠµë‹ˆë‹¤.",
+    plansTitle: "ì‚¬ìš© ê°€ëŠ¥í•œ ë²„ì „",
+    myPlanTitle: "ë‚´ ë²„ì „",
+    currentPlan: "í˜„ì¬ ë²„ì „: {plan}",
+    verificationStatus: "ì¸ì¦: {status}",
+    adminOnly: "ì„œë²„ ê´€ë¦¬ìë§Œ ì´ ëª…ë ¹ì–´ë¥¼ ì‚¬ìš©í•  ìˆ˜ ìˆìŠµë‹ˆë‹¤.",
+    mentionReply: "ì•ˆë…•í•˜ì„¸ìš”. ì—¬ëŸ¬ ì–¸ì–´ë¥¼ ì§€ì›í•©ë‹ˆë‹¤. `/help` ë¡œ ê¸°ëŠ¥ì„ í™•ì¸í•˜ì„¸ìš”.",
+    pingReply: "Pong. WebSocket ì§€ì—° ì‹œê°„: {latency}ms.",
+    botInfoTitle: "ë´‡ ì •ë³´",
+    serverInfoTitle: "ì„œë²„ ì •ë³´",
+    userInfoTitle: "ì‚¬ìš©ì ì •ë³´",
+    choiceReply: "ì œ ì„ íƒì€: {choice}",
+    pollTitle: "íˆ¬í‘œ",
+    announceSent: "ê³µì§€ì‚¬í•­ì„ ë³´ëƒˆìŠµë‹ˆë‹¤."
+  },
+  es: {
+    ...en,
+    languageName: "Spanish",
+    helpTitle: "Comandos del bot",
+    languageUpdated: "Tu idioma ahora es espaÃ±ol.",
+    plansTitle: "Versiones disponibles",
+    myPlanTitle: "Tu versiÃ³n",
+    currentPlan: "VersiÃ³n actual: {plan}",
+    verificationStatus: "VerificaciÃ³n: {status}",
+    adminOnly: "Solo los administradores del servidor pueden usar este comando.",
+    mentionReply: "Hola. Soporto muchos idiomas. Usa `/help` para ver mis funciones.",
+    pingReply: "Pong. Latencia WebSocket: {latency}ms.",
+    botInfoTitle: "InformaciÃ³n del bot",
+    serverInfoTitle: "InformaciÃ³n del servidor",
+    userInfoTitle: "InformaciÃ³n del usuario",
+    choiceReply: "Elijo: {choice}",
+    pollTitle: "Encuesta",
+    announceSent: "Anuncio enviado."
+  },
+  fr: {
+    ...en,
+    languageName: "French",
+    helpTitle: "Commandes du bot",
+    languageUpdated: "Votre langue est maintenant le franÃ§ais.",
+    plansTitle: "Versions disponibles",
+    myPlanTitle: "Votre version",
+    currentPlan: "Version actuelle : {plan}",
+    verificationStatus: "VÃ©rification : {status}",
+    adminOnly: "Seuls les gestionnaires du serveur peuvent utiliser cette commande.",
+    mentionReply: "Bonjour. Je prends en charge plusieurs langues. Utilisez `/help` pour voir mes fonctions.",
+    pingReply: "Pong. Latence WebSocket : {latency}ms.",
+    botInfoTitle: "Informations du bot",
+    serverInfoTitle: "Informations du serveur",
+    userInfoTitle: "Informations utilisateur",
+    choiceReply: "Je choisis : {choice}",
+    pollTitle: "Sondage",
+    announceSent: "Annonce envoyÃ©e."
+  },
+  de: {
+    ...en,
+    languageName: "German",
+    helpTitle: "Bot-Befehle",
+    languageUpdated: "Deine Sprache ist jetzt Deutsch.",
+    plansTitle: "VerfÃ¼gbare Versionen",
+    myPlanTitle: "Deine Version",
+    currentPlan: "Aktuelle Version: {plan}",
+    verificationStatus: "Verifizierung: {status}",
+    adminOnly: "Nur Server-Manager kÃ¶nnen diesen Befehl verwenden.",
+    mentionReply: "Hallo. Ich unterstÃ¼tze viele Sprachen. Nutze `/help`, um meine Funktionen zu sehen.",
+    pingReply: "Pong. WebSocket-Latenz: {latency}ms.",
+    botInfoTitle: "Bot-Informationen",
+    serverInfoTitle: "Server-Informationen",
+    userInfoTitle: "Benutzerinformationen",
+    choiceReply: "Ich wÃ¤hle: {choice}",
+    pollTitle: "Umfrage",
+    announceSent: "AnkÃ¼ndigung gesendet."
+  },
+  ar: {
+    ...en,
+    languageName: "Arabic",
+    helpTitle: "Ø£ÙˆØ§Ù…Ø± Ø§Ù„Ø¨ÙˆØª",
+    languageUpdated: "ØªÙ… ØªØºÙŠÙŠØ± Ù„ØºØªÙƒ Ø¥Ù„Ù‰ Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©.",
+    plansTitle: "Ø§Ù„Ø¥ØµØ¯Ø§Ø±Ø§Øª Ø§Ù„Ù…ØªØ§Ø­Ø©",
+    myPlanTitle: "Ø¥ØµØ¯Ø§Ø±Ùƒ",
+    currentPlan: "Ø§Ù„Ø¥ØµØ¯Ø§Ø± Ø§Ù„Ø­Ø§Ù„ÙŠ: {plan}",
+    verificationStatus: "Ø§Ù„ØªØ­Ù‚Ù‚: {status}",
+    adminOnly: "ÙŠÙ…ÙƒÙ† Ù„Ù…Ø¯ÙŠØ±ÙŠ Ø§Ù„Ø®Ø§Ø¯Ù… ÙÙ‚Ø· Ø§Ø³ØªØ®Ø¯Ø§Ù… Ù‡Ø°Ø§ Ø§Ù„Ø£Ù…Ø±.",
+    mentionReply: "Ù…Ø±Ø­Ø¨Ø§Ù‹. Ø£Ø¯Ø¹Ù… Ø¹Ø¯Ø© Ù„ØºØ§Øª. Ø§Ø³ØªØ®Ø¯Ù… `/help` Ù„Ø±Ø¤ÙŠØ© Ø§Ù„Ù…ÙŠØ²Ø§Øª.",
+    pingReply: "Pong. Ø²Ù…Ù† WebSocket: {latency}ms.",
+    botInfoTitle: "Ù…Ø¹Ù„ÙˆÙ…Ø§Øª Ø§Ù„Ø¨ÙˆØª",
+    serverInfoTitle: "Ù…Ø¹Ù„ÙˆÙ…Ø§Øª Ø§Ù„Ø®Ø§Ø¯Ù…",
+    userInfoTitle: "Ù…Ø¹Ù„ÙˆÙ…Ø§Øª Ø§Ù„Ù…Ø³ØªØ®Ø¯Ù…",
+    choiceReply: "Ø£Ø®ØªØ§Ø±: {choice}",
+    pollTitle: "ØªØµÙˆÙŠØª",
+    announceSent: "ØªÙ… Ø¥Ø±Ø³Ø§Ù„ Ø§Ù„Ø¥Ø¹Ù„Ø§Ù†."
+  },
+  hi: {
+    ...en,
+    languageName: "Hindi",
+    helpTitle: "à¤¬à¥‰à¤Ÿ à¤•à¤®à¤¾à¤‚à¤¡",
+    languageUpdated: "à¤†à¤ªà¤•à¥€ à¤­à¤¾à¤·à¤¾ à¤…à¤¬ à¤¹à¤¿à¤‚à¤¦à¥€ à¤¹à¥ˆà¥¤",
+    plansTitle: "à¤‰à¤ªà¤²à¤¬à¥à¤§ à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£",
+    myPlanTitle: "à¤†à¤ªà¤•à¤¾ à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£",
+    currentPlan: "à¤µà¤°à¥à¤¤à¤®à¤¾à¤¨ à¤¸à¤‚à¤¸à¥à¤•à¤°à¤£: {plan}",
+    verificationStatus: "à¤¸à¤¤à¥à¤¯à¤¾à¤ªà¤¨: {status}",
+    adminOnly: "à¤•à¥‡à¤µà¤² à¤¸à¤°à¥à¤µà¤° à¤®à¥ˆà¤¨à¥‡à¤œà¤° à¤‡à¤¸ à¤•à¤®à¤¾à¤‚à¤¡ à¤•à¤¾ à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤° à¤¸à¤•à¤¤à¥‡ à¤¹à¥ˆà¤‚à¥¤",
+    mentionReply: "à¤¨à¤®à¤¸à¥à¤¤à¥‡à¥¤ à¤®à¥ˆà¤‚ à¤•à¤ˆ à¤­à¤¾à¤·à¤¾à¤“à¤‚ à¤•à¤¾ à¤¸à¤®à¤°à¥à¤¥à¤¨ à¤•à¤°à¤¤à¤¾ à¤¹à¥‚à¤‚à¥¤ à¤®à¥‡à¤°à¥€ à¤¸à¥à¤µà¤¿à¤§à¤¾à¤à¤‚ à¤¦à¥‡à¤–à¤¨à¥‡ à¤•à¥‡ à¤²à¤¿à¤ `/help` à¤‰à¤ªà¤¯à¥‹à¤— à¤•à¤°à¥‡à¤‚à¥¤",
+    pingReply: "Pong. WebSocket latency: {latency}ms.",
+    botInfoTitle: "à¤¬à¥‰à¤Ÿ à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€",
+    serverInfoTitle: "à¤¸à¤°à¥à¤µà¤° à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€",
+    userInfoTitle: "à¤¯à¥‚à¤œà¤° à¤œà¤¾à¤¨à¤•à¤¾à¤°à¥€",
+    choiceReply: "à¤®à¥ˆà¤‚ à¤šà¥à¤¨à¤¤à¤¾ à¤¹à¥‚à¤‚: {choice}",
+    pollTitle: "à¤®à¤¤à¤¦à¤¾à¤¨",
+    announceSent: "à¤˜à¥‹à¤·à¤£à¤¾ à¤­à¥‡à¤œ à¤¦à¥€ à¤—à¤ˆà¥¤"
+  }
+};
+
+function normalizeLanguage(language) {
+  return dictionaries[language] ? language : "en";
+}
+
+function fromDiscordLocale(locale) {
+  if (!locale) {
+    return "en";
+  }
+
+  const normalized = locale.toLowerCase();
+  const exact = normalized.split("-")[0];
+
+  if (dictionaries[exact]) {
+    return exact;
+  }
+
+  return "en";
+}
+
+function detectLanguage(text) {
+  if (/[\u3400-\u9fff]/.test(text)) {
+    return "zh";
+  }
+
+  if (/[\u3040-\u30ff]/.test(text)) {
+    return "ja";
+  }
+
+  if (/[\uac00-\ud7af]/.test(text)) {
+    return "ko";
+  }
+
+  if (/[\u0e00-\u0e7f]/.test(text)) {
+    return "th";
+  }
+
+  if (/[\u0600-\u06ff]/.test(text)) {
+    return "ar";
+  }
+
+  if (/[\u0900-\u097f]/.test(text)) {
+    return "hi";
+  }
+
+  if (
+    /\b(saya|anda|boleh|tidak|terima kasih|selamat|bahasa|pelajar|percuma|syarikat|bayar)\b/i.test(
+      text
+    )
+  ) {
+    return "ms";
+  }
+
+  return "en";
+}
+
+function getValue(dictionary, key) {
+  return key.split(".").reduce((value, part) => {
+    if (!value || typeof value !== "object") {
+      return undefined;
+    }
+
+    return value[part];
+  }, dictionary);
+}
+
+function interpolate(template, variables) {
+  return template.replace(/\{(\w+)\}/g, (_, name) => {
+    return variables[name] === undefined ? `{${name}}` : String(variables[name]);
+  });
+}
+
+function t(language, key, variables = {}) {
+  const lang = normalizeLanguage(language);
+  const dictionary = dictionaries[lang];
+  const fallback = dictionaries.en;
+  const template = getValue(dictionary, key) || getValue(fallback, key) || key;
+
+  if (typeof template !== "string") {
+    return key;
+  }
+
+  return interpolate(template, variables);
+}
+
+module.exports = {
+  SUPPORTED_LANGUAGES,
+  detectLanguage,
+  dictionaries,
+  fromDiscordLocale,
+  normalizeLanguage,
+  t
+};
